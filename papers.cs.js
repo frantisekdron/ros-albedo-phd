@@ -91,26 +91,9 @@ const ART=[
   '<b>U každého experimentu:</b> albedo před a po; profily teploty, hustoty a obsahu kapalné vody; vzorky nečistot po vrstvách před a po; výtok jímaný do sběrné vany u báze bloku každých 5–15 min; na závěr barvivo pro zmapování cest proudění.',
   '<b>Přirozené události (případové studie):</b> spouštěcí kritérium je předpověď ≥ 10 mm deště a hranice déšť–sníh nad plochou. Lety před a po, sněhová sonda před a do 24 h, sekvenční vzorky deště, vzorky výtoku a toku (Dischma v profilu Kriegsmatte [[mag25]]).'],
  analysis:'Podíl zadrženého deště v závislosti na předem pohlcené energii (denní albedo z pevných albedometrů × měřená radiace). Podíl vody události dvousložkovým směšováním s nejistotou [[gen98]] (Studentovo t-rozdělení pro malý počet vzorků) a bayesovským modelem HydroMix [[ber20]]. Předudálostním koncovým členem je předudálostní výtok, nikoli celkový sněhový profil, protože tání frakcionuje izotopy [[tay01]] [[rue19]]. Pokles albeda na událost a faktor obohacení nečistotami (povrchová koncentrace po / před). Role krátkovlnného záření během samotné srážkové události je sporná: v jedné studii v otevřeném terénu dominovaly turbulentní toky [[gar14]], v jiné simulovaná čistá radiace (včetně dlouhovlnné složky, s rozdíly mezi lokalitami) [[maz08]], plán proto stojí na předem pohlcené energii, jejíž role je jednoznačnější.',
- out:'Obr. 1 podíl vody události v závislosti na předem pohlcené energii. Obr. 2 profily nečistot před deštěm a po něm. Obr. 3 změna albeda na událost. Otestovaný vztah, který může článek C zabudovat do modelu.',
+ out:'Obr. 1 podíl vody události v závislosti na předem pohlcené energii. Obr. 2 profily nečistot před deštěm a po něm. Obr. 3 změna albeda na událost. Otestovaný vztah, který mohou využít modely sněhu.',
  risk:'Události deště na sníh s velkým odtokem ze sněhové pokrývky jsou častější na podzim a koncem jara a zimní sněhová pokrývka obvykle část deště zadrží [[wurT]]: řešením jsou níže položené plochy a experimenty, které zajistí data za každého počasí. Lyzimetr nemusí být k dispozici: nahradí ho izolované bloky se sběrnými vanami a vzorkování toku.',
- fig:'B',cap:'Schéma. (a) Dva izolované sněhové bloky pod simulátorem deště dostávají stejný déšť značený deuteriem. Znázorněna je jedna ze dvou konkurenčních hypotéz (H1a): ztmavlý, vlhčí blok uvolní více deště a dříve. Podle H1b by studený blok mohl propouštět déšť rychleji preferenčními cestami. (b) Ilustrační průnikové křivky, nejde o data.'},
-{id:'paperC',
- need:['<b>Data a výsledky Článku B</b> a albedo z Článku A, pokud proběhne.','<b>Funkční model povodí</b> na SLF (např. Alpine3D nebo FSM2) a pomoc s jeho nastavením.','<b>Otevřená data Dischma 2016–2023</b> (meteorologické vstupy, průtok, sníh) [[mag25]].'],tag:'Článek C · Záložní návrh · Model · povodí Dischma',
- note:'Záložní návrh: staví na datech a výsledcích Článku B a potřebuje funkční model povodí, proto je to nejistější část plánu.',
- t:'Zlepší se simulace odtoku při dešti na sníh díky albedu ve vysokém rozlišení? Albedo z měření UAV v distribuovaném sněhově-hydrologickém modelu ověřeném pomocí izotopů',
- q:'Pokud model zná skutečné albedo, předpovídá odtok při dešti na sníh lépe, a to ze správných důvodů?',
- chips:['cílový časopis: Hydrology and Earth System Sciences, Water Resources Research nebo Geoscientific Model Development','data: Dischma 2016–2023 + 2027','rukopis: 2028–2029'],
- why:'Distribuované modely odhadují albedo ze stáří sněhu a teploty, nebo ho přebírají z družicových dat hrubého rozlišení. Chyby albeda se kumulují do chyb chladového obsahu a obsahu kapalné vody v okamžiku, kdy začne pršet, tedy stavu, který spolu s výškou sněhu výrazně ovlivňuje odtok při dešti na sníh [[wur16]]. V SLF snížila dvoukroková asimilace (výška sněhu ze stanic, poté pokrytí sněhem ze Sentinel-2, které ladí parametry poklesu albeda a přerozdělení sněhu) chybu pokrytí sněhem během tání v pozorovaných místech zhruba o polovinu [[obe26]], pokrytí sněhem je však pro albedo jen hrubým zástupným ukazatelem. Odtok při dešti na sníh v 58 švýcarských povodích byl simulován bez nečistot [[wur18]] a modely zahrnující nečistoty [[tuz17]] [[zor25]] nebyly, pokud víme, na déšť na sníh testovány. Samotný průtok neukáže, zda model funguje správně ze správných důvodů; pomáhají podíly vody události odvozené z izotopů [[ber26]].',
- rq:['<b>RQ1 Citlivost.</b> Jak moc se mezi scénáři albeda mění simulovaný chladový obsah a obsah kapalné vody na začátku deště a výsledný odtok?',
-  '<b>RQ2 Úspěšnost.</b> Zlepší albedo z měření UAV simulaci kulminace, objemu, načasování a podílu vody události při událostech deště na sníh ve srovnání s dny suchého tání?'],
- design:['<b>Povodí:</b> Dischma (42,9 km², uzávěrový profil 1 671 m n. m.) s otevřenou hodinovou datovou sadou v rozlišení 100 m (vstupní meteorologická data, průtok a sníh) za roky 2016–2023, která neobsahuje pozorování albeda [[mag25]]. Plochy UAV z roku 2027 leží uvnitř povodí.',
-  '<b>Model:</b> distribuovaný sněhový model energetické bilance s odtokem, např. Alpine3D [[leh06]] nebo FSM2 [[ess25]]; výběr společně s SLF. Žádný z nich neposkytuje podíl vody události bez rozšíření o stopovač vody, které je třeba doplnit nebo převzít z modelování zahrnujícího izotopy [[ber26]].',
-  '<b>Scénáře:</b> S0 vlastní albedo modelu; S1 družicové albedo; S2 albedo z UAV ve dnech letů, rozšířené modelem řídicích faktorů z článku A; S3 jako S2 plus změna albeda zohledňující nečistoty a déšť z článku B. Model řídicích faktorů se kalibruje na plochách z roku 2027; scénáře běží pro rok 2027 a s družicovými vstupy pro období 2016–2023.',
-  '<b>Validace:</b> výška sněhu z UAV, výška sněhu a vodní hodnota sněhu (SWE) ze stanic, průtok v profilu Kriegsmatte a podíly vody události z článku B a z izotopů v toku.'],
- analysis:'Skóre úspěšnosti rozdělená na události deště na sníh a dny suchého tání. Mapy chladového obsahu na začátku deště ukážou, kde chyby albeda hrají roli. Faktoriální uspořádání oddělí vliv albeda od vlivu srážkového vstupu, který je, jak naznačuje datová sada Dischma, stále podhodnocen [[mag25]].',
- out:'Obr. 1 hydrogramy událostí deště na sníh ve scénářích S0–S3. Obr. 2 zlepšení úspěšnosti v závislosti na chybě albeda. Obr. 3 mapy chladového obsahu na začátku deště.',
- risk:'Plochy UAV pokrývají nejvýše asi 2 km² z 42,9 km² povodí, a to v jediné sezoně: převod do většího měřítka modelem řídicích faktorů s kontrolou proti Sentinel-2. Záložní řešení: 1D SNOWPACK na plochách s měřeným albedem jako vstupem a se schématem preferenčního proudění [[wur17]], což stále umožní zodpovědět RQ1.',
- fig:'C',cap:'Schéma. (a) Albedo z ploch měřených dronem se rozšíří na celé povodí a vstupuje do modelu. (b) Ilustrační hydrogram události deště na sníh: simulace s albedem z UAV sleduje pozorovanou kulminaci. (c) Její podíl vody události odpovídá izotopům. Nejde o data.'}];
+ fig:'B',cap:'Schéma. (a) Dva izolované sněhové bloky pod simulátorem deště dostávají stejný déšť značený deuteriem. Znázorněna je jedna ze dvou konkurenčních hypotéz (H1a): ztmavlý, vlhčí blok uvolní více deště a dříve. Podle H1b by studený blok mohl propouštět déšť rychleji preferenčními cestami. (b) Ilustrační průnikové křivky, nejde o data.'}];
 
 $('#paperList').innerHTML=ART.map(a=>`<article class="paper" id="${a.id}" data-c="${a.id}">
  <div class="sh"><div><div class="ptag">${a.tag}</div><h3 style="margin-top:6px">${esc(a.t)}</h3></div></div>
@@ -286,73 +269,7 @@ function chartB(X0,Y0,w,h){let o='';const L=X0+40,R=X0+w-14,T0=Y0+34,B0=Y0+h-40;
  o+=G(ILLTIP,T(R,Y0+18,ILL,'tk','end'));
  return o}
 
-/* ----- Figure C: Dischma catchment map + illustrative hydrograph + event-water share ----- */
-function figC(){const s=$('#figC'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const wide=W>=470;let o=figCss('figC');
- if(wide){const aw=Math.round(W*.46),bh=Math.round(H*.7);o+=mapC(0,0,aw,H,'a',1)+hydroC(aw,0,W-aw,bh,'b')+shareC(aw,bh,W-aw,H-bh,'c')+`<path d="M${aw} 0V${H}M${aw} ${bh}H${W}" stroke="var(--line)"/>`}
- else{const th=Math.round(Math.max(124,H*.4)),mw=Math.round(W*.5);o+=mapC(0,0,mw,th,'a',0)+shareC(mw,0,W-mw,th,'c')+hydroC(0,th,W,H-th,'b')+`<path d="M${mw} 0V${th}M0 ${th}H${W}" stroke="var(--line)"/>`}
- s.innerHTML=o}
-function mapC(X0,Y0,w,h,letter,wide){let o='';
- // valley axis: outlet (NW, near Davos) → head (SE); north up
- const D=[.629,.777],N=[-.777,.629],WM=.2,loc=(u,v)=>[u*D[0]+v*WM*N[0],u*D[1]+v*WM*N[1]];
- const pts=[[0,-.1],[.06,-.3],[.14,-.52],[.24,-.62],[.34,-.7],[.44,-.64],[.54,-.8],[.64,-.86],[.74,-.8],[.84,-.72],[.92,-.56],[.98,-.3],[1.01,0],[.98,.32],[.92,.62],[.84,.84],[.74,.92],[.64,.86],[.54,.76],[.44,.8],[.34,.7],[.24,.58],[.14,.46],[.06,.28],[0,.1]];
- const dn=[];pts.forEach((p,i)=>{const q=pts[(i+1)%pts.length];for(let k=0;k<3;k++){const t=k/3,u=p[0]+(q[0]-p[0])*t,v=p[1]+(q[1]-p[1])*t;dn.push([u,v*(1+.2*(fbm(u*13+(v>0?7:0),3.3)-.5)*Math.min(1,u*6))])}});
- const Q=dn.map(p=>loc(...p)),mnx=Math.min(...Q.map(q=>q[0])),mxx=Math.max(...Q.map(q=>q[0])),mny=Math.min(...Q.map(q=>q[1])),mxy=Math.max(...Q.map(q=>q[1]));
- const m=wide?[48,18,14,14]:[32,8,18,10],aw=w-m[2]-m[3],ah=h-m[0]-m[1],sc=Math.min(aw/(mxx-mnx),ah/(mxy-mny));
- const ox=X0+m[2]+(wide?(aw-(mxx-mnx)*sc)/2:0)-mnx*sc,oy=Y0+m[0]+(ah-(mxy-mny)*sc)/2-mny*sc;
- const S=(u,v)=>{const p=loc(u,v);return [ox+p[0]*sc,oy+p[1]*sc]},P=dn.map(p=>S(...p)),outl=crPath(P,true);
- const vS=u=>.05*Math.sin(7*u)+.03*Math.sin(17*u+1);
- const fC=(x,y)=>{const rx=(x-ox)/sc,ry=(y-oy)/sc,u=rx*D[0]+ry*D[1],v=(rx*N[0]+ry*N[1])/WM,dv=Math.min(1,Math.abs(v-vS(u))),z=.3*Math.max(0,Math.min(1,u))+.7*Math.pow(dv,.8);
-  let a=.7+.2*z;if(v<vS(u))a-=.04*dv;if(z<.3&&u<.5)a-=.06*(1-z/.3);return a+(fbm(u*13,v*2.6)-.5)*.05};
- const xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),cs=3;
- o+=`<defs><clipPath id="clC"><path d="${outl}"/></clipPath></defs>`;
- o+=G('Povodí Dischma (42,9 km²) v modelové síti; albedo rozšířené z ploch měřených dronem pomocí modelu řídicích faktorů z článku A.',`<g clip-path="url(#clC)">${raster(Math.min(...xs)-6,Math.min(...ys)-6,Math.max(...xs)+6,Math.max(...ys)+6,cs,fC,.5,.9,20,['bfC',wide?1.1:.8])}</g>`);
- // stream network: main stream + tributaries
- let st='';const ms=[];for(let u=-.01;u<=.905;u+=.03)ms.push(S(u,vS(u)));const half=Math.round(ms.length*.55);
- st+=`<path d="${crPath(ms.slice(0,half+1),false)}" fill="none" stroke="var(--water)" stroke-width="${wide?2.2:1.8}" stroke-linecap="round"/><path d="${crPath(ms.slice(half),false)}" fill="none" stroke="var(--water)" stroke-width="${wide?1.5:1.2}" stroke-linecap="round"/>`;
- [[.12,-1,.06,.4],[.19,1,.08,.44],[.3,-1,.1,.6],[.39,1,.09,.64],[.5,-1,.12,.72],[.58,1,.1,.68],[.69,-1,.09,.62],[.76,1,.12,.76],[.86,-1,.09,.46],[.88,1,.07,.42]].forEach(([u0,sg,ul,ve],i)=>{const mid=[u0+ul*.45+(hsh(i,3)-.5)*.05,sg*ve*.5+vS(u0)*.5+(hsh(i,7)-.5)*.14];
-  st+=`<path d="${crPath([S(u0+ul,sg*ve),S(...mid),S(u0,vS(u0))],false)}" fill="none" stroke="var(--water)" stroke-width="1" stroke-linecap="round" opacity=".85"/>`;
-  if(ul>.085)st+=`<path d="${crPath([S(u0+ul*.15,sg*ve*.92),S(mid[0]+.012,mid[1]+sg*.12),S(...mid)],false)}" fill="none" stroke="var(--water)" stroke-width=".8" stroke-linecap="round" opacity=".7"/>`});
- o+=G('Tok Dischma',st);
- o+=G('Rozvodnice povodí: všechen déšť a tající voda uvnitř odtékají k vodoměrné stanici.',`${HIT(outl)}<path d="${outl}" fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round"/>`);
- // UAV plots (lower valley), gauge at outlet
- const pl=[S(.21,-.36),S(.27,.34)],z=Math.max(7,sc*.065);
- const upl='plochy UAV',nE=S(.3,wide?-1.25:-1.75),lx=Math.max(X0+8,Math.min(X0+w-8-tw(upl),nE[0])),ly=Math.max(Y0+(wide?40:28),nE[1]);
- const up=pl.map((p,i)=>`<g data-tip="Plocha UAV ${i+1}: týdenní mapy albeda (článek A)">${LD(lx+10,ly+4,p[0]+(i?z*.3:z*.3),p[1]-z/2)}<rect x="${r1(p[0]-z/2)}" y="${r1(p[1]-z/2)}" width="${r1(z)}" height="${r1(z)}" rx="1.5" fill="var(--heat)" fill-opacity=".18" stroke="var(--heat)" stroke-width="1.5"/></g>`).join('');
- o+=up+G('Dvě plochy UAV o rozloze 0,3–1 km² v dolní části údolí: jeden otevřený svah, jeden okraj lesa.',T(lx,ly,upl,'hd','start',' style="fill:var(--heat)"'));
- const g=S(-.012,0);
- o+=G('Vodoměrná stanice Kriegsmatte (uzávěrový profil 1 671 m n. m.): hodinový průtok a během událostí i vzorky toku na izotopy.',`<circle cx="${r1(g[0])}" cy="${r1(g[1])}" r="4.5" fill="var(--water)" stroke="var(--panel)" stroke-width="2"/>${T(g[0]+(wide?-3:7),g[1]-(wide?10:6),'stanice')}`);
- // name, area, north arrow
- const nm=wide?[X0+w-14,Y0+h*.42]:[X0+w-8,Y0+h-24];
- o+=G('Dischma, studované povodí u Davosu: 42,9 km², uzávěrový profil v 1 671 m n. m.',T(nm[0],nm[1],'Dischma','hd','end')+T(nm[0],nm[1]+14,nf(42.9,1)+' km²','tk','end'));
- const na=[X0+w-16,Y0+(wide?26:22)];
- o+=G('Severka: údolí Dischma se odvodňuje k severozápadu do Davosu.',`<path d="M${na[0]} ${na[1]-6}l5 13l-5 -3.5l-5 3.5z" fill="var(--ink)"/>${T(na[0],na[1]-10,'S','tk','middle')}`);
- o+=G('Mapa povodí Dischma (schéma).',T(X0+10,Y0+18,letter,'pl'));
- return o}
-function hydroC(X0,Y0,w,h,letter){let o='';const L=X0+18,R=X0+w-14,T0=Y0+30,B0=Y0+h-38,rb=(B0-T0)*.22,Q0=T0+rb+10;
- const X=t=>L+t/72*(R-L),Y=q=>B0-q*(B0-Q0);
- o+=G('Průtok ve vodoměrné stanici Kriegsmatte (hodinové hodnoty).',T(X0+10,Y0+18,letter,'pl')+T(X0+28,Y0+18,'průtok (m³ s⁻¹)','hd')+`<path d="M${L} ${r1(Q0-4)}V${B0}" stroke="var(--mut)"/>`);
- o+=G(ILLTIP,T(R,Y0+18,ILL,'tk','end'));
- let ax=`<path d="M${L} ${B0}H${R}" stroke="var(--mut)"/>`;[0,24,48,72].forEach(t=>ax+=`<path d="M${r1(X(t))} ${B0}v4" stroke="var(--mut)"/>`+T(X(t),B0+16,nf(t),'tk','middle'));
- o+=G('Hodiny od začátku ilustrační události.',ax+T((L+R)/2,B0+32,'čas (h)','mu','middle'));
- // rain hyetograph hanging from top
- let rb2=`<path d="M${L} ${T0}H${R}" stroke="var(--line)"/>`;for(let t=10;t<30;t+=2){const r=Math.sin((t-9)/20*Math.PI)*.9+.1;rb2+=`<rect x="${r1(X(t)+.5)}" y="${T0}" width="${r1(X(2)-X(0)-1)}" height="${r1(rb*r)}" fill="var(--water)" opacity=".45"/>`}
- o+=G('Intenzita deště (ilustrační)',rb2+T(X(31),T0+rb*.5+4,RAIN,'mu'));
- const hyd=(pk,lag,wd,b)=>t=>b+pk*Math.exp(-(((t-lag)/wd)**2)),obs=hyd(.78,30,9,.12),s0=hyd(.45,34,11,.12),s2=hyd(.74,31,9.5,.12);
- const ln=f=>{let p='';for(let t=0;t<=72;t+=1.5)p+=`${t?'L':'M'}${r1(X(t))} ${r1(Y(f(t)))}`;return p};
- const p0=ln(s0),p2=ln(s2);
- o+=G('S0: model s vlastním albedem, sněhová pokrývka na začátku deště příliš studená, kulminace příliš nízká a pozdní (ilustrační).',`${HIT(p0)}<path d="${p0}" fill="none" stroke="var(--mut)" stroke-width="2" stroke-dasharray="6 4"/>${T(X(45.5),Y(.37),'S0 výchozí','mu')}`);
- o+=G('S2: albedo z měření UAV, blíže pozorované kulminaci (ilustrační).',`${HIT(p2)}<path d="${p2}" fill="none" stroke="var(--water)" stroke-width="2.4"/>${T(X(36.5),Y(.76)+4,'S2 albedo z UAV','hd',null,' style="fill:var(--water)"')}`);
- let ob='';for(let t=3;t<=72;t+=3)ob+=`<circle cx="${r1(X(t))}" cy="${r1(Y(obs(t)))}" r="2.3" fill="var(--ink)" stroke="var(--panel)" stroke-width=".8"/>`;
- o+=G('Pozorovaný průtok (ilustrační)',ob+T(X(23)-7,Y(.55)+4,'pozorovaný',null,'end'));
- return o}
-function shareC(X0,Y0,w,h,letter){let o='';const rows=[['izotopy',.46,'var(--ink)'],['S0',.22,'var(--mut)'],['S2',.42,'var(--water)']];
- const lab=X0+12+Math.max(...rows.map(r=>tw(r[0]))),b0=lab+7,vx=X0+w-12,bmax=Math.max(30,vx-34-b0),rh=Math.max(13,Math.min(17,(h-40)/3)),y0=Y0+30;
- o+=G('Podíl vody události (deště) v průtoku během události: změřený pomocí izotopů, simulovaný ve scénářích S0 a S2.',T(X0+10,Y0+18,letter,'pl')+T(X0+28,Y0+18,'podíl vody události','hd'));
- rows.forEach((b,i)=>{const y=y0+i*rh;o+=`<g data-tip="Podíl vody události: ${b[0]} ${nf(b[1]*100)} % (ilustrační)">${T(lab,y+9,b[0],i?'mu':null,'end')}<rect x="${r1(b0)}" y="${r1(y)}" width="${r1(bmax*b[1]/.6)}" height="10" rx="2" fill="${b[2]}"/>${T(vx,y+9,nf(b[1]*100)+' %','tk','end')}</g>`});
- const ix=b0+bmax*.46/.6;
- o+=G('Čárkovaná čára: odhad z izotopů, měřítko pro modelové běhy.',`<path d="M${r1(ix)} ${r1(y0-3)}V${r1(y0+2*rh+13)}" stroke="var(--ink)" stroke-width="1" stroke-dasharray="2 2"/>`);
- return o}
-[['#figA',figA],['#figB',figB],['#figC',figC]].forEach(([id,f])=>{const el=$(id);if(el){const ro=new ResizeObserver(f);ro.observe(el)}});
+[['#figA',figA],['#figB',figB]].forEach(([id,f])=>{const el=$(id);if(el){const ro=new ResizeObserver(f);ro.observe(el)}});
 
 /* ---------- ideas ---------- */
 const IDEAS=[

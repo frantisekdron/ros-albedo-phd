@@ -72,16 +72,16 @@
   "cs": "terénní sezóna, SLF Davos"
  },
  {
-  "en": "Two core papers: albedo measured by drone (needs a drone) and rain followed with isotopes. The model paper is a backup proposal.",
-  "cs": "Dva hlavní články: albedo měřené dronem (potřebuje dron) a déšť sledovaný pomocí izotopů. Modelový článek je záložní návrh."
+  "en": "Two papers: albedo measured by drone (needs a drone) and rain followed with isotopes.",
+  "cs": "Dva články: albedo měřené dronem (potřebuje dron) a déšť sledovaný pomocí izotopů."
  },
  {
-  "en": ">2 + 1 papers<",
-  "cs": ">2 + 1 články<"
+  "en": ">2 papers<",
+  "cs": ">2 články<"
  },
  {
-  "en": "two core, one backup",
-  "cs": "dva hlavní, jeden záložní"
+  "en": "both first-author",
+  "cs": "oba jako první autor"
  },
  {
   "en": "Supervisor at ČZU and proposed host scientist at SLF. Roles to be agreed today.",
@@ -122,18 +122,6 @@
  {
   "en": "What rain does to darkened snow, and the reverse",
   "cs": "Co dělá déšť se ztmavlým sněhem – a naopak"
- },
- {
-  "en": "Backup proposal, builds on Paper B. Paper C puts the measured albedo into a distributed snow-hydrological model of the Dischma catchment and checks it against discharge and isotopes.",
-  "cs": "Záložní návrh, navazuje na Článek B. Článek C vloží změřené albedo do distribuovaného sněhově-hydrologického modelu povodí Dischma a ověří ho proti průtoku a izotopům."
- },
- {
-  "en": "Paper C · Backup",
-  "cs": "Článek C · Záloha"
- },
- {
-  "en": "Does real albedo improve runoff simulations?",
-  "cs": "Zlepší se simulace odtoku díky skutečnému albedu?"
  },
  {
   "en": "Tools we will use",
@@ -252,44 +240,36 @@
   "cs": ">zadešťovací experiment<"
  },
  {
-  "en": "Two papers and a backup",
-  "cs": "Dva články a jeden záložní"
+  "en": "<h2>Two papers</h2>",
+  "cs": "<h2>Dva články</h2>"
  },
  {
-  "en": "Paper A measures the snow surface (a proposal that needs a drone), Paper B follows the rain through the snowpack with isotopes. Paper C, a model study, is a backup proposal that builds on Paper B.",
-  "cs": "Článek A měří povrch sněhu (návrh, který potřebuje dron), Článek B sleduje pomocí izotopů déšť, který prochází sněhovou pokrývkou. Článek C, modelová studie, je záložní návrh navazující na Článek B."
+  "en": "Paper A measures the snow surface (a proposal that needs a drone), Paper B follows the rain through the snowpack with isotopes.",
+  "cs": "Článek A měří povrch sněhu (návrh, který potřebuje dron), Článek B sleduje pomocí izotopů déšť, který prochází sněhovou pokrývkou."
  },
  {
   "en": "What flows between the papers",
   "cs": "Co si články předávají"
  },
  {
-  "en": "Outputs of Paper A that the other papers use.",
-  "cs": "Výstupy Článku A, které využívají ostatní články."
+  "en": "Outputs of Paper A that Paper B uses.",
+  "cs": "Výstupy Článku A, které využívá Článek B."
  },
  {
   "en": "Albedo maps on flight days, albedo change after each event, and a statistical driver model (age, impurities, liquid water, terrain, canopy) used to extend albedo beyond the flown plots.",
   "cs": "Mapy albeda ze dnů letů, změna albeda po každé události a statistický model řídicích faktorů (stáří, nečistoty, kapalná voda, terén, porost), kterým se albedo rozšíří i mimo nalétané plochy."
  },
  {
-  "en": "Outputs of Paper B that Paper C uses.",
-  "cs": "Výstupy Článku B, které využívá Článek C."
+  "en": "How the results feed into the later field seasons.",
+  "cs": "Jak výsledky poslouží dalším terénním sezónám."
  },
  {
-  "en": "Retention of rain against antecedent energy, albedo drop per event, impurity flushing factors, and event-water fractions that a model must reproduce.",
-  "cs": "Retence deště v závislosti na předchozím přísunu energie, pokles albeda na událost, faktory vyplavování nečistot a podíly dešťové vody, které musí model reprodukovat."
+  "en": "A, B → next seasons",
+  "cs": "A, B → další sezóny"
  },
  {
-  "en": "How Paper C feeds back into the later field seasons.",
-  "cs": "Jak se Článek C promítne zpět do dalších terénních sezón."
- },
- {
-  "en": "C → next seasons",
-  "cs": "C → další sezóny"
- },
- {
-  "en": "Where albedo matters most for runoff, which tells where and when to measure in later years (Czech mountains, or CryoSCOPE sites in Finland and the Himalaya).",
-  "cs": "Kde má albedo na odtok největší vliv, z čehož plyne, kde a kdy měřit v dalších letech (česká pohoří nebo lokality CryoSCOPE ve Finsku a v Himálaji)."
+  "en": "What matters most for rain-on-snow runoff, which tells where and when to measure in later years (Czech mountains, or CryoSCOPE sites in Finland and the Himalaya).",
+  "cs": "Co je pro odtok při dešti na sníh nejdůležitější, z čehož plyne, kde a kdy měřit v dalších letech (česká pohoří nebo lokality CryoSCOPE ve Finsku a v Himálaji)."
  },
  {
   "en": "Manual sampling throughout, so the plan does not depend on a lysimeter. Plots in the lower Dischma valley make rain-on-snow in January–April more likely than at Weissfluhjoch; Weissfluhjoch serves as the high reference station.",
@@ -500,18 +480,6 @@
  {
   "en": "'Paper B: how the antecedent state and impurities change the fate of rain.'",
   "cs": "'Článek B: jak předchozí stav a nečistoty mění osud deště.'"
- },
- {
-  "en": "'C · runoff'",
-  "cs": "'C · odtok'"
- },
- {
-  "en": "'C · runoff in a model'",
-  "cs": "'C · odtok v modelu'"
- },
- {
-  "en": "'Paper C: does the model reproduce discharge and the rain fraction once it knows albedo?'",
-  "cs": "'Článek C: reprodukuje model průtok a podíl dešťové vody, když zná albedo?'"
  },
  {
   "en": ">days before</text>",
@@ -1320,8 +1288,8 @@
   "cs": "Přejít na přehled: celý doktorát na jednom obrázku"
  },
  {
-  "en": "Jump to the papers (two core papers and a backup); click a tile to open one",
-  "cs": "Přejít na články (dva hlavní a jeden záložní); článek otevřete kliknutím na dlaždici"
+  "en": "Jump to the two papers; click a tile to open one",
+  "cs": "Přejít na oba články; článek otevřete kliknutím na dlaždici"
  },
  {
   "en": "Jump to the three calculators",
@@ -1352,8 +1320,8 @@
   "cs": "Pracovní název plánu doktorátu: sledování deště ve sněhové pokrývce pomocí izotopů a jak stav sněhu rozhodne, zda se déšť zadrží, nebo odteče"
  },
  {
-  "en": "Two core first-author papers and a backup proposal that builds on Paper B.",
-  "cs": "Dva hlavní články, vždy jako první autor, a záložní návrh navazující na Článek B."
+  "en": "The two planned first-author papers.",
+  "cs": "Dva plánované články, vždy jako první autor."
  },
  {
   "en": "Interactive teaching calculators: move the sliders and the numbers and drawings update.",
@@ -1474,10 +1442,6 @@
  {
   "en": "' Hover over the parts for details.'",
   "cs": "' Podrobnosti ukáže najetí myší na jednotlivé části.'"
- },
- {
-  "en": "The idea of the whole PhD: sunlight and impurities set the snow surface (A), rain then moves through the pack (B), and a model turns this into runoff (C).",
-  "cs": "Myšlenka celého doktorátu: slunce a nečistoty určí povrch sněhu (A), déšť pak projde sněhovou pokrývkou (B) a model z toho spočítá odtok (C)."
  },
  {
   "en": "Your name. Required: everyone signs their own comment.",
@@ -1681,30 +1645,6 @@
   "cs": "Simulátor deště (ČZU), izotopová laboratoř, místo pro pokusy."
  },
  {
-  "en": "Paper C in brief: a backup proposal that needs the data of Paper B.",
-  "cs": "Článek C v kostce: záložní návrh, který potřebuje data z Článku B."
- },
- {
-  "en": "<b>C</b>Model<small>backup</small>",
-  "cs": "<b>C</b>Model<small>záloha</small>"
- },
- {
-  "en": "After A and B, 2028–2029.",
-  "cs": "Po článcích A a B, 2028–2029."
- },
- {
-  "en": "Does measured albedo improve runoff simulations of the Dischma?",
-  "cs": "Zlepší se simulace odtoku v povodí Dischma díky měřenému albedu?"
- },
- {
-  "en": "Albedo into a distributed snow model, checked against discharge and isotopes.",
-  "cs": "Albedo vložené do distribuovaného modelu sněhu, ověřené průtokem a izotopy."
- },
- {
-  "en": "Data from Paper B and a running model at SLF.",
-  "cs": "Data z Článku B a funkční model na SLF."
- },
- {
   "en": "<h3>Field season: routine plus events</h3>",
   "cs": "<h3>Terénní sezóna: rutina plus události</h3>"
  },
@@ -1765,5 +1705,17 @@
  {
   "en": "Add a comment<span class=\"n\">",
   "cs": "Přidat komentář<span class=\"n\">"
+ },
+ {
+  "en": "narrow?'runoff':'runoff and stream'",
+  "cs": "narrow?'odtok':'odtok a tok'"
+ },
+ {
+  "en": "'Runoff: outflow and stream water; stable isotopes tell how much of it is fresh rain (Paper B).'",
+  "cs": "'Odtok: výtok ze sněhu a voda v toku; stabilní izotopy ukážou, kolik z ní je čerstvý déšť (Článek B).'"
+ },
+ {
+  "en": "The idea of the whole PhD: sunlight and impurities set the snow surface (A), rain then moves through the pack (B) and leaves it as runoff, which isotopes trace.",
+  "cs": "Myšlenka celého doktorátu: slunce a nečistoty určí povrch sněhu (A), déšť pak projde sněhovou pokrývkou (B) a odteče z ní; izotopy ukážou, kudy."
  }
 ]

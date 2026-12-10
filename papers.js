@@ -91,26 +91,9 @@ const ART=[
   '<b>Per experiment:</b> albedo before and after; profiles of temperature, density and liquid water; impurity samples by layer before and after; outflow collected in a pan at the block base every 5–15 min; dye at the end to map flow paths.',
   '<b>Natural events (case studies):</b> trigger at forecast ≥ 10 mm rain with the rain–snow line above the plot. Flights before and after, pit before and within 24 h, sequential rain samples, outflow and stream samples (Dischma at Kriegsmatte [[mag25]]).'],
  analysis:'Retention ratio against antecedent energy (daily albedo from the fixed albedometers × measured radiation). Event-water share by two-component mixing with uncertainty [[gen98]] (Student t for small sample numbers) and the Bayesian HydroMix [[ber20]]. The pre-event end-member is pre-event outflow, not the bulk snow profile, because melt fractionates isotopes [[tay01]] [[rue19]]. Albedo drop per event and an impurity enrichment factor (surface concentration after / before). Shortwave during the storm itself is contested, with turbulent fluxes dominating in open terrain in one study [[gar14]] and simulated net radiation (including longwave, varying by site) in another [[maz08]], so the plan rests on the antecedent energy, which is less ambiguous.',
- out:'Fig. 1 event-water share against antecedent absorbed energy. Fig. 2 impurity profiles before and after rain. Fig. 3 albedo change per event. A tested relationship that Paper C can put into a model.',
+ out:'Fig. 1 event-water share against antecedent absorbed energy. Fig. 2 impurity profiles before and after rain. Fig. 3 albedo change per event. A tested relationship that snow models can use.',
  risk:'Rain-on-snow with large snowpack runoff is commoner in autumn and late spring, and winter snowpacks usually keep part of the rain [[wurT]]: lower plots, and the experiments guarantee data whatever the weather. A lysimeter may not be available: isolated blocks with collection pans and stream sampling replace it.',
- fig:'B',cap:'Schematic. (a) Two isolated snow blocks under the rain simulator receive the same deuterium-labelled rain. Shown is one of two competing hypotheses (H1a): the darkened, wetter block releases more rain, sooner. Under H1b the cold block could pass rain faster along preferential paths. (b) Illustrative breakthrough curves, not data.'},
-{id:'paperC',
- need:['<b>Data and results of Paper B</b>, and the albedo of Paper A if it runs.','<b>A running catchment model</b> at SLF (e.g. Alpine3D or FSM2) and help to set it up.','<b>Open Dischma data 2016–2023</b> (forcing, discharge, snow) [[mag25]].'],tag:'Paper C · Backup proposal · Model · Dischma catchment',
- note:'Backup proposal: it builds on the data and results of Paper B and needs a running catchment model, so it is the least certain part of the plan.',
- t:'Does high-resolution albedo improve rain-on-snow runoff simulations? UAV-informed albedo in a distributed snow-hydrological model, validated with isotopes',
- q:'If a model knows the real albedo, does it predict rain-on-snow runoff better, and for the right reasons?',
- chips:['target: Hydrology and Earth System Sciences, Water Resources Research or Geoscientific Model Development','data: Dischma 2016–2023 + 2027','draft: 2028–2029'],
- why:'Distributed models estimate albedo from snow age and temperature, or take it from coarse satellite data. Errors in albedo accumulate into errors of cold content and liquid water at the moment rain starts, a state that, together with snow depth, strongly influences rain-on-snow runoff [[wur16]]. At SLF, a two-step assimilation (station snow depth, then Sentinel-2 snow cover tuning albedo-decay and redistribution parameters) cut the snow-cover error during melt by about half at observed locations [[obe26]], but snow cover is a coarse proxy for albedo. Rain-on-snow runoff in 58 Swiss catchments has been simulated without impurities [[wur18]], and, to our knowledge, impurity-aware models [[tuz17]] [[zor25]] have not been tested on rain-on-snow. Discharge alone cannot tell whether a model is right for the right reasons; isotope-derived event-water shares help [[ber26]].',
- rq:['<b>RQ1 Sensitivity.</b> How much do simulated cold content and liquid water at rain onset, and the resulting runoff, change between albedo scenarios?',
-  '<b>RQ2 Skill.</b> Does UAV-informed albedo improve peak, volume, timing and event-water share of rain-on-snow events, compared with dry melt days?'],
- design:['<b>Catchment:</b> Dischma (42.9 km², outlet 1 671 m) with an open hourly 100 m dataset of forcing, discharge and snow for 2016–2023, which has no albedo observations [[mag25]]. The 2027 UAV plots sit inside it.',
-  '<b>Model:</b> a distributed energy-balance snow model with runoff, e.g. Alpine3D [[leh06]] or FSM2 [[ess25]]; choice with SLF. Neither gives an event-water share without a water-tracer extension, which has to be added or borrowed from isotope-enabled modelling [[ber26]].',
-  '<b>Scenarios:</b> S0 the model’s own albedo; S1 satellite albedo; S2 UAV albedo on flight days, extended with the driver model from Paper A; S3 S2 plus impurity- and rain-aware albedo change from Paper B. The driver model is calibrated on the 2027 plots; the scenarios run for 2027 and, with satellite inputs, for 2016–2023.',
-  '<b>Validation:</b> UAV snow depth, station snow depth and SWE, discharge at Kriegsmatte, and event-water shares from Paper B and stream isotopes.'],
- analysis:'Skill scores split into rain-on-snow events and dry melt days. Maps of cold content at rain onset show where albedo errors matter. A factorial set-up separates the effect of albedo from that of precipitation input, which the Dischma dataset suggests is still underestimated [[mag25]].',
- out:'Fig. 1 hydrographs of rain-on-snow events under S0–S3. Fig. 2 skill gain against albedo error. Fig. 3 maps of cold content at rain onset.',
- risk:'The UAV plots cover at most about 2 km² of the 42.9 km² catchment, in a single season: upscaling with the driver model, checked against Sentinel-2. Fallback: 1-D SNOWPACK at the plots forced with measured albedo and using the preferential-flow scheme [[wur17]], which still answers RQ1.',
- fig:'C',cap:'Schematic. (a) Albedo from the drone plots is extended over the catchment and fed to the model. (b) Illustrative rain-on-snow hydrograph: the UAV-informed run follows the observed peak. (c) Its event-water share matches the isotopes. Not data.'}];
+ fig:'B',cap:'Schematic. (a) Two isolated snow blocks under the rain simulator receive the same deuterium-labelled rain. Shown is one of two competing hypotheses (H1a): the darkened, wetter block releases more rain, sooner. Under H1b the cold block could pass rain faster along preferential paths. (b) Illustrative breakthrough curves, not data.'}];
 
 $('#paperList').innerHTML=ART.map(a=>`<article class="paper" id="${a.id}" data-c="${a.id}">
  <div class="sh"><div><div class="ptag">${a.tag}</div><h3 style="margin-top:6px">${esc(a.t)}</h3></div></div>
@@ -286,73 +269,7 @@ function chartB(X0,Y0,w,h){let o='';const L=X0+40,R=X0+w-14,T0=Y0+34,B0=Y0+h-40;
  o+=G(ILLTIP,T(R,Y0+18,ILL,'tk','end'));
  return o}
 
-/* ----- Figure C: Dischma catchment map + illustrative hydrograph + event-water share ----- */
-function figC(){const s=$('#figC'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const wide=W>=470;let o=figCss('figC');
- if(wide){const aw=Math.round(W*.46),bh=Math.round(H*.7);o+=mapC(0,0,aw,H,'a',1)+hydroC(aw,0,W-aw,bh,'b')+shareC(aw,bh,W-aw,H-bh,'c')+`<path d="M${aw} 0V${H}M${aw} ${bh}H${W}" stroke="var(--line)"/>`}
- else{const th=Math.round(Math.max(124,H*.4)),mw=Math.round(W*.5);o+=mapC(0,0,mw,th,'a',0)+shareC(mw,0,W-mw,th,'c')+hydroC(0,th,W,H-th,'b')+`<path d="M${mw} 0V${th}M0 ${th}H${W}" stroke="var(--line)"/>`}
- s.innerHTML=o}
-function mapC(X0,Y0,w,h,letter,wide){let o='';
- // valley axis: outlet (NW, near Davos) → head (SE); north up
- const D=[.629,.777],N=[-.777,.629],WM=.2,loc=(u,v)=>[u*D[0]+v*WM*N[0],u*D[1]+v*WM*N[1]];
- const pts=[[0,-.1],[.06,-.3],[.14,-.52],[.24,-.62],[.34,-.7],[.44,-.64],[.54,-.8],[.64,-.86],[.74,-.8],[.84,-.72],[.92,-.56],[.98,-.3],[1.01,0],[.98,.32],[.92,.62],[.84,.84],[.74,.92],[.64,.86],[.54,.76],[.44,.8],[.34,.7],[.24,.58],[.14,.46],[.06,.28],[0,.1]];
- const dn=[];pts.forEach((p,i)=>{const q=pts[(i+1)%pts.length];for(let k=0;k<3;k++){const t=k/3,u=p[0]+(q[0]-p[0])*t,v=p[1]+(q[1]-p[1])*t;dn.push([u,v*(1+.2*(fbm(u*13+(v>0?7:0),3.3)-.5)*Math.min(1,u*6))])}});
- const Q=dn.map(p=>loc(...p)),mnx=Math.min(...Q.map(q=>q[0])),mxx=Math.max(...Q.map(q=>q[0])),mny=Math.min(...Q.map(q=>q[1])),mxy=Math.max(...Q.map(q=>q[1]));
- const m=wide?[48,18,14,14]:[32,8,18,10],aw=w-m[2]-m[3],ah=h-m[0]-m[1],sc=Math.min(aw/(mxx-mnx),ah/(mxy-mny));
- const ox=X0+m[2]+(wide?(aw-(mxx-mnx)*sc)/2:0)-mnx*sc,oy=Y0+m[0]+(ah-(mxy-mny)*sc)/2-mny*sc;
- const S=(u,v)=>{const p=loc(u,v);return [ox+p[0]*sc,oy+p[1]*sc]},P=dn.map(p=>S(...p)),outl=crPath(P,true);
- const vS=u=>.05*Math.sin(7*u)+.03*Math.sin(17*u+1);
- const fC=(x,y)=>{const rx=(x-ox)/sc,ry=(y-oy)/sc,u=rx*D[0]+ry*D[1],v=(rx*N[0]+ry*N[1])/WM,dv=Math.min(1,Math.abs(v-vS(u))),z=.3*Math.max(0,Math.min(1,u))+.7*Math.pow(dv,.8);
-  let a=.7+.2*z;if(v<vS(u))a-=.04*dv;if(z<.3&&u<.5)a-=.06*(1-z/.3);return a+(fbm(u*13,v*2.6)-.5)*.05};
- const xs=P.map(p=>p[0]),ys=P.map(p=>p[1]),cs=3;
- o+=`<defs><clipPath id="clC"><path d="${outl}"/></clipPath></defs>`;
- o+=G('Dischma catchment (42.9 km²) on a model grid; albedo extended from the drone plots with the driver model of Paper A.',`<g clip-path="url(#clC)">${raster(Math.min(...xs)-6,Math.min(...ys)-6,Math.max(...xs)+6,Math.max(...ys)+6,cs,fC,.5,.9,20,['bfC',wide?1.1:.8])}</g>`);
- // stream network: main stream + tributaries
- let st='';const ms=[];for(let u=-.01;u<=.905;u+=.03)ms.push(S(u,vS(u)));const half=Math.round(ms.length*.55);
- st+=`<path d="${crPath(ms.slice(0,half+1),false)}" fill="none" stroke="var(--water)" stroke-width="${wide?2.2:1.8}" stroke-linecap="round"/><path d="${crPath(ms.slice(half),false)}" fill="none" stroke="var(--water)" stroke-width="${wide?1.5:1.2}" stroke-linecap="round"/>`;
- [[.12,-1,.06,.4],[.19,1,.08,.44],[.3,-1,.1,.6],[.39,1,.09,.64],[.5,-1,.12,.72],[.58,1,.1,.68],[.69,-1,.09,.62],[.76,1,.12,.76],[.86,-1,.09,.46],[.88,1,.07,.42]].forEach(([u0,sg,ul,ve],i)=>{const mid=[u0+ul*.45+(hsh(i,3)-.5)*.05,sg*ve*.5+vS(u0)*.5+(hsh(i,7)-.5)*.14];
-  st+=`<path d="${crPath([S(u0+ul,sg*ve),S(...mid),S(u0,vS(u0))],false)}" fill="none" stroke="var(--water)" stroke-width="1" stroke-linecap="round" opacity=".85"/>`;
-  if(ul>.085)st+=`<path d="${crPath([S(u0+ul*.15,sg*ve*.92),S(mid[0]+.012,mid[1]+sg*.12),S(...mid)],false)}" fill="none" stroke="var(--water)" stroke-width=".8" stroke-linecap="round" opacity=".7"/>`});
- o+=G('Dischma stream',st);
- o+=G('Catchment divide: all rain and melt inside it drains to the gauge.',`${HIT(outl)}<path d="${outl}" fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linejoin="round"/>`);
- // UAV plots (lower valley), gauge at outlet
- const pl=[S(.21,-.36),S(.27,.34)],z=Math.max(7,sc*.065);
- const upl='UAV plots',nE=S(.3,wide?-1.25:-1.75),lx=Math.max(X0+8,Math.min(X0+w-8-tw(upl),nE[0])),ly=Math.max(Y0+(wide?40:28),nE[1]);
- const up=pl.map((p,i)=>`<g data-tip="UAV plot ${i+1}: weekly albedo maps (Paper A)">${LD(lx+10,ly+4,p[0]+(i?z*.3:z*.3),p[1]-z/2)}<rect x="${r1(p[0]-z/2)}" y="${r1(p[1]-z/2)}" width="${r1(z)}" height="${r1(z)}" rx="1.5" fill="var(--heat)" fill-opacity=".18" stroke="var(--heat)" stroke-width="1.5"/></g>`).join('');
- o+=up+G('Two UAV plots of 0.3–1 km² in the lower valley: one open slope, one forest edge.',T(lx,ly,upl,'hd','start',' style="fill:var(--heat)"'));
- const g=S(-.012,0);
- o+=G('Gauge Kriegsmatte (outlet 1 671 m): hourly discharge, plus stream isotope samples during events.',`<circle cx="${r1(g[0])}" cy="${r1(g[1])}" r="4.5" fill="var(--water)" stroke="var(--panel)" stroke-width="2"/>${T(g[0]+(wide?-3:7),g[1]-(wide?10:6),'gauge')}`);
- // name, area, north arrow
- const nm=wide?[X0+w-14,Y0+h*.42]:[X0+w-8,Y0+h-24];
- o+=G('Dischma, the study catchment near Davos: 42.9 km², outlet at 1 671 m.',T(nm[0],nm[1],'Dischma','hd','end')+T(nm[0],nm[1]+14,nf(42.9,1)+' km²','tk','end'));
- const na=[X0+w-16,Y0+(wide?26:22)];
- o+=G('North arrow: the Dischma valley drains north-west to Davos.',`<path d="M${na[0]} ${na[1]-6}l5 13l-5 -3.5l-5 3.5z" fill="var(--ink)"/>${T(na[0],na[1]-10,'N','tk','middle')}`);
- o+=G('Map of the Dischma catchment (schematic).',T(X0+10,Y0+18,letter,'pl'));
- return o}
-function hydroC(X0,Y0,w,h,letter){let o='';const L=X0+18,R=X0+w-14,T0=Y0+30,B0=Y0+h-38,rb=(B0-T0)*.22,Q0=T0+rb+10;
- const X=t=>L+t/72*(R-L),Y=q=>B0-q*(B0-Q0);
- o+=G('Discharge at the gauge Kriegsmatte (hourly).',T(X0+10,Y0+18,letter,'pl')+T(X0+28,Y0+18,'discharge (m³ s⁻¹)','hd')+`<path d="M${L} ${r1(Q0-4)}V${B0}" stroke="var(--mut)"/>`);
- o+=G(ILLTIP,T(R,Y0+18,ILL,'tk','end'));
- let ax=`<path d="M${L} ${B0}H${R}" stroke="var(--mut)"/>`;[0,24,48,72].forEach(t=>ax+=`<path d="M${r1(X(t))} ${B0}v4" stroke="var(--mut)"/>`+T(X(t),B0+16,nf(t),'tk','middle'));
- o+=G('Hours from the start of the illustrative event.',ax+T((L+R)/2,B0+32,'time (h)','mu','middle'));
- // rain hyetograph hanging from top
- let rb2=`<path d="M${L} ${T0}H${R}" stroke="var(--line)"/>`;for(let t=10;t<30;t+=2){const r=Math.sin((t-9)/20*Math.PI)*.9+.1;rb2+=`<rect x="${r1(X(t)+.5)}" y="${T0}" width="${r1(X(2)-X(0)-1)}" height="${r1(rb*r)}" fill="var(--water)" opacity=".45"/>`}
- o+=G('Rain intensity (illustrative)',rb2+T(X(31),T0+rb*.5+4,RAIN,'mu'));
- const hyd=(pk,lag,wd,b)=>t=>b+pk*Math.exp(-(((t-lag)/wd)**2)),obs=hyd(.78,30,9,.12),s0=hyd(.45,34,11,.12),s2=hyd(.74,31,9.5,.12);
- const ln=f=>{let p='';for(let t=0;t<=72;t+=1.5)p+=`${t?'L':'M'}${r1(X(t))} ${r1(Y(f(t)))}`;return p};
- const p0=ln(s0),p2=ln(s2);
- o+=G('S0: model with its own albedo, snowpack too cold at rain onset, peak too low and late (illustrative).',`${HIT(p0)}<path d="${p0}" fill="none" stroke="var(--mut)" stroke-width="2" stroke-dasharray="6 4"/>${T(X(45.5),Y(.37),'S0 default','mu')}`);
- o+=G('S2: UAV-informed albedo, closer to the observed peak (illustrative).',`${HIT(p2)}<path d="${p2}" fill="none" stroke="var(--water)" stroke-width="2.4"/>${T(X(36.5),Y(.76)+4,'S2 UAV albedo','hd',null,' style="fill:var(--water)"')}`);
- let ob='';for(let t=3;t<=72;t+=3)ob+=`<circle cx="${r1(X(t))}" cy="${r1(Y(obs(t)))}" r="2.3" fill="var(--ink)" stroke="var(--panel)" stroke-width=".8"/>`;
- o+=G('Observed discharge (illustrative)',ob+T(X(23)-7,Y(.55)+4,'observed',null,'end'));
- return o}
-function shareC(X0,Y0,w,h,letter){let o='';const rows=[['isotopes',.46,'var(--ink)'],['S0',.22,'var(--mut)'],['S2',.42,'var(--water)']];
- const lab=X0+12+Math.max(...rows.map(r=>tw(r[0]))),b0=lab+7,vx=X0+w-12,bmax=Math.max(30,vx-34-b0),rh=Math.max(13,Math.min(17,(h-40)/3)),y0=Y0+30;
- o+=G('Share of event water (rain) in streamflow during the event: measured with isotopes, simulated by S0 and S2.',T(X0+10,Y0+18,letter,'pl')+T(X0+28,Y0+18,'event-water share','hd'));
- rows.forEach((b,i)=>{const y=y0+i*rh;o+=`<g data-tip="Event-water share: ${b[0]} ${nf(b[1]*100)} % (illustrative)">${T(lab,y+9,b[0],i?'mu':null,'end')}<rect x="${r1(b0)}" y="${r1(y)}" width="${r1(bmax*b[1]/.6)}" height="10" rx="2" fill="${b[2]}"/>${T(vx,y+9,nf(b[1]*100)+' %','tk','end')}</g>`});
- const ix=b0+bmax*.46/.6;
- o+=G('Dashed line: the isotope estimate, the benchmark for the model runs.',`<path d="M${r1(ix)} ${r1(y0-3)}V${r1(y0+2*rh+13)}" stroke="var(--ink)" stroke-width="1" stroke-dasharray="2 2"/>`);
- return o}
-[['#figA',figA],['#figB',figB],['#figC',figC]].forEach(([id,f])=>{const el=$(id);if(el){const ro=new ResizeObserver(f);ro.observe(el)}});
+[['#figA',figA],['#figB',figB]].forEach(([id,f])=>{const el=$(id);if(el){const ro=new ResizeObserver(f);ro.observe(el)}});
 
 /* ---------- ideas ---------- */
 const IDEAS=[

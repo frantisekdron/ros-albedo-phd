@@ -73,28 +73,6 @@ window.UNC=[
 ]
 },
 {
-"id": "gap-impurity-models-ros",
-"en": {
-"claim": "Impurity-aware snow models have not been tested on rain-on-snow, and the Swiss 58-catchment rain-on-snow simulations ran without impurities.",
-"why": "This is a 'to our knowledge' claim. The Würzer & Jonas 2018 abstract does not mention impurities, so 'without impurities' is inferred from SNOWPACK's standard albedo scheme. The Crocus (Tuzet 2017) and GLASS (Zorzetto 2025) papers do not cover rain-on-snow, but later applications might.",
-"check": "Search Crocus/SURFEX, GLASS and SNICAR-coupled land models together with rain-on-snow, and read the SNOWPACK albedo set-up in the full text of Würzer & Jonas 2018.",
-"depends": "Novelty of Paper C, especially scenario S3 (impurity- and rain-aware albedo)."
-},
-"cs": {
-"claim": "Modely sněhu s nečistotami zatím nikdo netestoval na dešti na sníh a švýcarské simulace deště na sníh pro 58 povodí běžely bez nečistot.",
-"why": "Je to tvrzení „podle našich znalostí“. Abstrakt Würzer & Jonas 2018 nečistoty vůbec nezmiňuje, takže „bez nečistot“ je jen odvozené ze standardního schématu albeda v SNOWPACKu. Práce o Crocusu (Tuzet 2017) a GLASS (Zorzetto 2025) déšť na sníh neřeší, pozdější aplikace ale mohou.",
-"check": "Vyhledat Crocus/SURFEX, GLASS a modely povrchu se SNICARem ve spojení s deštěm na sníh. V plném textu Würzer & Jonas 2018 ověřit nastavení albeda ve SNOWPACKu.",
-"depends": "Novost článku C, hlavně scénář S3 (albedo zohledňující nečistoty a déšť)."
-},
-"at": [
-{
-"sec": "paperC",
-"tag": "p",
-"i": 3
-}
-]
-},
-{
 "id": "ros-events-jan-may",
 "en": {
 "claim": "About three rain-on-snow storms per January–May season can be expected at the lower Dischma plots, more than at Weissfluhjoch.",
@@ -194,50 +172,6 @@ window.UNC=[
 "sec": "tp1",
 "tag": "p",
 "i": 0
-}
-]
-},
-{
-"id": "event-water-model-extension",
-"en": {
-"claim": "Neither Alpine3D nor FSM2 gives an event-water share without a tracer extension that has to be added or borrowed.",
-"why": "This is plausible but not confirmed in the model documentation. No isotope or tracer module for SNOWPACK/Alpine3D was found. An isotope-enabled FSM ('FSM-Iso', Wang & Ala-aho, EGU26-2596) exists only as a conference abstract.",
-"check": "Ask SLF (Snow Processes, OSHD) whether Alpine3D or FSM2oshd has water-age or tracer options, and contact Ala-aho (University of Oulu, also a CryoSCOPE beneficiary) about FSM-Iso.",
-"depends": "The event-water validation of Paper C (RQ2) and its workload."
-},
-"cs": {
-"claim": "Alpine3D ani FSM2 nedají podíl dešťové vody bez rozšíření o stopovač, které je nutné doprogramovat nebo převzít.",
-"why": "Je to pravděpodobné, ale v dokumentaci modelů nepotvrzené. Izotopový ani stopovací modul pro SNOWPACK/Alpine3D jsme nenašli. Izotopová verze FSM („FSM-Iso“, Wang & Ala-aho, EGU26-2596) existuje zatím jen jako konferenční abstrakt.",
-"check": "Zeptat se na SLF (skupina Snow Processes, OSHD), zda Alpine3D nebo FSM2oshd umí sledovat stáří vody nebo stopovač. Kontaktovat Ala-aha (Univerzita v Oulu, také partner CryoSCOPE) kvůli FSM-Iso.",
-"depends": "Ověření pomocí vody události v článku C (RQ2) a jeho pracnost."
-},
-"at": [
-{
-"sec": "paperC",
-"tag": "li",
-"i": 4
-}
-]
-},
-{
-"id": "plots-in-gauged-catchment",
-"en": {
-"claim": "The lower-Dischma UAV plots will lie inside the gauged Dischma catchment and can be accessed and flown.",
-"why": "No plots have been chosen yet. The Kriegsmatte gauge is at 1671 m, so the lowest part of the valley between Davos Dorf and the gauge lies outside the catchment. Access, landowner consent and permits are open (question 1 for today).",
-"check": "Overlay candidate plots on the catchment polygon of the Dischma dataset (Magnusson et al. 2025), keep them above 1671 m and ask SLF about access and permits.",
-"depends": "Paper C's use of the 2027 plots for upscaling and validation; the plot design of Paper A."
-},
-"cs": {
-"claim": "Plochy pro drony v dolní části Dischmy budou ležet uvnitř povodí nad vodoměrnou stanicí a půjde na ně dostat a létat nad nimi.",
-"why": "Plochy zatím nejsou vybrané. Vodoměrná stanice Kriegsmatte je ve výšce 1671 m, takže nejnižší část údolí mezi Davos Dorf a stanicí leží mimo povodí. Přístup, souhlas vlastníků a povolení jsou otevřené (otázka 1 pro dnešek).",
-"check": "Zakreslit kandidátní plochy do polygonu povodí z datové sady Dischma (Magnusson et al. 2025), držet je nad 1671 m a zeptat se SLF na přístup a povolení.",
-"depends": "Využití ploch z roku 2027 v článku C pro převod na celé povodí a validaci; uspořádání ploch v článku A."
-},
-"at": [
-{
-"sec": "paperC",
-"tag": "li",
-"i": 3
 }
 ]
 },
