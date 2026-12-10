@@ -44,8 +44,8 @@
   "cs": "Návrh k diskusi"
  },
  {
-  "en": "meeting with Roman Juras and Harsh Beria, 10 December 2026 · comment on any section with the dashed button",
-  "cs": "schůzka s Romanem Jurasem a Harshem Beriou, 10. prosince 2026 · ke každé části lze připojit komentář čárkovaným tlačítkem"
+  "en": "meeting with Roman Juras and Harsh Beria, 10 December 2026",
+  "cs": "schůzka s Romanem Jurasem a Harshem Beriou, 10. prosince 2026"
  },
  {
   "en": "From albedo pixels to rain-on-snow runoff",
@@ -1261,10 +1261,6 @@
   "cs": "Napište k této části pracovní komentář. Odešle se autorům a zobrazí se zde."
  },
  {
-  "en": "'Comment<",
-  "cs": "'Komentář<"
- },
- {
   "en": "\"Your name\"",
   "cs": "\"Vaše jméno\"",
   "all": true
@@ -1501,8 +1497,8 @@
   "cs": ">Nejisté</a>"
  },
  {
-  "en": "uncertain:'Uncertain',tp0:'Tool: albedo → runoff',tp1:'Tool: how many samples?',tp2:'Tool: season planner',questions:'Questions for Harsh'",
-  "cs": "uncertain:'Nejisté',tp0:'Nástroj: albedo → odtok',tp1:'Nástroj: kolik vzorků?',tp2:'Nástroj: plánovač sezóny',questions:'Otázky pro Harshe'"
+  "en": "uncertain:'Uncertain',tp0:'Tool: albedo → runoff',tp1:'Tool: how many samples?',tp2:'Tool: season planner',questions:'Questions for Dr. Harsh Beria'",
+  "cs": "uncertain:'Nejisté',tp0:'Nástroj: albedo → odtok',tp1:'Nástroj: kolik vzorků?',tp2:'Nástroj: plánovač sezóny',questions:'Otázky pro Dr. Harshe Beriu'"
  },
  {
   "en": "Uncertain: not yet 100 % verified",
@@ -1723,8 +1719,8 @@
   "all": true
  },
  {
-  "en": "Questions for Harsh</h2>",
-  "cs": "Otázky pro Harshe</h2>"
+  "en": "Questions for Dr. Harsh Beria</h2>",
+  "cs": "Otázky pro Dr. Harshe Beriu</h2>"
  },
  {
   "en": "To know what is available and feasible in 2027.",
@@ -1739,15 +1735,35 @@
   "cs": "Saharský prach: odebírá SLF vzorky při prachových událostech a zajímalo by je, jak prach mění to, co déšť ve sněhové pokrývce udělá? Ztmavení sněhu prachem je dobře prozkoumané, kombinace s deštěm podle našich znalostí mnohem méně."
  },
  {
-  "en": "questions:'Jump to the questions for Harsh'",
-  "cs": "questions:'Přejít na otázky pro Harshe'"
+  "en": "questions:'Jump to the questions for Dr. Harsh Beria'",
+  "cs": "questions:'Přejít na otázky pro Dr. Harshe Beriu'"
  },
  {
-  "en": "questions:'What to ask Harsh, so that we know what is available and feasible.'",
-  "cs": "questions:'Na co se zeptat Harshe, abychom věděli, co je k dispozici a co je proveditelné.'"
+  "en": "questions:'What to ask Dr. Harsh Beria (SLF), so that we know what is available and feasible.'",
+  "cs": "questions:'Na co se zeptat Dr. Harshe Berii (SLF), abychom věděli, co je k dispozici a co je proveditelné.'"
  },
  {
   "en": "What is needed: equipment, people, data and permissions the paper relies on",
   "cs": "Co je potřeba: vybavení, lidé, data a povolení, na kterých článek stojí"
+ },
+ {
+  "en": "Comments are open to everyone with the link: supervisors, colleagues and the student.",
+  "cs": "Komentovat může každý, kdo má odkaz: školitelé, kolegové i doktorandka."
+ },
+ {
+  "en": "<p><b>Everyone is welcome to join in.</b> Every section has an <b>Add a comment</b> button: write a note, a correction, a question or an idea. Sign with your name; each comment is saved and shown on this page for everyone with the link.</p>",
+  "cs": "<p><b>Zapojit se může každý.</b> U každé části je tlačítko <b>Přidat komentář</b>: napište poznámku, opravu, otázku nebo nápad. Podepište se jménem; každý komentář se uloží a zobrazí na této stránce všem, kdo mají odkaz.</p>"
+ },
+ {
+  "en": "Opens the comment box for the overview",
+  "cs": "Otevře pole pro komentář k přehledu"
+ },
+ {
+  "en": "Add a comment</button></div>",
+  "cs": "Přidat komentář</button></div>"
+ },
+ {
+  "en": "Add a comment<span class=\"n\">",
+  "cs": "Přidat komentář<span class=\"n\">"
  }
 ]

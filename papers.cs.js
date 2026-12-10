@@ -62,7 +62,7 @@ $('#refList').innerHTML=REF.map(r=>`<li id="r-${r[0]}">${esc(r[2])}${r[3]?` <a h
 const ART=[
 {id:'paperA',
  need:['<b>Dron</b> s dvojicí pyranometrů nahoru a dolů (albedometr), ideálně i s multispektrální kamerou.','<b>Pilot:</b> pilot ze SLF, nebo vlastní průkaz pilota dronu podle pravidel EU, který si udělám v Česku před sezónou.','<b>Přístup a povolení</b> pro dvě plochy v dolní části údolí Dischma.','<b>Vybavení na zemi:</b> pevný albedometr na každé ploše, GNSS, výbava pro sněhový profil a lahvičky na vzorky.'],tag:'Článek A · Měření · návrh, potřebuje dron · Davos, leden–květen 2027',
- note:'Návrh: článek počítá s tím, že na SLF bude k dispozici dron s albedometrem a pilot. To je jedna z otázek pro Harshe.',
+ note:'Návrh: článek počítá s tím, že na SLF bude k dispozici dron s albedometrem a pilot. To je jedna z otázek pro Dr. Beriu.',
  t:'Albedo sezonního alpského sněhu z UAV v metrovém měřítku od poloviny zimy do odtání: variabilita, řídicí faktory a otisk nečistot pohlcujících světlo',
  q:'Jak výrazně se albedo sněhu liší v rámci jednoho svahu během jedné sezony a co tyto rozdíly způsobuje?',
  chips:['cílový časopis: The Cryosphere nebo Remote Sensing of Environment','data: sezona 2027','rukopis: podzim 2027'],

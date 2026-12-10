@@ -67,7 +67,9 @@ input[type=range].h{accent-color:var(--heat)}input[type=range].d{accent-color:va
 section{scroll-margin-top:56px}
 .sh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}.sh h2{margin-right:auto}
 .sub{color:var(--mut);max-width:72ch}
-.cbtn{font:inherit;font-size:14px;border:1px dashed var(--mut);background:transparent;color:var(--ink);border-radius:18px;padding:5px 12px;cursor:pointer;min-height:34px}
+.cbtn{font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--dust);background:var(--dlt);color:var(--ink);border-radius:18px;padding:5px 14px 5px 11px;cursor:pointer;min-height:34px;display:inline-flex;align-items:center;gap:6px}.cbtn:hover,.cbtn:focus-visible{background:var(--dust);color:#fff}.cbtn .ci,.cinv .ci{width:18px;height:18px;flex:none}
+.cinv{display:flex;align-items:center;gap:14px;border:1.5px solid var(--dust);background:var(--dlt);border-radius:var(--r);padding:11px 16px;margin:0 0 18px}.cinv>.ci{width:30px;height:30px;color:var(--dust)}.cinv p{margin:0;flex:1;font-size:15.5px;line-height:1.45}.cinv .btn{flex:none;display:inline-flex;align-items:center;gap:6px;font-weight:600}
+@media(max-width:700px){.cinv{flex-wrap:wrap}.cinv .btn{width:100%;justify-content:center}}
 .cbtn .n:not(:empty){background:var(--dust);color:#fff;border-radius:10px;padding:0 7px;margin-left:6px;font-size:12px}
 .cbox{border:1px solid var(--dust);background:color-mix(in srgb,var(--dlt) 50%,var(--bg));border-radius:var(--r);padding:12px 14px;margin:10px 0 16px}
 .cbox ul{list-style:none;margin:0 0 8px;padding:0}.cbox li{border-bottom:1px solid var(--line);padding:6px 0;font-size:15px}.cbox li p{margin:2px 0}.cbox time{color:var(--mut);font-size:13px}.cbox .empty{color:var(--mut)}
@@ -135,14 +137,15 @@ footer{font-size:14px;color:var(--mut)}
 @media(max-width:900px){.hero,.pgrid,.tgrid{grid-template-columns:minmax(0,1fr)}.links{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.keys{grid-template-columns:repeat(2,minmax(0,1fr))}.tools,.papers3{grid-template-columns:minmax(0,1fr)}.ideas,.asks{grid-template-columns:minmax(0,1fr)}.cbox form{grid-template-columns:minmax(0,1fr)}nav .wrap a.o{display:none}}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:600;color:var(--mut)}}
-@media print{nav,.cbtn,.cbox,.tools,.tpanel,.ftog{display:none}.fbody,#paperList article{display:block!important}}
+@media print{nav,.cbtn,.cbox,.cinv,.tools,.tpanel,.ftog{display:none}.fbody,#paperList article{display:block!important}}
 </style>
 </head>
 <body>
 <nav><div class="wrap"><b data-tip="Pracovní verze plánu doktorského výzkumu. Ke všemu na této stránce lze napsat komentář.">Plán PhD · albedo sněhu a déšť na sníh</b><a href="#overview">Přehled</a><a href="#papers">Články</a><a href="#campaign">Plán</a><a href="#questions">Otázky</a><a href="#refs" class="o">Literatura</a><a href="#tools" class="o">Nástroje</a><a href="#people" class="o">Lidé</a><a href="#ideas" class="o">Náměty</a><a href="#uncertain" class="o">Nejisté</a><span class="lang" role="group" aria-label="Jazyk"><a href="index.html" hreflang="en" lang="en" data-tip="English version of this page">EN</a><b aria-current="true">CS</b></span></div></nav>
 
 <header class="band" id="overview" data-c="overview"><div class="wrap">
- <div class="status"><b>Návrh k diskusi</b> · schůzka s Romanem Jurasem a Harshem Beriou, 10. prosince 2026 · ke každé části lze připojit komentář čárkovaným tlačítkem</div>
+ <div class="status"><b>Návrh k diskusi</b> · schůzka s Romanem Jurasem a Harshem Beriou, 10. prosince 2026</div>
+ <div class="cinv" data-tip="Komentovat může každý, kdo má odkaz: školitelé, kolegové i doktorandka."><svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.5h8M8 11.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><p><b>Zapojit se může každý.</b> U každé části je tlačítko <b>Přidat komentář</b>: napište poznámku, opravu, otázku nebo nápad. Podepište se jménem; každý komentář se uloží a zobrazí na této stránce všem, kdo mají odkaz.</p><button class="btn pri" type="button" id="cinvGo" data-tip="Otevře pole pro komentář k přehledu"><svg class="ci" style="width:16px;height:16px" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.5h8M8 11.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Přidat komentář</button></div>
  <div class="hero">
   <div>
    <p class="who" data-tip="Kdo prezentuje: doktorandka (ČZU Praha)">Mgr. Barbora Fürychová, MSc.</p>
@@ -302,7 +305,7 @@ footer{font-size:14px;color:var(--mut)}
 </div></section>
 
 <section class="band" id="questions" data-c="questions"><div class="wrap">
- <div class="sh"><h2>Otázky pro Harshe</h2></div>
+ <div class="sh"><h2>Otázky pro Dr. Harshe Beriu</h2></div>
  <p class="sub">Abychom věděli, co je v roce 2027 k dispozici a co je proveditelné.</p>
  <ol class="asks">
   <li>Na které plochy mám přístup a kde smím létat (Dischma, Weissfluhjoch) a kdo má povolení?</li>
@@ -585,7 +588,7 @@ window.ROS={$, $$, esc, nf, rnd:()=>rnd(), seed:v=>sd=v};
 }
 </script>
 <script src="uncertain.js?v=2"></script>
-<script src="papers.cs.js?v=1210d"></script>
+<script src="papers.cs.js?v=1210e"></script>
 <script>
 {
 const {$, $$, esc}=window.ROS;
@@ -621,10 +624,10 @@ function gloss(root){const seen=new WeakMap(),q=[];const SK='svg,button,a,label,
 
 /* ---------- comments ---------- */
 const TV='ros-albedo-f7089552aa20';
-const NAME={overview:'Přehled',tools:'Nástroje',paperA:'Článek A',paperB:'Článek B',paperC:'Článek C',campaign:'Plán 2027',people:'Lidé a otázky',ideas:'Fakta a náměty',refs:'Literatura',uncertain:'Nejisté',tp0:'Nástroj: albedo → odtok',tp1:'Nástroj: kolik vzorků?',tp2:'Nástroj: plánovač sezóny',questions:'Otázky pro Harshe'};
+const NAME={overview:'Přehled',tools:'Nástroje',paperA:'Článek A',paperB:'Článek B',paperC:'Článek C',campaign:'Plán 2027',people:'Lidé a otázky',ideas:'Fakta a náměty',refs:'Literatura',uncertain:'Nejisté',tp0:'Nástroj: albedo → odtok',tp1:'Nástroj: kolik vzorků?',tp2:'Nástroj: plánovač sezóny',questions:'Otázky pro Dr. Harshe Beriu'};
 let CM=[];const kc=c=>c.s+'|'+c.t+'|'+(c.n||'');
 $$('[data-c]').forEach(sec=>{const id=sec.dataset.c,head=sec.querySelector('.sh');if(!head)return;
- const b=document.createElement('button');b.className='cbtn';b.type='button';b.dataset.tip='Napište k této části pracovní komentář. Odešle se autorům a zobrazí se zde.';b.innerHTML='Komentář<span class="n"></span>';head.appendChild(b);
+ const b=document.createElement('button');b.className='cbtn';b.type='button';b.dataset.tip='Napište k této části pracovní komentář. Odešle se autorům a zobrazí se zde.';b.innerHTML='<svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.5h8M8 11.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Přidat komentář<span class="n"></span>';head.appendChild(b);
  const box=document.createElement('div');box.className='cbox';box.hidden=true;box.innerHTML=`<ul class="clist"></ul><form><input id="cn_${id}" data-tip="Vaše jméno. Povinné: každý podepisuje svůj komentář." placeholder="Vaše jméno (povinné)" autocomplete="off" aria-label="Vaše jméno" required minlength="2" maxlength="60"><textarea id="ct_${id}" data-tip="Váš komentář k této části" placeholder="Komentář k části „${NAME[id]||id}“" aria-label="Komentář" required maxlength="4000"></textarea><button class="btn pri" type="submit" data-tip="Odeslat komentář: dostanou ho autoři a zůstane na této stránce">Odeslat</button></form><p class="cnote">Každý podepisuje svůj komentář sám: jméno pokaždé napište. Komentáře se ukládají a zobrazují na této stránce všem, kdo mají odkaz.</p><p class="cstat" role="status" aria-live="polite"></p>`;head.after(box);
  b.addEventListener('click',()=>{box.hidden=!box.hidden;if(!box.hidden)box.querySelector('input').focus()});
  box.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();const ni=box.querySelector('input'),ti=box.querySelector('textarea'),st=box.querySelector('.cstat'),n=ni.value.trim(),t=ti.value.trim();
@@ -632,6 +635,7 @@ $$('[data-c]').forEach(sec=>{const id=sec.dataset.c,head=sec.querySelector('.sh'
   st.className='cstat';st.textContent='Odesílám…';const ok=await send(id,n,t);
   if(ok){ni.value='';ti.value='';st.className='cstat ok';st.textContent='Uloženo. Děkujeme, '+n+'. Další člověk může přidat svůj komentář.'}
   else{st.className='cstat err';st.textContent='Nepodařilo se odeslat (chybí připojení?). Text zůstal v políčku, zkuste to prosím znovu.'}})});
+$('#cinvGo')?.addEventListener('click',()=>{const box=$('#overview .cbox');if(!box)return;if(box.hidden)$('#overview .cbtn').click();box.scrollIntoView({block:'center',behavior:'smooth'});setTimeout(()=>box.querySelector('input').focus({preventScroll:true}),350)});
 function render(){renderU();$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,L=CM.filter(c=>c.s===id),n=sec.querySelector('.cbtn .n'),ul=sec.querySelector('.clist');if(n)n.textContent=L.length||'';
  if(ul)ul.innerHTML=L.length?L.map(c=>`<li><b>${esc(c.n||'Anonym')}</b> <time>${esc(new Date(c.d).toLocaleString('cs-CZ',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</time><p>${esc(c.t)}</p></li>`).join(''):'<li class="empty">Zatím žádné komentáře. Buďte první.</li>'})}
 async function load(){const seen=new Set(),all=[];const add=c=>{if(!c||!c.s||!c.t)return;const k=kc(c);if(seen.has(k))return;seen.add(k);all.push(c)};
@@ -648,10 +652,10 @@ load();
 
 /* ---------- a tooltip on everything (by structure, so EN and CS behave the same) ---------- */
 {const T=(el,t)=>{if(el&&t&&!el.closest('[data-tip]'))el.dataset.tip=t};
- const NAV={overview:'Přejít na přehled: celý doktorát na jednom obrázku',papers:'Přejít na tři články; článek otevřete kliknutím na dlaždici',tools:'Přejít na tři kalkulačky',campaign:'Přejít na plán: kdy, co, jak a co je potřeba',people:'Přejít na lidi a na to, na čem práce staví',ideas:'Přejít na fakta a náměty k diskusi',refs:'Přejít na seznam citované literatury',uncertain:'Přejít na tvrzení, která ještě nejsou ověřená na 100 %',questions:'Přejít na otázky pro Harshe'};
+ const NAV={overview:'Přejít na přehled: celý doktorát na jednom obrázku',papers:'Přejít na tři články; článek otevřete kliknutím na dlaždici',tools:'Přejít na tři kalkulačky',campaign:'Přejít na plán: kdy, co, jak a co je potřeba',people:'Přejít na lidi a na to, na čem práce staví',ideas:'Přejít na fakta a náměty k diskusi',refs:'Přejít na seznam citované literatury',uncertain:'Přejít na tvrzení, která ještě nejsou ověřená na 100 %',questions:'Přejít na otázky pro Dr. Harshe Beriu'};
  $$('nav .wrap>a[href^="#"]').forEach(a=>T(a,NAV[a.getAttribute('href').slice(1)]));
  T($('h1'),'Pracovní název plánu doktorátu: od albeda změřeného dronem k lepší simulaci odtoku, když prší na sníh');
- const SEC={papers:'Tři plánované články, vždy jako první autor; každý navazuje na předchozí.',tools:'Interaktivní výukové kalkulačky: posuňte posuvníky a čísla i obrázky se přepočítají.',campaign:'Kdy, co, jak a co je potřeba u každého článku a terénní sezóna 2027 na SLF v Davosu.',people:'Školitel a hostitelé a data a předchozí práce, na kterých doktorát staví.',ideas:'Ověřená fakta a otevřené náměty, o kterých stojí za to na schůzce mluvit.',refs:'Všechna citovaná díla s odkazy na originály (DOI).',uncertain:'Tvrzení, která ještě nejsou ověřená na 100 %, s tlačítky pro potvrzení, opravu nebo vyřazení.',questions:'Na co se zeptat Harshe, abychom věděli, co je k dispozici a co je proveditelné.'};
+ const SEC={papers:'Tři plánované články, vždy jako první autor; každý navazuje na předchozí.',tools:'Interaktivní výukové kalkulačky: posuňte posuvníky a čísla i obrázky se přepočítají.',campaign:'Kdy, co, jak a co je potřeba u každého článku a terénní sezóna 2027 na SLF v Davosu.',people:'Školitel a hostitelé a data a předchozí práce, na kterých doktorát staví.',ideas:'Ověřená fakta a otevřené náměty, o kterých stojí za to na schůzce mluvit.',refs:'Všechna citovaná díla s odkazy na originály (DOI).',uncertain:'Tvrzení, která ještě nejsou ověřená na 100 %, s tlačítky pro potvrzení, opravu nebo vyřazení.',questions:'Na co se zeptat Dr. Harshe Berii (SLF), abychom věděli, co je k dispozici a co je proveditelné.'};
  Object.entries(SEC).forEach(([id,t])=>{const x=document.getElementById(id);if(x)T(x.querySelector('h2'),t+(x.classList.contains('fold')?' Kliknutím otevřete nebo zavřete.':''))});
  $$('.ftog').forEach(b=>T(b,b.getAttribute('aria-label')));
  const H4=['Úvod: proč je otázka důležitá a jakou mezeru v poznání článek zaplní','Výzkumné otázky (RQ), na které článek odpovídá, a hypotézy (H), které testuje','Uspořádání: kde, jak často a jakými přístroji se sbírají data','Analýza: jak se data zpracují a statisticky otestují','Očekávané výstupy: co článek přinese','Rizika a záložní plán, když něco nevyjde','Co je potřeba: vybavení, lidé, data a povolení, na kterých článek stojí'];

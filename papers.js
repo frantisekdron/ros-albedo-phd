@@ -62,7 +62,7 @@ $('#refList').innerHTML=REF.map(r=>`<li id="r-${r[0]}">${esc(r[2])}${r[3]?` <a h
 const ART=[
 {id:'paperA',
  need:['<b>Drone</b> with an upward and downward pyranometer pair (albedometer), ideally also a multispectral camera.','<b>Pilot:</b> an SLF pilot, or an EU drone pilot certificate that I obtain in the Czech Republic before the season.','<b>Access and permits</b> for two plots in the lower Dischma valley.','<b>Ground equipment:</b> a fixed albedometer per plot, GNSS, snow-pit kit and sample bottles.'],tag:'Paper A · Measure · proposal, needs a drone · Davos, January–May 2027',
- note:'Proposal: this paper assumes that a drone with an albedometer, and a pilot, are available at SLF. That is one of the questions for Harsh.',
+ note:'Proposal: this paper assumes that a drone with an albedometer, and a pilot, are available at SLF. That is one of the questions for Dr. Beria.',
  t:'Metre-scale UAV albedo of seasonal Alpine snow from mid-winter to melt-out: variability, drivers and the imprint of light-absorbing impurities',
  q:'How much does snow albedo vary across one slope over one season, and what makes it vary?',
  chips:['target: The Cryosphere or Remote Sensing of Environment','data: 2027 season','draft: autumn 2027'],
