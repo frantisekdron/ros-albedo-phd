@@ -73,6 +73,23 @@ section{scroll-margin-top:56px}
 .cbox form{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:8px}
 .cbox input,.cbox textarea{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
 .cbox textarea{min-height:44px;resize:vertical}
+.next{display:flex;gap:10px;align-items:baseline;margin:20px 0 0;padding:10px 14px;border:1px dashed var(--line);border-radius:var(--r);font-size:14.5px;color:var(--mut)}.next b{color:var(--ink)}
+.unc{display:grid;gap:14px;margin-top:14px}
+.ui{border:1px solid var(--line);border-left:4px solid var(--dust);border-radius:var(--r);padding:14px 16px;background:var(--bg)}
+.ui.s-ok{border-left-color:var(--leaf)}.ui.s-edit{border-left-color:var(--water)}.ui.s-del{border-left-color:var(--heat)}
+.ui h4{margin:0 0 6px;font-size:16.5px;line-height:1.4}.ui p{margin:4px 0;font-size:15px}.ui p b{color:var(--mut);font-weight:600}
+.uact{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.uact button{all:unset;cursor:pointer;font-size:14px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+.uact button[data-a=ok]:hover,.uact button[data-a=ok][aria-pressed=true]{border-color:var(--leaf);color:var(--leaf)}.uact button[data-a=edit]:hover,.uact button[data-a=edit][aria-pressed=true]{border-color:var(--water);color:var(--water)}.uact button[data-a=del]:hover,.uact button[data-a=del][aria-pressed=true]{border-color:var(--heat);color:var(--heat)}.uact button:focus-visible{outline:2px solid var(--water)}
+.uform{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:8px;margin-top:10px}.uform[hidden]{display:none}
+.uform input,.uform textarea{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}.uform textarea{min-height:44px;resize:vertical}
+.ui .cstat{margin:4px 0 0;font-size:14px}.ui .cstat.ok{color:var(--water)}.ui .cstat.err{color:#c0392b}
+.ulog{list-style:none;margin:8px 0 0;padding:0;font-size:14px}.ulog li{padding:5px 0;border-top:1px solid var(--line)}.ulog time{color:var(--mut);font-size:13px}
+.ust{display:inline-block;font-size:12.5px;font-weight:600;padding:1px 9px;border-radius:999px;margin-left:8px;vertical-align:2px;background:var(--dlt);color:var(--dust)}
+.ust.s-ok{background:color-mix(in srgb,var(--leaf) 18%,var(--bg));color:var(--leaf)}.ust.s-edit{background:var(--wlt);color:var(--water)}.ust.s-del{background:var(--hlt);color:var(--heat)}
+.ubadge{display:inline-grid;place-items:center;width:17px;height:17px;margin-left:5px;border-radius:50%;background:var(--dust);color:var(--bg)!important;font-size:12px;line-height:1;font-weight:700;text-decoration:none!important;vertical-align:2px;cursor:pointer}
+.ubadge.s-ok{background:var(--leaf)}.ubadge.s-edit{background:var(--water)}.ubadge.s-del{background:var(--heat)}
+@media(max-width:640px){.uform{grid-template-columns:1fr}}
+
 .cbox .cnote{margin:8px 0 0;font-size:13px;color:var(--mut)}.cbox .cstat{margin:4px 0 0;font-size:14px;min-height:1em}.cbox .cstat.ok{color:var(--water)}.cbox .cstat.err{color:#c0392b}
 .paper{border-top:3px solid var(--ink);padding-top:18px;margin-top:34px}
 .ptag{font-size:14px;font-weight:600;color:var(--water)}
@@ -104,7 +121,7 @@ footer{font-size:14px;color:var(--mut)}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b data-tip="Working draft of the PhD research plan. Everything on this page can be commented on.">PhD plan · snow albedo &amp; rain-on-snow</b><a href="#overview">Overview</a><a href="#papers">Papers</a><a href="#tools">Tools</a><a href="#campaign" class="o">Campaign</a><a href="#people" class="o">People</a><a href="#ideas">Ideas</a><a href="#refs" class="o">References</a><span class="lang" role="group" aria-label="Language"><b aria-current="true">EN</b><a href="cs.html" hreflang="cs" lang="cs" data-tip="Česká verze stránky">CS</a></span></div></nav>
+<nav><div class="wrap"><b data-tip="Working draft of the PhD research plan. Everything on this page can be commented on.">PhD plan · snow albedo &amp; rain-on-snow</b><a href="#overview">Overview</a><a href="#papers">Papers</a><a href="#tools">Tools</a><a href="#campaign" class="o">Campaign</a><a href="#people" class="o">People</a><a href="#ideas">Ideas</a><a href="#refs" class="o">References</a><a href="#uncertain" class="o">Uncertain</a><span class="lang" role="group" aria-label="Language"><b aria-current="true">EN</b><a href="cs.html" hreflang="cs" lang="cs" data-tip="Česká verze stránky">CS</a></span></div></nav>
 
 <header class="band" id="overview" data-c="overview"><div class="wrap">
  <div class="status"><b>Draft for discussion</b> · meeting with Roman Juras and Harsh Beria, 10 December 2026 · comment on any section with the dashed button</div>
@@ -200,6 +217,7 @@ footer{font-size:14px;color:var(--mut)}
    </div>
   </div>
  </div>
+ <p class="next" data-tip="Planned: a shared web dashboard where the team enters field data, sees the analyses update and discusses everything in one place."><b>Next tool:</b> an online team dashboard for collecting and analysing the field data together – simpler communication and the whole project in one place.</p>
 </div></section>
 
 
@@ -246,6 +264,12 @@ footer{font-size:14px;color:var(--mut)}
  <div class="sh"><h2>References</h2></div>
  <p class="sub">All DOIs checked in Crossref or DataCite. Preprints are marked.</p>
  <ol class="refs" id="refList"></ol>
+</div></section>
+
+<section class="band fold" id="uncertain" data-c="uncertain"><div class="wrap">
+ <div class="sh"><h2>Uncertain: not yet 100 % verified</h2></div>
+ <p class="sub">Claims that are plausible but not fully confirmed. In the text they carry a small <span class="ubadge" aria-hidden="true">?</span> mark. For each one you can confirm it (with a source), propose a correction, or remove it. A removal takes the claim, and everything that depends on it, out of the whole plan (papers, figures, calculators) in the next update.</p>
+ <div class="unc" id="uncList"></div>
 </div></section>
 
 <footer class="band" style="background:var(--panel)"><div class="wrap">
@@ -520,6 +544,7 @@ $$('.tile').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.t,open
 window.ROS={$, $$, esc, nf, rnd:()=>rnd(), seed:v=>sd=v};
 }
 </script>
+<script src="uncertain.js?v=1"></script>
 <script src="papers.js?v=1210b"></script>
 <script>
 {
@@ -556,30 +581,78 @@ function gloss(root){const seen=new WeakMap(),q=[];const SK='svg,button,a,label,
 
 /* ---------- comments ---------- */
 const TV='ros-albedo-f7089552aa20';
-const NAME={overview:'Overview',tools:'Tools',paperA:'Paper A',paperB:'Paper B',paperC:'Paper C',campaign:'Field campaign',people:'People and questions',ideas:'Facts and ideas',refs:'References'};
+const NAME={overview:'Overview',tools:'Tools',paperA:'Paper A',paperB:'Paper B',paperC:'Paper C',campaign:'Field campaign',people:'People and questions',ideas:'Facts and ideas',refs:'References',uncertain:'Uncertain'};
 let CM=[];const kc=c=>c.s+'|'+c.t+'|'+(c.n||'');
 $$('[data-c]').forEach(sec=>{const id=sec.dataset.c,head=sec.querySelector('.sh');if(!head)return;
  const b=document.createElement('button');b.className='cbtn';b.type='button';b.dataset.tip='Leave a working comment on this section. It is sent to the authors and shown here.';b.innerHTML='Comment<span class="n"></span>';head.appendChild(b);
- const box=document.createElement('div');box.className='cbox';box.hidden=true;box.innerHTML=`<ul class="clist"></ul><form><input id="cn_${id}" placeholder="Your name (required)" autocomplete="off" aria-label="Your name" required minlength="2" maxlength="60"><textarea id="ct_${id}" placeholder="Comment on “${NAME[id]||id}”" aria-label="Comment" required maxlength="4000"></textarea><button class="btn pri" type="submit">Send</button></form><p class="cnote">Each person signs their own comment: type your name every time. Comments are saved and shown on this page for everyone with the link.</p><p class="cstat" role="status" aria-live="polite"></p>`;head.after(box);
+ const box=document.createElement('div');box.className='cbox';box.hidden=true;box.innerHTML=`<ul class="clist"></ul><form><input id="cn_${id}" data-tip="Your name. Required: everyone signs their own comment." placeholder="Your name (required)" autocomplete="off" aria-label="Your name" required minlength="2" maxlength="60"><textarea id="ct_${id}" data-tip="Your comment on this section" placeholder="Comment on “${NAME[id]||id}”" aria-label="Comment" required maxlength="4000"></textarea><button class="btn pri" type="submit" data-tip="Send the comment: it goes to the authors and stays on this page">Send</button></form><p class="cnote">Each person signs their own comment: type your name every time. Comments are saved and shown on this page for everyone with the link.</p><p class="cstat" role="status" aria-live="polite"></p>`;head.after(box);
  b.addEventListener('click',()=>{box.hidden=!box.hidden;if(!box.hidden)box.querySelector('input').focus()});
  box.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();const ni=box.querySelector('input'),ti=box.querySelector('textarea'),st=box.querySelector('.cstat'),n=ni.value.trim(),t=ti.value.trim();
   if(n.length<2){ni.focus();return}if(!t){ti.focus();return}
   st.className='cstat';st.textContent='Sending…';const ok=await send(id,n,t);
   if(ok){ni.value='';ti.value='';st.className='cstat ok';st.textContent='Saved. Thank you, '+n+'. The next person can add their own comment.'}
   else{st.className='cstat err';st.textContent='Could not send (no connection?). Your text is still in the box, please try again.'}})});
-function render(){$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,L=CM.filter(c=>c.s===id),n=sec.querySelector('.cbtn .n'),ul=sec.querySelector('.clist');if(n)n.textContent=L.length||'';
+function render(){renderU();$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,L=CM.filter(c=>c.s===id),n=sec.querySelector('.cbtn .n'),ul=sec.querySelector('.clist');if(n)n.textContent=L.length||'';
  if(ul)ul.innerHTML=L.length?L.map(c=>`<li><b>${esc(c.n||'Anonymous')}</b> <time>${esc(new Date(c.d).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</time><p>${esc(c.t)}</p></li>`).join(''):'<li class="empty">No comments yet. Be the first.</li>'})}
 async function load(){const seen=new Set(),all=[];const add=c=>{if(!c||!c.s||!c.t)return;const k=kc(c);if(seen.has(k))return;seen.add(k);all.push(c)};
  try{(await (await fetch('comments.json',{cache:'no-store'})).json()).forEach(add)}catch(e){}
  try{(await (await fetch(`https://ntfy.sh/${TV}/json?poll=1&since=all`)).text()).split('\n').forEach(l=>{if(!l.trim())return;try{const m=JSON.parse(l);if(m.event!=='message')return;const c=JSON.parse(m.message);c.d=c.d||m.time*1000;add(c)}catch(e){}})}catch(e){}
  try{JSON.parse(localStorage.getItem('rosC')||'[]').forEach(add)}catch(e){}
  CM=all.sort((a,b)=>a.d-b.d);render()}
-async function send(id,n,t){const c={s:id,n,t,d:Date.now()};const url=location.href.split('#')[0]+'#'+($(`[data-c="${id}"]`).id||'');
- let ok=false;try{const r=await fetch('https://ntfy.sh/',{method:'POST',body:JSON.stringify({topic:TV,title:'Doktorát sníh – komentář ('+(NAME[id]||id)+')',message:JSON.stringify(c),click:url})});ok=r.ok}catch(e){}
+async function send(id,n,t){const c={s:id,n,t,d:Date.now()};const url=location.href.split('#')[0]+'#'+(id.startsWith('unc-')?'u-'+id.slice(4):(($(`[data-c="${id}"]`)||{}).id||''));
+ let ok=false;try{const r=await fetch('https://ntfy.sh/',{method:'POST',body:JSON.stringify({topic:TV,title:'Doktorát sníh – komentář ('+(NAME[id]||(id.startsWith('unc-')?'nejisté: '+id.slice(4):id))+')',message:JSON.stringify(c),click:url})});ok=r.ok}catch(e){}
  if(!ok)return false;
  try{const loc=JSON.parse(localStorage.getItem('rosC')||'[]');loc.push(c);localStorage.setItem('rosC',JSON.stringify(loc.slice(-200)))}catch(e){}
  CM.push(c);render();return true}
 load();
+
+/* ---------- a tooltip on everything (by structure, so EN and CS behave the same) ---------- */
+{const T=(el,t)=>{if(el&&t&&!el.closest('[data-tip]'))el.dataset.tip=t};
+ const NAV={overview:'Jump to the overview: the whole PhD in one picture',papers:'Jump to the three papers; click a tile to open one',tools:'Jump to the three calculators',campaign:'Jump to the field-season plan, January–May 2027',people:'Jump to who is involved and what the work builds on',ideas:'Jump to facts and ideas to discuss',refs:'Jump to the list of cited papers',uncertain:'Jump to the claims that are not yet 100 % verified'};
+ $$('nav .wrap>a[href^="#"]').forEach(a=>T(a,NAV[a.getAttribute('href').slice(1)]));
+ T($('h1'),'Working title of the PhD plan: from albedo measured by drone to better simulations of runoff when rain falls on snow');
+ const SEC={papers:'The three planned first-author papers; each builds on the one before.',tools:'Interactive teaching calculators: move the sliders and the numbers and drawings update.',campaign:'What is measured, when and where during the 2027 field season at SLF Davos.',people:'The supervisors and hosts, and the data and earlier work this PhD builds on.',ideas:'Checked facts and open ideas worth discussing at the meeting.',refs:'All cited works, with links to the originals (DOI).',uncertain:'Claims that are not yet 100 % verified, with buttons to confirm, correct or remove them.'};
+ Object.entries(SEC).forEach(([id,t])=>{const x=document.getElementById(id);if(x)T(x.querySelector('h2'),t+(x.classList.contains('fold')?' Click to open or close.':''))});
+ $$('.ftog').forEach(b=>T(b,b.getAttribute('aria-label')));
+ const H4=['Background: why the question matters and which gap in knowledge the paper fills','The research questions (RQ) the paper answers and the hypotheses (H) it tests','Design: where, how often and with which instruments the data are collected','Analysis: how the data are processed and statistically tested','Expected outputs: what the paper will deliver','Risks, and the backup plan if something fails'];
+ ['paperA','paperB','paperC'].forEach(id=>{const a=document.getElementById(id);if(!a)return;T(a.querySelector('h3'),'Working title of this paper. Open or close it with the tiles above.');
+  a.querySelectorAll('h4').forEach((h,i)=>T(h,H4[i]));
+  a.querySelectorAll('li>b,p>b').forEach(b=>{const x=b.textContent.trim();T(b,/^RQ\d/.test(x)?'Research question: what this paper wants to find out':/^H\d/.test(x)?'Hypothesis: an expectation the data can confirm or reject':'Part of the study design')})});
+ $$('a[href^="#r-"]').forEach(a=>{const r=document.getElementById(a.getAttribute('href').slice(1));if(r)T(a,r.textContent.replace(/\s+/g,' ').trim())});
+ $$('a[href*="doi.org"]').forEach(a=>T(a,'Open the original publication via its DOI'));
+ const TH=['How often, or after which trigger','The activity','What is measured','Which paper uses the data'];
+ $$('#campaign th').forEach((c,i)=>T(c,TH[i]));$$('#campaign td').forEach(c=>T(c,TH[c.cellIndex]));
+ $$('#papers summary').forEach(x=>T(x,'Open to see what each paper hands on to the next'));$$('#tools summary').forEach(x=>T(x,'The assumptions and limits of this calculator'));
+ const MB=['Natural rain: uses the natural δ¹⁸O difference between rain and snow (smaller contrast, more samples needed)','Labelled rain: δ²H-enriched water in a sprinkling experiment (large contrast, few samples needed)'];
+ $$('#tp1 .pre button').forEach((b,i)=>T(b,MB[i]));
+ const TT=['Calculator 1: how albedo and the fair days before a storm change how much rain leaves the snowpack','Calculator 2: how many isotope samples give a reliable rain fraction','Calculator 3: flights, samples and the odds of catching events in the season'];
+ [0,1,2].forEach(i=>T($('#tp'+i+' h3'),TT[i]));
+ $$('#ideas h4').forEach(h=>T(h,'Topic for the meeting: the text says what is known and what is still open'));
+ $$('#people h4').forEach(h=>T(h,'Who is involved and what they bring'));$$('#people h3').forEach(h=>T(h,'Open questions to settle at the meeting'));
+ $$('#papers .flows h4').forEach(h=>T(h,'What this paper hands on to the next ones'));
+ $$('svg[role="img"]').forEach(v=>{if(!v.dataset.tip&&v.getAttribute('aria-label'))v.dataset.tip=v.getAttribute('aria-label')+'.'+' Hover over the parts for details.'});
+ const ch=$('#chainSvg');if(ch)ch.dataset.tip='The idea of the whole PhD: sunlight and impurities set the snow surface (A), rain then moves through the pack (B), and a model turns this into runoff (C).';
+}
+/* ---------- uncertain items: verify, correct or remove (decisions are saved like comments) ---------- */
+const UL=document.documentElement.lang==='cs'?'cs':'en',UNC=window.UNC||[];
+const USYM={ok:'✓',edit:'✎',del:'✕'},UST={ok:'verified',edit:'correction proposed',del:'marked for removal',open:'not yet verified'};
+const UPH={ok:'Source: DOI, link or measurement',edit:'The corrected wording or number, and why',del:'Why it should go (optional)'};
+const uAct=t=>t.startsWith('✓')?'ok':t.startsWith('✎')?'edit':t.startsWith('✕')?'del':'';
+const uState=id=>{const L=CM.filter(c=>c.s==='unc-'+id&&uAct(c.t));return L.length?uAct(L[L.length-1].t):'open'};
+if(!UNC.length){const x=$('#uncertain'),l=$('nav a[href="#uncertain"]');if(x)x.hidden=true;if(l)l.hidden=true}
+{const uL=$('#uncList');if(uL){
+ uL.innerHTML=UNC.length?UNC.map(u=>{const x=u[UL]||u.en;return `<article class="ui" id="u-${u.id}" data-tip="One uncertain claim: confirm, correct or remove it with the buttons below."><h4 data-tip="The claim as it now stands in the plan">${esc(x.claim)}<span class="ust"></span></h4><p><b>Why uncertain:</b> ${esc(x.why)}</p><p><b>How to verify:</b> ${esc(x.check)}</p>${x.depends?`<p><b>What depends on it:</b> ${esc(x.depends)}</p>`:''}<p><b>Where it appears:</b> ${(u.at||[]).map((a,k)=>`<a href="#um-${u.id}-${k}" data-tip="Jump to the place in the text (marked with ?)">${esc(NAME[a.sec]||a.sec)}</a>`).join(', ')||'–'}</p><div class="uact"><button type="button" data-a="ok" data-tip="Confirm the claim. Please give the source (DOI, link or measurement).">✓ Verified</button><button type="button" data-a="edit" data-tip="Propose a corrected wording or number.">✎ Correct it</button><button type="button" data-a="del" data-tip="Remove the claim and everything that depends on it from the whole plan in the next update.">✕ Remove from the plan</button></div><form class="uform" hidden><input data-tip="Your name. Required: everyone signs their own comment." placeholder="Your name (required)" autocomplete="off" aria-label="Your name" required minlength="2" maxlength="60"><textarea maxlength="4000" aria-label="Your note" data-tip="Your note: the source, the correction or the reason"></textarea><button class="btn pri" type="submit" data-tip="Send your decision: it goes to the authors and is shown here">Send</button></form><p class="cstat" role="status" aria-live="polite"></p><ul class="ulog"></ul></article>`}).join(''):'<p class="sub">Nothing open at the moment.</p>';
+ uL.querySelectorAll('.ui').forEach(el=>{const id=el.id.slice(2),f=el.querySelector('form'),ni=f.querySelector('input'),ta=f.querySelector('textarea'),st=el.querySelector('.cstat');let act='';
+  el.querySelectorAll('.uact button').forEach(b=>b.addEventListener('click',()=>{act=b.dataset.a;el.querySelectorAll('.uact button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));f.hidden=false;ta.placeholder=UPH[act];ni.focus()}));
+  f.addEventListener('submit',async e=>{e.preventDefault();const n=ni.value.trim(),t=ta.value.trim();if(n.length<2){ni.focus();return}if(!t&&act!=='del'){ta.focus();return}
+   st.className='cstat';st.textContent='Sending…';const ok=await send('unc-'+id,n,USYM[act]+' '+(t||'–'));
+   if(ok){ni.value='';ta.value='';f.hidden=true;el.querySelectorAll('.uact button').forEach(x=>x.setAttribute('aria-pressed','false'));st.className='cstat ok';st.textContent='Saved. Thank you, '+n+'. The next person can add their own comment.'}
+   else{st.className='cstat err';st.textContent='Could not send (no connection?). Your text is still in the box, please try again.'}})});
+ UNC.forEach(u=>(u.at||[]).forEach((a,k)=>{const r=document.getElementById(a.sec),el=r&&r.querySelectorAll(a.tag)[a.i];if(!el)return;const b=document.createElement('a');b.className='ubadge';b.href='#u-'+u.id;b.id='um-'+u.id+'-'+k;b.textContent='?';b.dataset.tip='Not 100 % verified: '+(u[UL]||u.en).claim+' Click to see why, and to verify, correct or remove it.';el.appendChild(b)}));
+}}
+function renderU(){UNC.forEach(u=>{const el=document.getElementById('u-'+u.id);if(!el)return;const st=uState(u.id),L=CM.filter(c=>c.s==='unc-'+u.id);el.className='ui s-'+st;const b=el.querySelector('.ust');b.className='ust s-'+st;b.textContent=UST[st];
+ el.querySelector('.ulog').innerHTML=L.map(c=>`<li><b>${esc(c.n||'Anonymous')}</b> <time>${esc(new Date(c.d).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</time> ${esc(c.t)}</li>`).join('');
+ $$(`a.ubadge[id^="um-${u.id}-"]`).forEach(x=>x.className='ubadge s-'+st)})}
 }
 </script>
 </body>

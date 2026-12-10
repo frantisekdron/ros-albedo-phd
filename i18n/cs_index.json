@@ -1309,11 +1309,13 @@
  },
  {
   "en": ">Send</button>",
-  "cs": ">Odeslat</button>"
+  "cs": ">Odeslat</button>",
+  "all": true
  },
  {
   "en": "'Anonymous'",
-  "cs": "'Anonym'"
+  "cs": "'Anonym'",
+  "all": true
  },
  {
   "en": "No comments yet. Be the first.",
@@ -1325,7 +1327,8 @@
  },
  {
   "en": "Your name (required)",
-  "cs": "Vaše jméno (povinné)"
+  "cs": "Vaše jméno (povinné)",
+  "all": true
  },
  {
   "en": "Each person signs their own comment: type your name every time. Comments are saved and shown on this page for everyone with the link.",
@@ -1333,14 +1336,310 @@
  },
  {
   "en": "'Sending…'",
-  "cs": "'Odesílám…'"
+  "cs": "'Odesílám…'",
+  "all": true
  },
  {
   "en": "'Saved. Thank you, '+n+'. The next person can add their own comment.'",
-  "cs": "'Uloženo. Děkujeme, '+n+'. Další člověk může přidat svůj komentář.'"
+  "cs": "'Uloženo. Děkujeme, '+n+'. Další člověk může přidat svůj komentář.'",
+  "all": true
  },
  {
   "en": "Could not send (no connection?). Your text is still in the box, please try again.",
-  "cs": "Nepodařilo se odeslat (chybí připojení?). Text zůstal v políčku, zkuste to prosím znovu."
+  "cs": "Nepodařilo se odeslat (chybí připojení?). Text zůstal v políčku, zkuste to prosím znovu.",
+  "all": true
+ },
+ {
+  "en": "Jump to the overview: the whole PhD in one picture",
+  "cs": "Přejít na přehled: celý doktorát na jednom obrázku"
+ },
+ {
+  "en": "Jump to the three papers; click a tile to open one",
+  "cs": "Přejít na tři články; článek otevřete kliknutím na dlaždici"
+ },
+ {
+  "en": "Jump to the three calculators",
+  "cs": "Přejít na tři kalkulačky"
+ },
+ {
+  "en": "Jump to the field-season plan, January–May 2027",
+  "cs": "Přejít na plán terénní sezóny, leden–květen 2027"
+ },
+ {
+  "en": "Jump to who is involved and what the work builds on",
+  "cs": "Přejít na lidi a na to, na čem práce staví"
+ },
+ {
+  "en": "Jump to facts and ideas to discuss",
+  "cs": "Přejít na fakta a náměty k diskusi"
+ },
+ {
+  "en": "Jump to the list of cited papers",
+  "cs": "Přejít na seznam citované literatury"
+ },
+ {
+  "en": "Jump to the claims that are not yet 100 % verified",
+  "cs": "Přejít na tvrzení, která ještě nejsou ověřená na 100 %"
+ },
+ {
+  "en": "Working title of the PhD plan: from albedo measured by drone to better simulations of runoff when rain falls on snow",
+  "cs": "Pracovní název plánu doktorátu: od albeda změřeného dronem k lepší simulaci odtoku, když prší na sníh"
+ },
+ {
+  "en": "The three planned first-author papers; each builds on the one before.",
+  "cs": "Tři plánované články, vždy jako první autor; každý navazuje na předchozí."
+ },
+ {
+  "en": "Interactive teaching calculators: move the sliders and the numbers and drawings update.",
+  "cs": "Interaktivní výukové kalkulačky: posuňte posuvníky a čísla i obrázky se přepočítají."
+ },
+ {
+  "en": "What is measured, when and where during the 2027 field season at SLF Davos.",
+  "cs": "Co, kdy a kde se měří během terénní sezóny 2027 na SLF v Davosu."
+ },
+ {
+  "en": "The supervisors and hosts, and the data and earlier work this PhD builds on.",
+  "cs": "Školitel a hostitelé a data a předchozí práce, na kterých doktorát staví."
+ },
+ {
+  "en": "Checked facts and open ideas worth discussing at the meeting.",
+  "cs": "Ověřená fakta a otevřené náměty, o kterých stojí za to na schůzce mluvit."
+ },
+ {
+  "en": "All cited works, with links to the originals (DOI).",
+  "cs": "Všechna citovaná díla s odkazy na originály (DOI)."
+ },
+ {
+  "en": "Claims that are not yet 100 % verified, with buttons to confirm, correct or remove them.",
+  "cs": "Tvrzení, která ještě nejsou ověřená na 100 %, s tlačítky pro potvrzení, opravu nebo vyřazení."
+ },
+ {
+  "en": "' Click to open or close.'",
+  "cs": "' Kliknutím otevřete nebo zavřete.'"
+ },
+ {
+  "en": "Background: why the question matters and which gap in knowledge the paper fills",
+  "cs": "Úvod: proč je otázka důležitá a jakou mezeru v poznání článek zaplní"
+ },
+ {
+  "en": "The research questions (RQ) the paper answers and the hypotheses (H) it tests",
+  "cs": "Výzkumné otázky (RQ), na které článek odpovídá, a hypotézy (H), které testuje"
+ },
+ {
+  "en": "Design: where, how often and with which instruments the data are collected",
+  "cs": "Uspořádání: kde, jak často a jakými přístroji se sbírají data"
+ },
+ {
+  "en": "Analysis: how the data are processed and statistically tested",
+  "cs": "Analýza: jak se data zpracují a statisticky otestují"
+ },
+ {
+  "en": "Expected outputs: what the paper will deliver",
+  "cs": "Očekávané výstupy: co článek přinese"
+ },
+ {
+  "en": "Risks, and the backup plan if something fails",
+  "cs": "Rizika a záložní plán, když něco nevyjde"
+ },
+ {
+  "en": "Working title of this paper. Open or close it with the tiles above.",
+  "cs": "Pracovní název článku. Otevírá a zavírá se dlaždicemi výše."
+ },
+ {
+  "en": "Research question: what this paper wants to find out",
+  "cs": "Výzkumná otázka: co chce článek zjistit"
+ },
+ {
+  "en": "Hypothesis: an expectation the data can confirm or reject",
+  "cs": "Hypotéza: očekávání, které data potvrdí, nebo vyvrátí"
+ },
+ {
+  "en": "'Part of the study design'",
+  "cs": "'Část uspořádání výzkumu'"
+ },
+ {
+  "en": "Open the original publication via its DOI",
+  "cs": "Otevřít původní publikaci přes DOI"
+ },
+ {
+  "en": "'How often, or after which trigger','The activity','What is measured','Which paper uses the data'",
+  "cs": "'Jak často, nebo po jaké události','Činnost','Co se měří','Který článek data použije'"
+ },
+ {
+  "en": "Open to see what each paper hands on to the next",
+  "cs": "Otevřete a uvidíte, co každý článek předává dalšímu"
+ },
+ {
+  "en": "The assumptions and limits of this calculator",
+  "cs": "Předpoklady a omezení této kalkulačky"
+ },
+ {
+  "en": "Natural rain: uses the natural δ¹⁸O difference between rain and snow (smaller contrast, more samples needed)",
+  "cs": "Přirozený déšť: využije přirozený rozdíl δ¹⁸O mezi deštěm a sněhem (menší kontrast, potřeba víc vzorků)"
+ },
+ {
+  "en": "Labelled rain: δ²H-enriched water in a sprinkling experiment (large contrast, few samples needed)",
+  "cs": "Značený déšť: voda obohacená δ²H při zadešťovacím pokusu (velký kontrast, stačí málo vzorků)"
+ },
+ {
+  "en": "Calculator 1: how albedo and the fair days before a storm change how much rain leaves the snowpack",
+  "cs": "Kalkulačka 1: jak albedo a pěkné dny před deštěm změní, kolik vody odteče ze sněhu"
+ },
+ {
+  "en": "Calculator 2: how many isotope samples give a reliable rain fraction",
+  "cs": "Kalkulačka 2: kolik izotopových vzorků dá spolehlivý podíl deště"
+ },
+ {
+  "en": "Calculator 3: flights, samples and the odds of catching events in the season",
+  "cs": "Kalkulačka 3: lety, vzorky a šance zachytit události v sezóně"
+ },
+ {
+  "en": "Topic for the meeting: the text says what is known and what is still open",
+  "cs": "Téma na schůzku: text říká, co je známo a co je ještě otevřené"
+ },
+ {
+  "en": "Who is involved and what they bring",
+  "cs": "Kdo se účastní a co přináší"
+ },
+ {
+  "en": "What this paper hands on to the next ones",
+  "cs": "Co tento článek předává dalším"
+ },
+ {
+  "en": "' Hover over the parts for details.'",
+  "cs": "' Podrobnosti ukáže najetí myší na jednotlivé části.'"
+ },
+ {
+  "en": "The idea of the whole PhD: sunlight and impurities set the snow surface (A), rain then moves through the pack (B), and a model turns this into runoff (C).",
+  "cs": "Myšlenka celého doktorátu: slunce a nečistoty určí povrch sněhu (A), déšť pak projde sněhovou pokrývkou (B) a model z toho spočítá odtok (C)."
+ },
+ {
+  "en": "Your name. Required: everyone signs their own comment.",
+  "cs": "Vaše jméno. Povinné: každý podepisuje svůj komentář.",
+  "all": true
+ },
+ {
+  "en": "Your comment on this section",
+  "cs": "Váš komentář k této části"
+ },
+ {
+  "en": "Send the comment: it goes to the authors and stays on this page",
+  "cs": "Odeslat komentář: dostanou ho autoři a zůstane na této stránce"
+ },
+ {
+  "en": ">Uncertain</a>",
+  "cs": ">Nejisté</a>"
+ },
+ {
+  "en": "uncertain:'Uncertain'",
+  "cs": "uncertain:'Nejisté'"
+ },
+ {
+  "en": "Uncertain: not yet 100 % verified",
+  "cs": "Nejisté: zatím neověřené na 100 %"
+ },
+ {
+  "en": "Claims that are plausible but not fully confirmed. In the text they carry a small",
+  "cs": "Tvrzení, která jsou pravděpodobná, ale nejsou plně potvrzená. V textu mají malou značku"
+ },
+ {
+  "en": "mark. For each one you can confirm it (with a source), propose a correction, or remove it. A removal takes the claim, and everything that depends on it, out of the whole plan (papers, figures, calculators) in the next update.",
+  "cs": ". U každého můžete tvrzení potvrdit (se zdrojem), navrhnout opravu, nebo ho vyřadit. Vyřazení při příští aktualizaci odstraní tvrzení i vše, co na něm závisí, z celého plánu (články, obrázky, kalkulačky)."
+ },
+ {
+  "en": "<b>Why uncertain:</b>",
+  "cs": "<b>Proč nejisté:</b>"
+ },
+ {
+  "en": "<b>How to verify:</b>",
+  "cs": "<b>Jak ověřit:</b>"
+ },
+ {
+  "en": "<b>What depends on it:</b>",
+  "cs": "<b>Co na tom závisí:</b>"
+ },
+ {
+  "en": "<b>Where it appears:</b>",
+  "cs": "<b>Kde se vyskytuje:</b>"
+ },
+ {
+  "en": "Confirm the claim. Please give the source (DOI, link or measurement).",
+  "cs": "Potvrdit tvrzení. Uveďte prosím zdroj (DOI, odkaz nebo měření)."
+ },
+ {
+  "en": "Propose a corrected wording or number.",
+  "cs": "Navrhnout opravené znění nebo číslo."
+ },
+ {
+  "en": "Remove the claim and everything that depends on it from the whole plan in the next update.",
+  "cs": "Vyřadit tvrzení a vše, co na něm závisí, z celého plánu při příští aktualizaci."
+ },
+ {
+  "en": "✓ Verified</button>",
+  "cs": "✓ Ověřeno</button>"
+ },
+ {
+  "en": "✎ Correct it</button>",
+  "cs": "✎ Opravit</button>"
+ },
+ {
+  "en": "✕ Remove from the plan</button>",
+  "cs": "✕ Vyřadit z plánu</button>"
+ },
+ {
+  "en": "aria-label=\"Your note\"",
+  "cs": "aria-label=\"Vaše poznámka\""
+ },
+ {
+  "en": "ok:'Source: DOI, link or measurement',edit:'The corrected wording or number, and why',del:'Why it should go (optional)'",
+  "cs": "ok:'Zdroj: DOI, odkaz nebo měření',edit:'Opravené znění nebo číslo a proč',del:'Proč to vyřadit (nepovinné)'"
+ },
+ {
+  "en": "ok:'verified',edit:'correction proposed',del:'marked for removal',open:'not yet verified'",
+  "cs": "ok:'ověřeno',edit:'navržena oprava',del:'navrženo k vyřazení',open:'zatím neověřeno'"
+ },
+ {
+  "en": "Nothing open at the moment.",
+  "cs": "Momentálně nic otevřeného."
+ },
+ {
+  "en": "'Not 100 % verified: '",
+  "cs": "'Neověřeno na 100 %: '"
+ },
+ {
+  "en": "' Click to see why, and to verify, correct or remove it.'",
+  "cs": "' Kliknutím zobrazíte proč a můžete tvrzení ověřit, opravit nebo vyřadit.'"
+ },
+ {
+  "en": "Planned: a shared web dashboard where the team enters field data, sees the analyses update and discusses everything in one place.",
+  "cs": "Plánováno: sdílený webový dashboard, kam tým zapisuje data z terénu, vidí průběžné analýzy a domlouvá se na jednom místě."
+ },
+ {
+  "en": "<b>Next tool:</b> an online team dashboard for collecting and analysing the field data together – simpler communication and the whole project in one place.",
+  "cs": "<b>Další nástroj:</b> online týmový dashboard pro společný sběr a analýzu dat z terénu – jednodušší komunikace a celý projekt na jednom místě."
+ },
+ {
+  "en": "One uncertain claim: confirm, correct or remove it with the buttons below.",
+  "cs": "Jedno nejisté tvrzení: tlačítky níže ho potvrďte, opravte, nebo vyřaďte."
+ },
+ {
+  "en": "The claim as it now stands in the plan",
+  "cs": "Tvrzení, jak je teď v plánu"
+ },
+ {
+  "en": "Jump to the place in the text (marked with ?)",
+  "cs": "Přejít na místo v textu (označené ?)"
+ },
+ {
+  "en": "Your note: the source, the correction or the reason",
+  "cs": "Vaše poznámka: zdroj, oprava, nebo důvod"
+ },
+ {
+  "en": "Send your decision: it goes to the authors and is shown here",
+  "cs": "Odeslat rozhodnutí: dostanou ho autoři a zobrazí se tady"
+ },
+ {
+  "en": "Open questions to settle at the meeting",
+  "cs": "Otevřené otázky k vyřešení na schůzce"
  }
 ]

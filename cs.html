@@ -73,6 +73,23 @@ section{scroll-margin-top:56px}
 .cbox form{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:8px}
 .cbox input,.cbox textarea{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
 .cbox textarea{min-height:44px;resize:vertical}
+.next{display:flex;gap:10px;align-items:baseline;margin:20px 0 0;padding:10px 14px;border:1px dashed var(--line);border-radius:var(--r);font-size:14.5px;color:var(--mut)}.next b{color:var(--ink)}
+.unc{display:grid;gap:14px;margin-top:14px}
+.ui{border:1px solid var(--line);border-left:4px solid var(--dust);border-radius:var(--r);padding:14px 16px;background:var(--bg)}
+.ui.s-ok{border-left-color:var(--leaf)}.ui.s-edit{border-left-color:var(--water)}.ui.s-del{border-left-color:var(--heat)}
+.ui h4{margin:0 0 6px;font-size:16.5px;line-height:1.4}.ui p{margin:4px 0;font-size:15px}.ui p b{color:var(--mut);font-weight:600}
+.uact{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.uact button{all:unset;cursor:pointer;font-size:14px;padding:5px 12px;border:1px solid var(--line);border-radius:999px;color:var(--ink)}
+.uact button[data-a=ok]:hover,.uact button[data-a=ok][aria-pressed=true]{border-color:var(--leaf);color:var(--leaf)}.uact button[data-a=edit]:hover,.uact button[data-a=edit][aria-pressed=true]{border-color:var(--water);color:var(--water)}.uact button[data-a=del]:hover,.uact button[data-a=del][aria-pressed=true]{border-color:var(--heat);color:var(--heat)}.uact button:focus-visible{outline:2px solid var(--water)}
+.uform{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:8px;margin-top:10px}.uform[hidden]{display:none}
+.uform input,.uform textarea{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}.uform textarea{min-height:44px;resize:vertical}
+.ui .cstat{margin:4px 0 0;font-size:14px}.ui .cstat.ok{color:var(--water)}.ui .cstat.err{color:#c0392b}
+.ulog{list-style:none;margin:8px 0 0;padding:0;font-size:14px}.ulog li{padding:5px 0;border-top:1px solid var(--line)}.ulog time{color:var(--mut);font-size:13px}
+.ust{display:inline-block;font-size:12.5px;font-weight:600;padding:1px 9px;border-radius:999px;margin-left:8px;vertical-align:2px;background:var(--dlt);color:var(--dust)}
+.ust.s-ok{background:color-mix(in srgb,var(--leaf) 18%,var(--bg));color:var(--leaf)}.ust.s-edit{background:var(--wlt);color:var(--water)}.ust.s-del{background:var(--hlt);color:var(--heat)}
+.ubadge{display:inline-grid;place-items:center;width:17px;height:17px;margin-left:5px;border-radius:50%;background:var(--dust);color:var(--bg)!important;font-size:12px;line-height:1;font-weight:700;text-decoration:none!important;vertical-align:2px;cursor:pointer}
+.ubadge.s-ok{background:var(--leaf)}.ubadge.s-edit{background:var(--water)}.ubadge.s-del{background:var(--heat)}
+@media(max-width:640px){.uform{grid-template-columns:1fr}}
+
 .cbox .cnote{margin:8px 0 0;font-size:13px;color:var(--mut)}.cbox .cstat{margin:4px 0 0;font-size:14px;min-height:1em}.cbox .cstat.ok{color:var(--water)}.cbox .cstat.err{color:#c0392b}
 .paper{border-top:3px solid var(--ink);padding-top:18px;margin-top:34px}
 .ptag{font-size:14px;font-weight:600;color:var(--water)}
@@ -104,7 +121,7 @@ footer{font-size:14px;color:var(--mut)}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b data-tip="Pracovní verze plánu doktorského výzkumu. Ke všemu na této stránce lze napsat komentář.">Plán PhD · albedo sněhu a déšť na sníh</b><a href="#overview">Přehled</a><a href="#papers">Články</a><a href="#tools">Nástroje</a><a href="#campaign" class="o">Kampaň</a><a href="#people" class="o">Lidé</a><a href="#ideas">Náměty</a><a href="#refs" class="o">Literatura</a><span class="lang" role="group" aria-label="Jazyk"><a href="index.html" hreflang="en" lang="en" data-tip="English version of this page">EN</a><b aria-current="true">CS</b></span></div></nav>
+<nav><div class="wrap"><b data-tip="Pracovní verze plánu doktorského výzkumu. Ke všemu na této stránce lze napsat komentář.">Plán PhD · albedo sněhu a déšť na sníh</b><a href="#overview">Přehled</a><a href="#papers">Články</a><a href="#tools">Nástroje</a><a href="#campaign" class="o">Kampaň</a><a href="#people" class="o">Lidé</a><a href="#ideas">Náměty</a><a href="#refs" class="o">Literatura</a><a href="#uncertain" class="o">Nejisté</a><span class="lang" role="group" aria-label="Jazyk"><a href="index.html" hreflang="en" lang="en" data-tip="English version of this page">EN</a><b aria-current="true">CS</b></span></div></nav>
 
 <header class="band" id="overview" data-c="overview"><div class="wrap">
  <div class="status"><b>Návrh k diskusi</b> · schůzka s Romanem Jurasem a Harshem Beriou, 10. prosince 2026 · ke každé části lze připojit komentář čárkovaným tlačítkem</div>
@@ -200,6 +217,7 @@ footer{font-size:14px;color:var(--mut)}
    </div>
   </div>
  </div>
+ <p class="next" data-tip="Plánováno: sdílený webový dashboard, kam tým zapisuje data z terénu, vidí průběžné analýzy a domlouvá se na jednom místě."><b>Další nástroj:</b> online týmový dashboard pro společný sběr a analýzu dat z terénu – jednodušší komunikace a celý projekt na jednom místě.</p>
 </div></section>
 
 
@@ -246,6 +264,12 @@ footer{font-size:14px;color:var(--mut)}
  <div class="sh"><h2>Literatura</h2></div>
  <p class="sub">Všechny DOI ověřeny v Crossref nebo DataCite. Preprinty jsou označeny.</p>
  <ol class="refs" id="refList"></ol>
+</div></section>
+
+<section class="band fold" id="uncertain" data-c="uncertain"><div class="wrap">
+ <div class="sh"><h2>Nejisté: zatím neověřené na 100 %</h2></div>
+ <p class="sub">Tvrzení, která jsou pravděpodobná, ale nejsou plně potvrzená. V textu mají malou značku <span class="ubadge" aria-hidden="true">?</span> . U každého můžete tvrzení potvrdit (se zdrojem), navrhnout opravu, nebo ho vyřadit. Vyřazení při příští aktualizaci odstraní tvrzení i vše, co na něm závisí, z celého plánu (články, obrázky, kalkulačky).</p>
+ <div class="unc" id="uncList"></div>
 </div></section>
 
 <footer class="band" style="background:var(--panel)"><div class="wrap">
@@ -520,6 +544,7 @@ $$('.tile').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.t,open
 window.ROS={$, $$, esc, nf, rnd:()=>rnd(), seed:v=>sd=v};
 }
 </script>
+<script src="uncertain.js?v=1"></script>
 <script src="papers.cs.js?v=1210b"></script>
 <script>
 {
@@ -556,30 +581,78 @@ function gloss(root){const seen=new WeakMap(),q=[];const SK='svg,button,a,label,
 
 /* ---------- comments ---------- */
 const TV='ros-albedo-f7089552aa20';
-const NAME={overview:'Přehled',tools:'Nástroje',paperA:'Článek A',paperB:'Článek B',paperC:'Článek C',campaign:'Terénní kampaň',people:'Lidé a otázky',ideas:'Fakta a náměty',refs:'Literatura'};
+const NAME={overview:'Přehled',tools:'Nástroje',paperA:'Článek A',paperB:'Článek B',paperC:'Článek C',campaign:'Terénní kampaň',people:'Lidé a otázky',ideas:'Fakta a náměty',refs:'Literatura',uncertain:'Nejisté'};
 let CM=[];const kc=c=>c.s+'|'+c.t+'|'+(c.n||'');
 $$('[data-c]').forEach(sec=>{const id=sec.dataset.c,head=sec.querySelector('.sh');if(!head)return;
  const b=document.createElement('button');b.className='cbtn';b.type='button';b.dataset.tip='Napište k této části pracovní komentář. Odešle se autorům a zobrazí se zde.';b.innerHTML='Komentář<span class="n"></span>';head.appendChild(b);
- const box=document.createElement('div');box.className='cbox';box.hidden=true;box.innerHTML=`<ul class="clist"></ul><form><input id="cn_${id}" placeholder="Vaše jméno (povinné)" autocomplete="off" aria-label="Vaše jméno" required minlength="2" maxlength="60"><textarea id="ct_${id}" placeholder="Komentář k části „${NAME[id]||id}“" aria-label="Komentář" required maxlength="4000"></textarea><button class="btn pri" type="submit">Odeslat</button></form><p class="cnote">Každý podepisuje svůj komentář sám: jméno pokaždé napište. Komentáře se ukládají a zobrazují na této stránce všem, kdo mají odkaz.</p><p class="cstat" role="status" aria-live="polite"></p>`;head.after(box);
+ const box=document.createElement('div');box.className='cbox';box.hidden=true;box.innerHTML=`<ul class="clist"></ul><form><input id="cn_${id}" data-tip="Vaše jméno. Povinné: každý podepisuje svůj komentář." placeholder="Vaše jméno (povinné)" autocomplete="off" aria-label="Vaše jméno" required minlength="2" maxlength="60"><textarea id="ct_${id}" data-tip="Váš komentář k této části" placeholder="Komentář k části „${NAME[id]||id}“" aria-label="Komentář" required maxlength="4000"></textarea><button class="btn pri" type="submit" data-tip="Odeslat komentář: dostanou ho autoři a zůstane na této stránce">Odeslat</button></form><p class="cnote">Každý podepisuje svůj komentář sám: jméno pokaždé napište. Komentáře se ukládají a zobrazují na této stránce všem, kdo mají odkaz.</p><p class="cstat" role="status" aria-live="polite"></p>`;head.after(box);
  b.addEventListener('click',()=>{box.hidden=!box.hidden;if(!box.hidden)box.querySelector('input').focus()});
  box.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();const ni=box.querySelector('input'),ti=box.querySelector('textarea'),st=box.querySelector('.cstat'),n=ni.value.trim(),t=ti.value.trim();
   if(n.length<2){ni.focus();return}if(!t){ti.focus();return}
   st.className='cstat';st.textContent='Odesílám…';const ok=await send(id,n,t);
   if(ok){ni.value='';ti.value='';st.className='cstat ok';st.textContent='Uloženo. Děkujeme, '+n+'. Další člověk může přidat svůj komentář.'}
   else{st.className='cstat err';st.textContent='Nepodařilo se odeslat (chybí připojení?). Text zůstal v políčku, zkuste to prosím znovu.'}})});
-function render(){$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,L=CM.filter(c=>c.s===id),n=sec.querySelector('.cbtn .n'),ul=sec.querySelector('.clist');if(n)n.textContent=L.length||'';
+function render(){renderU();$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,L=CM.filter(c=>c.s===id),n=sec.querySelector('.cbtn .n'),ul=sec.querySelector('.clist');if(n)n.textContent=L.length||'';
  if(ul)ul.innerHTML=L.length?L.map(c=>`<li><b>${esc(c.n||'Anonym')}</b> <time>${esc(new Date(c.d).toLocaleString('cs-CZ',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</time><p>${esc(c.t)}</p></li>`).join(''):'<li class="empty">Zatím žádné komentáře. Buďte první.</li>'})}
 async function load(){const seen=new Set(),all=[];const add=c=>{if(!c||!c.s||!c.t)return;const k=kc(c);if(seen.has(k))return;seen.add(k);all.push(c)};
  try{(await (await fetch('comments.json',{cache:'no-store'})).json()).forEach(add)}catch(e){}
  try{(await (await fetch(`https://ntfy.sh/${TV}/json?poll=1&since=all`)).text()).split('\n').forEach(l=>{if(!l.trim())return;try{const m=JSON.parse(l);if(m.event!=='message')return;const c=JSON.parse(m.message);c.d=c.d||m.time*1000;add(c)}catch(e){}})}catch(e){}
  try{JSON.parse(localStorage.getItem('rosC')||'[]').forEach(add)}catch(e){}
  CM=all.sort((a,b)=>a.d-b.d);render()}
-async function send(id,n,t){const c={s:id,n,t,d:Date.now()};const url=location.href.split('#')[0]+'#'+($(`[data-c="${id}"]`).id||'');
- let ok=false;try{const r=await fetch('https://ntfy.sh/',{method:'POST',body:JSON.stringify({topic:TV,title:'Doktorát sníh – komentář ('+(NAME[id]||id)+')',message:JSON.stringify(c),click:url})});ok=r.ok}catch(e){}
+async function send(id,n,t){const c={s:id,n,t,d:Date.now()};const url=location.href.split('#')[0]+'#'+(id.startsWith('unc-')?'u-'+id.slice(4):(($(`[data-c="${id}"]`)||{}).id||''));
+ let ok=false;try{const r=await fetch('https://ntfy.sh/',{method:'POST',body:JSON.stringify({topic:TV,title:'Doktorát sníh – komentář ('+(NAME[id]||(id.startsWith('unc-')?'nejisté: '+id.slice(4):id))+')',message:JSON.stringify(c),click:url})});ok=r.ok}catch(e){}
  if(!ok)return false;
  try{const loc=JSON.parse(localStorage.getItem('rosC')||'[]');loc.push(c);localStorage.setItem('rosC',JSON.stringify(loc.slice(-200)))}catch(e){}
  CM.push(c);render();return true}
 load();
+
+/* ---------- a tooltip on everything (by structure, so EN and CS behave the same) ---------- */
+{const T=(el,t)=>{if(el&&t&&!el.closest('[data-tip]'))el.dataset.tip=t};
+ const NAV={overview:'Přejít na přehled: celý doktorát na jednom obrázku',papers:'Přejít na tři články; článek otevřete kliknutím na dlaždici',tools:'Přejít na tři kalkulačky',campaign:'Přejít na plán terénní sezóny, leden–květen 2027',people:'Přejít na lidi a na to, na čem práce staví',ideas:'Přejít na fakta a náměty k diskusi',refs:'Přejít na seznam citované literatury',uncertain:'Přejít na tvrzení, která ještě nejsou ověřená na 100 %'};
+ $$('nav .wrap>a[href^="#"]').forEach(a=>T(a,NAV[a.getAttribute('href').slice(1)]));
+ T($('h1'),'Pracovní název plánu doktorátu: od albeda změřeného dronem k lepší simulaci odtoku, když prší na sníh');
+ const SEC={papers:'Tři plánované články, vždy jako první autor; každý navazuje na předchozí.',tools:'Interaktivní výukové kalkulačky: posuňte posuvníky a čísla i obrázky se přepočítají.',campaign:'Co, kdy a kde se měří během terénní sezóny 2027 na SLF v Davosu.',people:'Školitel a hostitelé a data a předchozí práce, na kterých doktorát staví.',ideas:'Ověřená fakta a otevřené náměty, o kterých stojí za to na schůzce mluvit.',refs:'Všechna citovaná díla s odkazy na originály (DOI).',uncertain:'Tvrzení, která ještě nejsou ověřená na 100 %, s tlačítky pro potvrzení, opravu nebo vyřazení.'};
+ Object.entries(SEC).forEach(([id,t])=>{const x=document.getElementById(id);if(x)T(x.querySelector('h2'),t+(x.classList.contains('fold')?' Kliknutím otevřete nebo zavřete.':''))});
+ $$('.ftog').forEach(b=>T(b,b.getAttribute('aria-label')));
+ const H4=['Úvod: proč je otázka důležitá a jakou mezeru v poznání článek zaplní','Výzkumné otázky (RQ), na které článek odpovídá, a hypotézy (H), které testuje','Uspořádání: kde, jak často a jakými přístroji se sbírají data','Analýza: jak se data zpracují a statisticky otestují','Očekávané výstupy: co článek přinese','Rizika a záložní plán, když něco nevyjde'];
+ ['paperA','paperB','paperC'].forEach(id=>{const a=document.getElementById(id);if(!a)return;T(a.querySelector('h3'),'Pracovní název článku. Otevírá a zavírá se dlaždicemi výše.');
+  a.querySelectorAll('h4').forEach((h,i)=>T(h,H4[i]));
+  a.querySelectorAll('li>b,p>b').forEach(b=>{const x=b.textContent.trim();T(b,/^RQ\d/.test(x)?'Výzkumná otázka: co chce článek zjistit':/^H\d/.test(x)?'Hypotéza: očekávání, které data potvrdí, nebo vyvrátí':'Část uspořádání výzkumu')})});
+ $$('a[href^="#r-"]').forEach(a=>{const r=document.getElementById(a.getAttribute('href').slice(1));if(r)T(a,r.textContent.replace(/\s+/g,' ').trim())});
+ $$('a[href*="doi.org"]').forEach(a=>T(a,'Otevřít původní publikaci přes DOI'));
+ const TH=['Jak často, nebo po jaké události','Činnost','Co se měří','Který článek data použije'];
+ $$('#campaign th').forEach((c,i)=>T(c,TH[i]));$$('#campaign td').forEach(c=>T(c,TH[c.cellIndex]));
+ $$('#papers summary').forEach(x=>T(x,'Otevřete a uvidíte, co každý článek předává dalšímu'));$$('#tools summary').forEach(x=>T(x,'Předpoklady a omezení této kalkulačky'));
+ const MB=['Přirozený déšť: využije přirozený rozdíl δ¹⁸O mezi deštěm a sněhem (menší kontrast, potřeba víc vzorků)','Značený déšť: voda obohacená δ²H při zadešťovacím pokusu (velký kontrast, stačí málo vzorků)'];
+ $$('#tp1 .pre button').forEach((b,i)=>T(b,MB[i]));
+ const TT=['Kalkulačka 1: jak albedo a pěkné dny před deštěm změní, kolik vody odteče ze sněhu','Kalkulačka 2: kolik izotopových vzorků dá spolehlivý podíl deště','Kalkulačka 3: lety, vzorky a šance zachytit události v sezóně'];
+ [0,1,2].forEach(i=>T($('#tp'+i+' h3'),TT[i]));
+ $$('#ideas h4').forEach(h=>T(h,'Téma na schůzku: text říká, co je známo a co je ještě otevřené'));
+ $$('#people h4').forEach(h=>T(h,'Kdo se účastní a co přináší'));$$('#people h3').forEach(h=>T(h,'Otevřené otázky k vyřešení na schůzce'));
+ $$('#papers .flows h4').forEach(h=>T(h,'Co tento článek předává dalším'));
+ $$('svg[role="img"]').forEach(v=>{if(!v.dataset.tip&&v.getAttribute('aria-label'))v.dataset.tip=v.getAttribute('aria-label')+'.'+' Podrobnosti ukáže najetí myší na jednotlivé části.'});
+ const ch=$('#chainSvg');if(ch)ch.dataset.tip='Myšlenka celého doktorátu: slunce a nečistoty určí povrch sněhu (A), déšť pak projde sněhovou pokrývkou (B) a model z toho spočítá odtok (C).';
+}
+/* ---------- uncertain items: verify, correct or remove (decisions are saved like comments) ---------- */
+const UL=document.documentElement.lang==='cs'?'cs':'en',UNC=window.UNC||[];
+const USYM={ok:'✓',edit:'✎',del:'✕'},UST={ok:'ověřeno',edit:'navržena oprava',del:'navrženo k vyřazení',open:'zatím neověřeno'};
+const UPH={ok:'Zdroj: DOI, odkaz nebo měření',edit:'Opravené znění nebo číslo a proč',del:'Proč to vyřadit (nepovinné)'};
+const uAct=t=>t.startsWith('✓')?'ok':t.startsWith('✎')?'edit':t.startsWith('✕')?'del':'';
+const uState=id=>{const L=CM.filter(c=>c.s==='unc-'+id&&uAct(c.t));return L.length?uAct(L[L.length-1].t):'open'};
+if(!UNC.length){const x=$('#uncertain'),l=$('nav a[href="#uncertain"]');if(x)x.hidden=true;if(l)l.hidden=true}
+{const uL=$('#uncList');if(uL){
+ uL.innerHTML=UNC.length?UNC.map(u=>{const x=u[UL]||u.en;return `<article class="ui" id="u-${u.id}" data-tip="Jedno nejisté tvrzení: tlačítky níže ho potvrďte, opravte, nebo vyřaďte."><h4 data-tip="Tvrzení, jak je teď v plánu">${esc(x.claim)}<span class="ust"></span></h4><p><b>Proč nejisté:</b> ${esc(x.why)}</p><p><b>Jak ověřit:</b> ${esc(x.check)}</p>${x.depends?`<p><b>Co na tom závisí:</b> ${esc(x.depends)}</p>`:''}<p><b>Kde se vyskytuje:</b> ${(u.at||[]).map((a,k)=>`<a href="#um-${u.id}-${k}" data-tip="Přejít na místo v textu (označené ?)">${esc(NAME[a.sec]||a.sec)}</a>`).join(', ')||'–'}</p><div class="uact"><button type="button" data-a="ok" data-tip="Potvrdit tvrzení. Uveďte prosím zdroj (DOI, odkaz nebo měření).">✓ Ověřeno</button><button type="button" data-a="edit" data-tip="Navrhnout opravené znění nebo číslo.">✎ Opravit</button><button type="button" data-a="del" data-tip="Vyřadit tvrzení a vše, co na něm závisí, z celého plánu při příští aktualizaci.">✕ Vyřadit z plánu</button></div><form class="uform" hidden><input data-tip="Vaše jméno. Povinné: každý podepisuje svůj komentář." placeholder="Vaše jméno (povinné)" autocomplete="off" aria-label="Vaše jméno" required minlength="2" maxlength="60"><textarea maxlength="4000" aria-label="Vaše poznámka" data-tip="Vaše poznámka: zdroj, oprava, nebo důvod"></textarea><button class="btn pri" type="submit" data-tip="Odeslat rozhodnutí: dostanou ho autoři a zobrazí se tady">Odeslat</button></form><p class="cstat" role="status" aria-live="polite"></p><ul class="ulog"></ul></article>`}).join(''):'<p class="sub">Momentálně nic otevřeného.</p>';
+ uL.querySelectorAll('.ui').forEach(el=>{const id=el.id.slice(2),f=el.querySelector('form'),ni=f.querySelector('input'),ta=f.querySelector('textarea'),st=el.querySelector('.cstat');let act='';
+  el.querySelectorAll('.uact button').forEach(b=>b.addEventListener('click',()=>{act=b.dataset.a;el.querySelectorAll('.uact button').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));f.hidden=false;ta.placeholder=UPH[act];ni.focus()}));
+  f.addEventListener('submit',async e=>{e.preventDefault();const n=ni.value.trim(),t=ta.value.trim();if(n.length<2){ni.focus();return}if(!t&&act!=='del'){ta.focus();return}
+   st.className='cstat';st.textContent='Odesílám…';const ok=await send('unc-'+id,n,USYM[act]+' '+(t||'–'));
+   if(ok){ni.value='';ta.value='';f.hidden=true;el.querySelectorAll('.uact button').forEach(x=>x.setAttribute('aria-pressed','false'));st.className='cstat ok';st.textContent='Uloženo. Děkujeme, '+n+'. Další člověk může přidat svůj komentář.'}
+   else{st.className='cstat err';st.textContent='Nepodařilo se odeslat (chybí připojení?). Text zůstal v políčku, zkuste to prosím znovu.'}})});
+ UNC.forEach(u=>(u.at||[]).forEach((a,k)=>{const r=document.getElementById(a.sec),el=r&&r.querySelectorAll(a.tag)[a.i];if(!el)return;const b=document.createElement('a');b.className='ubadge';b.href='#u-'+u.id;b.id='um-'+u.id+'-'+k;b.textContent='?';b.dataset.tip='Neověřeno na 100 %: '+(u[UL]||u.en).claim+' Kliknutím zobrazíte proč a můžete tvrzení ověřit, opravit nebo vyřadit.';el.appendChild(b)}));
+}}
+function renderU(){UNC.forEach(u=>{const el=document.getElementById('u-'+u.id);if(!el)return;const st=uState(u.id),L=CM.filter(c=>c.s==='unc-'+u.id);el.className='ui s-'+st;const b=el.querySelector('.ust');b.className='ust s-'+st;b.textContent=UST[st];
+ el.querySelector('.ulog').innerHTML=L.map(c=>`<li><b>${esc(c.n||'Anonym')}</b> <time>${esc(new Date(c.d).toLocaleString('cs-CZ',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</time> ${esc(c.t)}</li>`).join('');
+ $$(`a.ubadge[id^="um-${u.id}-"]`).forEach(x=>x.className='ubadge s-'+st)})}
 }
 </script>
 </body>
