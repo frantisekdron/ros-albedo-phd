@@ -1,0 +1,1346 @@
+[
+ {
+  "en": "Albedo and rain-on-snow",
+  "cs": "Albedo a déšť na sníh"
+ },
+ {
+  "en": "Interactive PhD research plan on snow albedo measured by drones, light-absorbing impurities and rain-on-snow runoff around Davos. Readers open three calculators (albedo-to-runoff simulator, isotope sample planner, field-season planner), read three proposed papers with diagrams, and leave a comment on any section. Looks like a scientific proposal with a snow-white and dust-ochre palette.",
+  "cs": "Interaktivní plán doktorského výzkumu o albedu sněhu měřeném drony, nečistotách pohlcujících světlo a odtoku při dešti na sníh v okolí Davosu. Čtenáři otevřou tři kalkulačky (simulátor albedo → odtok, plánovač izotopových vzorků, plánovač terénní sezóny), přečtou si tři navrhované články se schématy a mohou okomentovat kteroukoli část. Vypadá jako vědecký projekt v paletě sněhově bílé a prachově okrové."
+ },
+ {
+  "en": "Working draft of the PhD research plan. Everything on this page can be commented on.",
+  "cs": "Pracovní verze plánu doktorského výzkumu. Ke všemu na této stránce lze napsat komentář."
+ },
+ {
+  "en": "PhD plan · snow albedo &amp; rain-on-snow",
+  "cs": "Plán PhD · albedo sněhu a déšť na sníh"
+ },
+ {
+  "en": ">Overview</a>",
+  "cs": ">Přehled</a>"
+ },
+ {
+  "en": ">Tools</a>",
+  "cs": ">Nástroje</a>"
+ },
+ {
+  "en": ">Papers</a>",
+  "cs": ">Články</a>"
+ },
+ {
+  "en": ">Campaign</a>",
+  "cs": ">Kampaň</a>"
+ },
+ {
+  "en": ">People</a>",
+  "cs": ">Lidé</a>"
+ },
+ {
+  "en": ">Ideas</a>",
+  "cs": ">Náměty</a>"
+ },
+ {
+  "en": ">References</a>",
+  "cs": ">Literatura</a>"
+ },
+ {
+  "en": "Draft for discussion",
+  "cs": "Návrh k diskusi"
+ },
+ {
+  "en": "meeting with Roman Juras and Harsh Beria, 10 December 2026 · comment on any section with the dashed button",
+  "cs": "schůzka s Romanem Jurasem a Harshem Beriou, 10. prosince 2026 · ke každé části lze připojit komentář čárkovaným tlačítkem"
+ },
+ {
+  "en": "From albedo pixels to rain-on-snow runoff",
+  "cs": "Od pixelů albeda k odtoku při dešti na sníh"
+ },
+ {
+  "en": "When rain falls on snow, the snowpack either soaks it up or releases it together with meltwater, sometimes as a flood. Which of the two happens depends on how cold and how wet the snowpack is when the rain starts. That state is built over the days and weeks before: in spring largely by the sunlight the surface absorbs, which is set by albedo; in mid-winter more by longwave and turbulent exchange. Albedo changes across a slope with snow age, terrain, forest shade and impurities such as Saharan dust, yet models mostly estimate it.",
+  "cs": "Když padá déšť na sníh, sněhová pokrývka ho buď pohltí, nebo ho uvolní spolu s vodou z tání, někdy až jako povodeň. Co z toho nastane, závisí na tom, jak studená a jak vlhká je pokrývka v okamžiku, kdy začne pršet. Tento stav se utváří během dnů a týdnů předtím: na jaře hlavně slunečním zářením, které povrch pohltí a o jehož množství rozhoduje albedo; uprostřed zimy spíše dlouhovlnnou a turbulentní výměnou. Albedo se na svahu mění se stářím sněhu, terénem a zastíněním lesem a ovlivňují ho nečistoty, jako je saharský prach; modely ho přesto většinou jen odhadují."
+ },
+ {
+  "en": "This PhD maps albedo with drones at metre scale through one full season near Davos, traces where rain goes with stable water isotopes, and tests whether better albedo gives better rain-on-snow runoff simulations.",
+  "cs": "Tento doktorský projekt mapuje albedo drony v metrovém měřítku po celou jednu sezónu u Davosu, pomocí stabilních izotopů vody sleduje, kam déšť odchází, a testuje, zda lepší albedo vede k lepším simulacím odtoku při dešti na sníh."
+ },
+ {
+  "en": "Official topic: Integrating high-resolution UAV albedo products into distributed hydrological models for improved simulation of rain-on-snow runoff (ČZU Prague, Faculty of Environmental Sciences)",
+  "cs": "Oficiální téma (anglicky ve studijním plánu): Integrating high-resolution UAV albedo products into distributed hydrological models for improved simulation of rain-on-snow runoff (ČZU v Praze, Fakulta životního prostředí)"
+ },
+ {
+  "en": "Four to five months of field work hosted by WSL Institute for Snow and Avalanche Research SLF.",
+  "cs": "Čtyři až pět měsíců terénní práce u hostitelského ústavu WSL Institute for Snow and Avalanche Research SLF."
+ },
+ {
+  "en": ">Jan–May 2027<",
+  "cs": ">leden–květen 2027<"
+ },
+ {
+  "en": "field season, SLF Davos",
+  "cs": "terénní sezóna, SLF Davos"
+ },
+ {
+  "en": "A measure paper, a process paper and a model paper. Each feeds the next.",
+  "cs": "Článek o měření, článek o procesech a modelový článek. Každý dodává vstupy dalšímu."
+ },
+ {
+  "en": ">3 papers<",
+  "cs": ">3 články<"
+ },
+ {
+  "en": "first-author, linked",
+  "cs": "jako první autor, provázané"
+ },
+ {
+  "en": "Supervisor at ČZU and proposed host scientist at SLF. Roles to be agreed today.",
+  "cs": "Školitel na ČZU a navrhovaný hostitelský vědec v SLF. Role je třeba dnes dohodnout."
+ },
+ {
+  "en": "Planned in the individual study plan.",
+  "cs": "Plánováno v individuálním studijním plánu."
+ },
+ {
+  "en": "planned defence",
+  "cs": "plánovaná obhajoba"
+ },
+ {
+  "en": "Causal chain from sunlight and albedo to rain-on-snow runoff",
+  "cs": "Příčinný řetězec od slunečního záření a albeda k odtoku při dešti na sníh"
+ },
+ {
+  "en": "Paper A measures albedo with drones every week and after events, and explains what makes it vary.",
+  "cs": "Článek A měří albedo drony každý týden a po událostech a vysvětluje, čím je dána jeho proměnlivost."
+ },
+ {
+  "en": "Paper A · Measure",
+  "cs": "Článek A · Měření"
+ },
+ {
+  "en": "Season-long UAV albedo and what drives it",
+  "cs": "Albedo z UAV po celou sezónu a co ho řídí"
+ },
+ {
+  "en": "Paper B follows rain through clean and darkened snow, using isotope-labelled sprinkling experiments and natural events.",
+  "cs": "Článek B sleduje déšť v čistém a ztmavlém sněhu pomocí zadešťovacích experimentů s izotopově značenou vodou a přirozených událostí."
+ },
+ {
+  "en": "Paper B · Process",
+  "cs": "Článek B · Procesy"
+ },
+ {
+  "en": "What rain does to darkened snow, and the reverse",
+  "cs": "Co dělá déšť se ztmavlým sněhem – a naopak"
+ },
+ {
+  "en": "Paper C puts the measured albedo into a distributed snow-hydrological model of the Dischma catchment and checks it against discharge and isotopes.",
+  "cs": "Článek C vloží změřené albedo do distribuovaného sněhově-hydrologického modelu povodí Dischma a ověří ho proti průtoku a izotopům."
+ },
+ {
+  "en": "Paper C · Model",
+  "cs": "Článek C · Model"
+ },
+ {
+  "en": "Does real albedo improve runoff simulations?",
+  "cs": "Zlepší skutečné albedo simulace odtoku?"
+ },
+ {
+  "en": "Tools we will use",
+  "cs": "Nástroje, které použijeme"
+ },
+ {
+  "en": "Three working calculators behind the plan. Open one, move the sliders, and every number and drawing updates. They are teaching models with stated assumptions, not forecasts.",
+  "cs": "Tři funkční kalkulačky, o které se plán opírá. Otevřete jednu, posuňte jezdce a všechna čísla i obrázky se přepočítají. Jde o výukové modely s uvedenými předpoklady, nejde o předpovědi."
+ },
+ {
+  "en": "Opens the albedo-to-runoff simulator.",
+  "cs": "Otevře simulátor albedo → odtok."
+ },
+ {
+  "en": "Albedo → runoff",
+  "cs": "Albedo → odtok"
+ },
+ {
+  "en": "Same storm, different snow surface: how much rain comes out?",
+  "cs": "Stejná srážková událost, jiný povrch sněhu: kolik vody vyteče?"
+ },
+ {
+  "en": "Opens the isotope sample-size calculator.",
+  "cs": "Otevře kalkulačku počtu izotopových vzorků."
+ },
+ {
+  "en": "How many samples?",
+  "cs": "Kolik vzorků?"
+ },
+ {
+  "en": "Isotope hydrograph separation: precision vs. sample count",
+  "cs": "Izotopová separace hydrogramu: přesnost vs. počet vzorků"
+ },
+ {
+  "en": "Opens the field-season planner for January to May 2027.",
+  "cs": "Otevře plánovač terénní sezóny na leden až květen 2027."
+ },
+ {
+  "en": ">Season planner<",
+  "cs": ">Plánovač sezóny<"
+ },
+ {
+  "en": "Flights, samples and the odds of catching events, Jan–May 2027",
+  "cs": "Lety, vzorky a šance zachytit události, leden–květen 2027"
+ },
+ {
+  "en": "Albedo sets the stage for the rain",
+  "cs": "Albedo připravuje sníh na déšť"
+ },
+ {
+  "en": "Two phases: N fair-weather days before the storm (the albedo decides how much sunlight warms and wets the snowpack), then the rain event itself.",
+  "cs": "Dvě fáze: N dní jasného počasí před srážkovou událostí (albedo rozhoduje, nakolik sluneční záření ohřeje a provlhčí sněhovou pokrývku), potom samotná dešťová událost."
+ },
+ {
+  "en": "Water leaving the base of the snowpack during the rain event (rain plus melt minus what refreezes or is held).",
+  "cs": "Voda vytékající z báze sněhové pokrývky během dešťové události (déšť plus tání minus to, co znovu zamrzne nebo se zadrží)."
+ },
+ {
+  "en": "Snow column with sun, rain and outflow",
+  "cs": "Sněhový sloupec se sluncem, deštěm a výtokem"
+ },
+ {
+  "en": ">Assumptions<",
+  "cs": ">Předpoklady<"
+ },
+ {
+  "en": "Daily-mean energy bookkeeping, one layer. Pre-event energy = (1 − albedo) × shortwave + net longwave + turbulent flux, applied for N days. A deficit cools the pack (damped to 35 %, because a cooling surface radiates less, and capped at a mean of −15 °C); a surplus first removes cold content, then fills the liquid holding capacity (5 % of SWE), and only then melts water out before the storm. Event melt uses a bulk turbulent transfer (air density 1.05 kg/m³), rain heat and cloud longwave. The fresh-snow comparison ignores the extra mass and cold content a snowfall adds. Timing (delays of hours) and diurnal refreezing are not modelled. Numbers are illustrative; the PhD replaces them with measured albedo and SLF station data.",
+  "cs": "Energetická bilance z denních průměrů, jedna vrstva. Energie před událostí = (1 − albedo) × krátkovlnné záření + bilance dlouhovlnného záření + turbulentní tok, po dobu N dní. Deficit pokrývku ochlazuje (tlumeno na 35 %, protože chladnoucí povrch méně vyzařuje, a omezeno průměrnou teplotou −15 °C); přebytek nejprve odstraní chladový obsah, pak naplní retenční kapacitu pro kapalnou vodu (5 % SWE) a teprve potom vytaví vodu, která odteče ještě před srážkovou událostí. Tání během události zahrnuje turbulentní přenos podle bulk metody (hustota vzduchu 1,05 kg/m³), teplo deště a dlouhovlnné záření oblačnosti. Srovnání s čerstvým sněhem zanedbává hmotu a chladový obsah, které sněžení přidá. Časový průběh (zpoždění v řádu hodin) a denní zpětné zamrzání se nemodelují. Čísla jsou ilustrační; v disertaci je nahradí změřené albedo a data ze stanic SLF."
+ },
+ {
+  "en": "How many samples for a reliable rain fraction?",
+  "cs": "Kolik vzorků pro spolehlivý podíl dešťové vody?"
+ },
+ {
+  "en": "Two-component mixing: event water fraction f = (δ<sub>outflow</sub> − δ<sub>snow</sub>) / (δ<sub>rain</sub> − δ<sub>snow</sub>), with 95 % uncertainty after Genereux (1998).",
+  "cs": "Dvousložkové směšování: podíl dešťové vody f = (δ<sub>výtok</sub> − δ<sub>sníh</sub>) / (δ<sub>déšť</sub> − δ<sub>sníh</sub>), s 95% nejistotou dle Genereux (1998)."
+ },
+ {
+  "en": "Share of rain (event water) in the outflow, with its 95 % uncertainty in percentage points.",
+  "cs": "Podíl deště (dešťové vody) ve výtoku a jeho 95% nejistota v procentních bodech."
+ },
+ {
+  "en": "Uncertainty of the rain fraction against number of pre-event samples",
+  "cs": "Nejistota podílu dešťové vody v závislosti na počtu předudálostních vzorků"
+ },
+ {
+  "en": "Lab precision used: δ¹⁸O 0.1 ‰ and δ²H 0.4 ‰, typical of laser analysers in practice. The Bayesian alternative is HydroMix (Beria et al. 2020), which propagates the same sources of uncertainty.",
+  "cs": "Použitá laboratorní přesnost: δ¹⁸O 0,1 ‰ a δ²H 0,4 ‰, v praxi typická pro laserové analyzátory. Bayesovskou alternativou je HydroMix (Beria et al. 2020), který propaguje tytéž zdroje nejistoty."
+ },
+ {
+  "en": "Season planner, January–May 2027",
+  "cs": "Plánovač sezóny, leden–květen 2027"
+ },
+ {
+  "en": "Event rates are assumptions to calibrate with IMIS and MeteoSwiss records before the season.",
+  "cs": "Četnosti událostí jsou předpoklady, které je třeba před sezónou zkalibrovat podle záznamů IMIS a MeteoSwiss."
+ },
+ {
+  "en": "Season timeline with flights, events and experiments",
+  "cs": "Časová osa sezóny s lety, událostmi a experimenty"
+ },
+ {
+  "en": "routine UAV flight + surface samples",
+  "cs": "rutinní let UAV + povrchové vzorky"
+ },
+ {
+  "en": "rain-on-snow event (filled = caught)",
+  "cs": "událost deště na sníh (plná = zachycená)"
+ },
+ {
+  "en": ">dust event<",
+  "cs": ">prachová událost<"
+ },
+ {
+  "en": ">sprinkling experiment<",
+  "cs": ">zadešťovací experiment<"
+ },
+ {
+  "en": "Three papers, one chain",
+  "cs": "Tři články, jeden řetězec"
+ },
+ {
+  "en": "Paper A measures the surface, Paper B follows the rain through it, Paper C asks whether a model gets the runoff right once it knows both. Every gap below was searched for (not systematically) on 10 December 2026; a negative search is flagged as such.",
+  "cs": "Článek A měří povrch, Článek B sleduje déšť, který jím prochází, Článek C se ptá, zda model spočítá odtok správně, když zná obojí. Každá níže uvedená mezera byla ověřena vyhledáváním (nesystematickým) 10. prosince 2026; negativní výsledek hledání je takto označen."
+ },
+ {
+  "en": "What flows between the papers",
+  "cs": "Co si články předávají"
+ },
+ {
+  "en": "Outputs of Paper A that the other papers use.",
+  "cs": "Výstupy Článku A, které využívají ostatní články."
+ },
+ {
+  "en": "Albedo maps on flight days, albedo change after each event, and a statistical driver model (age, impurities, liquid water, terrain, canopy) used to extend albedo beyond the flown plots.",
+  "cs": "Mapy albeda ze dnů letů, změna albeda po každé události a statistický model řídicích faktorů (stáří, nečistoty, kapalná voda, terén, porost), kterým se albedo rozšíří i mimo nalétané plochy."
+ },
+ {
+  "en": "Outputs of Paper B that Paper C uses.",
+  "cs": "Výstupy Článku B, které využívá Článek C."
+ },
+ {
+  "en": "Retention of rain against antecedent energy, albedo drop per event, impurity flushing factors, and event-water fractions that a model must reproduce.",
+  "cs": "Retence deště v závislosti na předchozím přísunu energie, pokles albeda na událost, faktory vyplavování nečistot a podíly dešťové vody, které musí model reprodukovat."
+ },
+ {
+  "en": "How Paper C feeds back into the later field seasons.",
+  "cs": "Jak se Článek C promítne zpět do dalších terénních sezón."
+ },
+ {
+  "en": "C → next seasons",
+  "cs": "C → další sezóny"
+ },
+ {
+  "en": "Where albedo matters most for runoff, which tells where and when to measure in later years (Czech mountains, or CryoSCOPE sites in Finland and the Himalaya).",
+  "cs": "Kde má albedo na odtok největší vliv, z čehož plyne, kde a kdy měřit v dalších letech (česká pohoří nebo lokality CryoSCOPE ve Finsku a v Himálaji)."
+ },
+ {
+  "en": "Field campaign 2027: routine plus events",
+  "cs": "Terénní kampaň 2027: rutina plus události"
+ },
+ {
+  "en": "Manual sampling throughout, so the plan does not depend on a lysimeter. Plots in the lower Dischma valley make rain-on-snow in January–April more likely than at Weissfluhjoch; Weissfluhjoch serves as the high reference station.",
+  "cs": "Po celou dobu ruční odběr vzorků, takže plán nezávisí na lyzimetru. Na plochách v dolní části údolí Dischma je déšť na sníh v lednu–dubnu pravděpodobnější než na stanici Weissfluhjoch; Weissfluhjoch slouží jako vysoko položená referenční stanice."
+ },
+ {
+  "en": ">When<",
+  "cs": ">Kdy<"
+ },
+ {
+  "en": ">What<",
+  "cs": ">Co<"
+ },
+ {
+  "en": ">Measurements<",
+  "cs": ">Měření<"
+ },
+ {
+  "en": ">Paper<",
+  "cs": ">Článek<"
+ },
+ {
+  "en": "\"When\"",
+  "cs": "\"Kdy\"",
+  "all": true
+ },
+ {
+  "en": "\"What\"",
+  "cs": "\"Co\"",
+  "all": true
+ },
+ {
+  "en": "\"Measurements\"",
+  "cs": "\"Měření\"",
+  "all": true
+ },
+ {
+  "en": "\"Paper\"",
+  "cs": "\"Článek\"",
+  "all": true
+ },
+ {
+  "en": "Weekly, clear-sky day",
+  "cs": "Týdně, za jasného dne"
+ },
+ {
+  "en": "UAV albedo + photogrammetry flight per plot",
+  "cs": "Let UAV (albedo + fotogrammetrie) na každé ploše"
+ },
+ {
+  "en": "albedometer and multispectral maps, snow depth by SfM, ground albedometer; 10–15 GNSS-marked surface points: impurities, grain size, density, liquid water",
+  "cs": "albedometrické a multispektrální mapy, výška sněhu metodou SfM, pozemní albedometr; 10–15 povrchových bodů zaměřených GNSS: nečistoty, velikost zrn, hustota, obsah kapalné vody"
+ },
+ {
+  "en": ">Weekly<",
+  "cs": ">Týdně<"
+ },
+ {
+  "en": "Snow pit per plot",
+  "cs": "Sněhová sonda na každé ploše"
+ },
+ {
+  "en": "stratigraphy, temperature, density, liquid water; isotope profile every 2 weeks",
+  "cs": "stratigrafie, teplota, hustota, obsah kapalné vody; izotopový profil každé 2 týdny"
+ },
+ {
+  "en": "After snowfall or dust",
+  "cs": "Po sněžení nebo spadu prachu"
+ },
+ {
+  "en": "Event flight within 24–48 h",
+  "cs": "Let po události do 24–48 h"
+ },
+ {
+  "en": "albedo reset or drop, surface impurity samples",
+  "cs": "obnova nebo pokles albeda, povrchové vzorky nečistot"
+ },
+ {
+  "en": "Forecast ≥ 10 mm rain, rain–snow line above plot",
+  "cs": "Předpověď ≥ 10 mm deště, hranice déšť/sníh nad plochou"
+ },
+ {
+  "en": "Rain-on-snow protocol",
+  "cs": "Protokol pro déšť na sníh"
+ },
+ {
+  "en": "flight before and after; pit before and within 24 h; sequential rain samples; outflow and stream samples (Dischma at Kriegsmatte) for δ¹⁸O, δ²H",
+  "cs": "let před událostí a po ní; sonda před událostí a do 24 h po ní; sekvenční vzorky deště; vzorky výtoku a toku (Dischma u Kriegsmatte) na δ¹⁸O, δ²H"
+ },
+ {
+  "en": "6–10 days across the season",
+  "cs": "6–10 dní v průběhu sezóny"
+ },
+ {
+  "en": ">Sprinkling experiments<",
+  "cs": ">Zadešťovací experimenty<"
+ },
+ {
+  "en": "portable rain simulator, δ²H-labelled water on isolated 1 m² blocks, clean vs. darkened snow, outflow every 5–15 min, dye at the end",
+  "cs": "přenosný simulátor deště, voda značená δ²H na izolovaných blocích 1 m², čistý vs. ztmavlý sníh, výtok každých 5–15 min, na závěr barvivo"
+ },
+ {
+  "en": "Sample numbers for each choice are in the Season planner above. Safety: field days follow SLF avalanche rules; flights stay within the EU drone rules that Switzerland applies since 1 January 2023 (open category without FOCA authorisation; beyond-visual-line-of-sight needs the specific category).",
+  "cs": "Počty vzorků pro jednotlivé volby uvádí plánovač sezóny výše. Bezpečnost: terénní dny se řídí lavinovými pravidly SLF; lety dodržují pravidla EU pro drony, která Švýcarsko uplatňuje od 1. ledna 2023 (otevřená kategorie bez povolení FOCA; lety mimo dohled pilota (BVLOS) vyžadují specifickou kategorii)."
+ },
+ {
+  "en": "Who and what this builds on",
+  "cs": "Na čem a na kom stavíme"
+ },
+ {
+  "en": "ČZU Prague · Roman Juras",
+  "cs": "ČZU v Praze · Roman Juras"
+ },
+ {
+  "en": "Portable rain simulator and deuterium-labelled sprinkling experiments, including four near Davos in winter 2015 with SLF (rain never exceeded 86 % of outflow). Rain-on-snow climatology of Czech mountains: 82 % of 611 events gave no significant runoff increase. ČZU is a partner in CryoSCOPE (Horizon Europe, 2025–2029).",
+  "cs": "Přenosný simulátor deště a zadešťovací experimenty s vodou značenou deuteriem, mj. čtyři u Davosu v zimě 2015 se SLF (déšť nikdy nepřesáhl 86 % výtoku). Klimatologie dešťů na sníh v českých horách: 82 % z 611 událostí nevedlo k významnému nárůstu odtoku. ČZU je partnerem projektu CryoSCOPE (Horizon Europe, 2025–2029)."
+ },
+ {
+  "en": "Research scientist, Snow Processes group. Stable water isotopes and water pathways from precipitation to streams; author of the Bayesian mixing tool HydroMix and of isotope-enabled streamflow modelling in a steep Alpine catchment; 21st-century snow projections for Switzerland from Climate CH2025 scenarios.",
+  "cs": "Vědecký pracovník, skupina Snow Processes. Stabilní izotopy vody a cesty vody od srážek do toků; autor bayesovského směšovacího nástroje HydroMix a modelování průtoku s izotopy ve strmém alpském povodí; projekce sněhu pro Švýcarsko ve 21. století podle scénářů Climate CH2025."
+ },
+ {
+  "en": "SLF · data and precedents",
+  "cs": "SLF · data a předchozí práce"
+ },
+ {
+  "en": "Drone albedo profiles over complex terrain near Davos (Mödl et al. 2026, Snow Processes). UAV snow depth near Davos (Bühler et al. 2016). Open Dischma dataset 2016–2023 with forcing, discharge and snow (Magnusson et al. 2025). Weissfluhjoch 2 536 m with records since 1936. Snow Hydrology group (T. Jonas): rain-on-snow runoff with SNOWPACK.",
+  "cs": "Profily albeda z dronu nad členitým terénem u Davosu (Mödl et al. 2026, Snow Processes). Výška sněhu z UAV u Davosu (Bühler et al. 2016). Otevřená datová sada Dischma 2016–2023 s meteorologickými vstupy, průtokem a sněhem (Magnusson et al. 2025). Weissfluhjoch 2 536 m se záznamy od roku 1936. Skupina Snow Hydrology (T. Jonas): odtok při dešti na sníh v modelu SNOWPACK."
+ },
+ {
+  "en": "Questions for today",
+  "cs": "Otázky na dnešek"
+ },
+ {
+  "en": "Which plots can I access and fly (Dischma, Weissfluhjoch), and who holds the permits?",
+  "cs": "Na které plochy mám přístup a kde smím létat (Dischma, Weissfluhjoch) a kdo má povolení?"
+ },
+ {
+  "en": "Is there SLF drone and albedometer equipment, or do we bring our own?",
+  "cs": "Má SLF k dispozici dron a albedometr, nebo přivezeme vlastní vybavení?"
+ },
+ {
+  "en": "Isotope analyses: ČVUT LWIA in Prague or the WSL lab, and at what cost per sample?",
+  "cs": "Izotopové analýzy: ČVUT LWIA v Praze, nebo laboratoř WSL, a za jakou cenu za vzorek?"
+ },
+ {
+  "en": "Impurity analyses: gravimetric dust only, or also black carbon, and where?",
+  "cs": "Analýzy nečistot: jen gravimetricky prach, nebo také černý uhlík, a kde?"
+ },
+ {
+  "en": "Model for Paper C: Alpine3D, FSM2 or the set-up behind the Dischma dataset?",
+  "cs": "Model pro Článek C: Alpine3D, FSM2, nebo konfigurace, ze které vychází datová sada Dischma?"
+ },
+ {
+  "en": "Co-supervision, co-authorship and data sharing between ČZU and SLF.",
+  "cs": "Spoluškolitelství, spoluautorství a sdílení dat mezi ČZU a SLF."
+ },
+ {
+  "en": "Facts and ideas to consider",
+  "cs": "Fakta a náměty k zvážení"
+ },
+ {
+  "en": "Not yet part of the core plan: things that are uncertain, contested, optional or for later years. Each could strengthen a paper.",
+  "cs": "Zatím nejsou součástí jádra plánu: věci nejisté, sporné, volitelné nebo na pozdější roky. Každá z nich by mohla posílit některý článek."
+ },
+ {
+  "en": ">References</h2>",
+  "cs": ">Literatura</h2>"
+ },
+ {
+  "en": "All DOIs checked in Crossref or DataCite. Preprints are marked.",
+  "cs": "Všechny DOI ověřeny v Crossref nebo DataCite. Preprinty jsou označeny."
+ },
+ {
+  "en": "Comments go to the authors and appear on this page for everyone with the link. Working draft, not for citation. Figures marked “schematic” or “illustrative” are not data.",
+  "cs": "Komentáře dostávají autoři a zobrazují se na této stránce všem, kdo mají odkaz. Pracovní verze, necitovat. Obrázky označené jako „schéma“ nebo „ilustrační“ nejsou data."
+ },
+ {
+  "en": "Sunlight in the days before the storm. In spring it is usually the largest energy input on clear days.",
+  "cs": "Sluneční záření ve dnech před srážkovou událostí. Na jaře je za jasných dnů obvykle největším přísunem energie."
+ },
+ {
+  "en": "Reflected sunlight. Albedo is the reflected share: fresh snow reflects most, old or dusty snow much less.",
+  "cs": "Odražené sluneční záření. Albedo je odražený podíl: čerstvý sníh odráží nejvíc, starý nebo zaprášený sníh mnohem méně."
+ },
+ {
+  "en": "Drone with an upward and a downward pyranometer (albedometer, albedo over tens of metres) and a multispectral camera (metre-scale maps).",
+  "cs": "Dron s pyranometrem otočeným nahoru a druhým dolů (albedometr, albedo z plochy desítek metrů) a multispektrální kamerou (mapy v metrovém měřítku)."
+ },
+ {
+  "en": "The storm: rain falling on the snowpack.",
+  "cs": "Srážková událost: déšť padající na sněhovou pokrývku."
+ },
+ {
+  "en": "Snowpack. Its cold content and liquid water at the moment rain starts decide whether rain is stored or released.",
+  "cs": "Sněhová pokrývka. Její chladový obsah a obsah kapalné vody v okamžiku, kdy začne pršet, rozhodují, zda se déšť zadrží, nebo uvolní."
+ },
+ {
+  "en": "Light-absorbing impurities (mineral dust, black carbon) darken the surface and concentrate there as snow melts.",
+  "cs": "Nečistoty pohlcující světlo (minerální prach, černý uhlík) ztmavují povrch a při tání se na něm koncentrují."
+ },
+ {
+  "en": "Wetted zone and preferential flow fingers carrying rain downward.",
+  "cs": "Provlhčená zóna a prsty preferenčního proudění, které odvádějí déšť dolů."
+ },
+ {
+  "en": "Outflow from the snowpack and the stream. Stable water isotopes (δ¹⁸O, δ²H) tell how much of it is fresh rain.",
+  "cs": "Výtok ze sněhové pokrývky a tok. Stabilní izotopy vody (δ¹⁸O, δ²H) ukazují, kolik z toho je čerstvý déšť."
+ },
+ {
+  "en": "'A · albedo, its drivers'",
+  "cs": "'A · albedo a jeho faktory'"
+ },
+ {
+  "en": "'Paper A: what albedo is, where and when, and why.'",
+  "cs": "'Článek A: jaké je albedo, kde a kdy, a proč.'"
+ },
+ {
+  "en": "'B · rain in snow'",
+  "cs": "'B · déšť ve sněhu'"
+ },
+ {
+  "en": "'B · rain through the pack'",
+  "cs": "'B · déšť skrz pokrývku'"
+ },
+ {
+  "en": "'Paper B: how the antecedent state and impurities change the fate of rain.'",
+  "cs": "'Článek B: jak předchozí stav a nečistoty mění osud deště.'"
+ },
+ {
+  "en": "'C · runoff'",
+  "cs": "'C · odtok'"
+ },
+ {
+  "en": "'C · runoff in a model'",
+  "cs": "'C · odtok v modelu'"
+ },
+ {
+  "en": "'Paper C: does the model reproduce discharge and the rain fraction once it knows albedo?'",
+  "cs": "'Článek C: reprodukuje model průtok a podíl dešťové vody, když zná albedo?'"
+ },
+ {
+  "en": ">days before</text>",
+  "cs": ">dny předtím</text>"
+ },
+ {
+  "en": ">then the storm</text>",
+  "cs": ">pak přijde déšť</text>",
+  "all": true
+ },
+ {
+  "en": "'Clean-snow albedo'",
+  "cs": "'Albedo čistého sněhu'"
+ },
+ {
+  "en": "Albedo of the snow without impurities. Fresh snow is high, old coarse-grained snow lower. Near Davos, drone albedo profiles combined with the Groundeye model gave 0.54–0.98 depending on time, slope, aspect and terrain (Mödl et al. 2026).",
+  "cs": "Albedo sněhu bez nečistot. Čerstvý sníh má vysoké, starý hrubozrnný sníh nižší. U Davosu daly profily albeda z dronu v kombinaci s modelem Groundeye hodnoty 0,54–0,98 podle času, sklonu, orientace svahu a terénu (Mödl et al. 2026)."
+ },
+ {
+  "en": "'Darkening by impurities'",
+  "cs": "'Ztmavnutí nečistotami'"
+ },
+ {
+  "en": "Albedo reduction by dust and black carbon. On an Alpine glacier, Saharan dust plus black carbon lowered mean annual albedo by 0.04–0.06 (Gabbi et al. 2015); fresh dust layers can do more for a while.",
+  "cs": "Snížení albeda prachem a černým uhlíkem. Na alpském ledovci snížil saharský prach spolu s černým uhlíkem průměrné roční albedo o 0,04–0,06 (Gabbi et al. 2015); čerstvé vrstvy prachu mohou dočasně působit víc."
+ },
+ {
+  "en": "'Fair-weather days before the rain'",
+  "cs": "'Dny jasného počasí před deštěm'"
+ },
+ {
+  "en": "Days of mostly clear sky between the last snowfall or rain and the storm.",
+  "cs": "Dny s převážně jasnou oblohou mezi posledním sněžením nebo deštěm a srážkovou událostí."
+ },
+ {
+  "en": "'Incoming shortwave, daily mean'",
+  "cs": "'Dopadající krátkovlnné záření, denní průměr'"
+ },
+ {
+  "en": "About 100 W/m² in January and 250 W/m² or more in April on clear days at Davos latitude; less under forest or on north slopes.",
+  "cs": "Za jasných dnů v zeměpisné šířce Davosu asi 100 W/m² v lednu a 250 W/m² i více v dubnu; méně pod lesem nebo na severních svazích."
+ },
+ {
+  "en": "'Net longwave, daily mean'",
+  "cs": "'Bilance dlouhovlnného záření, denní průměr'"
+ },
+ {
+  "en": "Clear nights cool the snow strongly; typical clear-sky values are strongly negative.",
+  "cs": "Jasné noci sníh silně ochlazují; typické hodnoty za jasné oblohy jsou výrazně záporné."
+ },
+ {
+  "en": "'Turbulent heat before the rain'",
+  "cs": "'Turbulentní teplo před deštěm'"
+ },
+ {
+  "en": "Sensible plus latent heat exchange with the air on the fair-weather days.",
+  "cs": "Výměna zjevného a latentního tepla se vzduchem ve dnech jasného počasí."
+ },
+ {
+  "en": "'Snow depth'",
+  "cs": "'Výška sněhu'"
+ },
+ {
+  "en": "Total depth of the snowpack.",
+  "cs": "Celková výška sněhové pokrývky."
+ },
+ {
+  "en": "'Snow density'",
+  "cs": "'Hustota sněhu'"
+ },
+ {
+  "en": "Mean bulk density; depth × density gives the snow water equivalent (SWE).",
+  "cs": "Průměrná objemová hustota; výška × hustota dává vodní hodnotu sněhu (SWE)."
+ },
+ {
+  "en": "'Snow temperature at the start'",
+  "cs": "'Teplota sněhu na začátku'"
+ },
+ {
+  "en": "Mean snowpack temperature N days before the storm. Sets the initial cold content.",
+  "cs": "Průměrná teplota sněhové pokrývky N dní před srážkovou událostí. Určuje počáteční chladový obsah."
+ },
+ {
+  "en": "'Rain'",
+  "cs": "'Déšť'"
+ },
+ {
+  "en": "Total rain of the event.",
+  "cs": "Celkový úhrn deště za událost."
+ },
+ {
+  "en": "'Air temperature during rain'",
+  "cs": "'Teplota vzduchu během deště'"
+ },
+ {
+  "en": "Air and rain temperature during the event.",
+  "cs": "Teplota vzduchu a deště během události."
+ },
+ {
+  "en": "'Wind during rain'",
+  "cs": "'Vítr během deště'"
+ },
+ {
+  "en": "Wind drives the turbulent heat transfer, which is often the main melt source during rain-on-snow in open terrain (Garvelmann et al. 2014).",
+  "cs": "Vítr pohání turbulentní přenos tepla, který je při dešti na sníh v otevřeném terénu často hlavním zdrojem tání (Garvelmann et al. 2014)."
+ },
+ {
+  "en": "'Event duration'",
+  "cs": "'Trvání události'"
+ },
+ {
+  "en": "Length of the rain event.",
+  "cs": "Délka dešťové události."
+ },
+ {
+  "en": "'Preferential flow share'",
+  "cs": "'Podíl preferenčního proudění'"
+ },
+ {
+  "en": "Share of liquid input that bypasses the snow matrix in flow fingers. Juras et al. (2017) observed preferential flow even in non-ripe snow.",
+  "cs": "Podíl kapalného vstupu, který v prstech proudění obchází sněhovou matrici. Juras et al. (2017) pozorovali preferenční proudění i v nezralém sněhu."
+ },
+ {
+  "en": "'January, clean'",
+  "cs": "'Leden, čistý sníh'"
+ },
+ {
+  "en": "'March, aged'",
+  "cs": "'Březen, starší sníh'"
+ },
+ {
+  "en": "'March after dust'",
+  "cs": "'Březen po spadu prachu'"
+ },
+ {
+  "en": "'April, ripe'",
+  "cs": "'Duben, zralý sníh'"
+ },
+ {
+  "en": "'Forest shade, March'",
+  "cs": "'Stín lesa, březen'"
+ },
+ {
+  "en": "Snowpack layers. Depth ${nf(A.hs)} cm, SWE ${nf(m.swe0)} mm.",
+  "cs": "Vrstvy sněhové pokrývky. Výška ${nf(A.hs)} cm, SWE ${nf(m.swe0)} mm."
+ },
+ {
+  "en": "Surface: effective albedo ${nf(alpha,2)}. Darker means more absorbed sunlight.",
+  "cs": "Povrch: efektivní albedo ${nf(alpha,2)}. Tmavší znamená více pohlceného slunečního záření."
+ },
+ {
+  "en": "Liquid water already stored before the rain: ${nf(m.lwc,1)} mm.",
+  "cs": "Kapalná voda zadržená už před deštěm: ${nf(m.lwc,1)} mm."
+ },
+ {
+  "en": "Preferential flow finger",
+  "cs": "Prst preferenčního proudění"
+ },
+ {
+  "en": "Refreezing rain releases latent heat and can form an ice layer: ${nf(m.refr,1)} mm refrozen.",
+  "cs": "Znovu zamrzající déšť uvolňuje latentní teplo a může vytvořit ledovou vrstvu: znovu zamrzlo ${nf(m.refr,1)} mm."
+ },
+ {
+  "en": "${A.days} fair-weather days: ${nf(ab)} W/m² absorbed shortwave on average, net ${nf((m.Eday*Lf/86400))} W/m² with longwave and turbulent fluxes.",
+  "cs": "Dny jasného počasí: ${A.days}; v průměru ${nf(ab)} W/m² pohlceného krátkovlnného záření, po započtení dlouhovlnného záření a turbulentních toků celkem ${nf((m.Eday*Lf/86400))} W/m²."
+ },
+ {
+  "en": "'cold content '",
+  "cs": "'chladový obsah '"
+ },
+ {
+  "en": "'isothermal, 0 °C'",
+  "cs": "'izotermní, 0 °C'"
+ },
+ {
+  "en": "Outflow collected at the snowpack base during the event: ${nf(m.out,1)} mm.",
+  "cs": "Výtok zachycený na bázi sněhové pokrývky během události: ${nf(m.out,1)} mm."
+ },
+ {
+  "en": ">outflow</text>",
+  "cs": ">výtok</text>"
+ },
+ {
+  "en": "' % of the rain'",
+  "cs": "' % deště'"
+ },
+ {
+  "en": "Albedo of the surface after darkening.",
+  "cs": "Albedo povrchu po ztmavnutí."
+ },
+ {
+  "en": ">effective albedo<",
+  "cs": ">efektivní albedo<"
+ },
+ {
+  "en": "Same weather, same snow, but no impurities.",
+  "cs": "Stejné počasí, stejný sníh, ale bez nečistot."
+ },
+ {
+  "en": "if the snow were clean",
+  "cs": "kdyby byl sníh čistý"
+ },
+ {
+  "en": "Same weather, but fresh clean snow with albedo 0.86.",
+  "cs": "Stejné počasí, ale čerstvý čistý sníh s albedem 0,86."
+ },
+ {
+  "en": "if fresh snow (0.86)",
+  "cs": "u čerstvého sněhu (0,86)"
+ },
+ {
+  "en": "Meltwater that already left the snowpack in the fair-weather days.",
+  "cs": "Voda z tání, která ze sněhové pokrývky odtekla už ve dnech jasného počasí."
+ },
+ {
+  "en": "melt before the rain",
+  "cs": "tání před deštěm"
+ },
+ {
+  "en": "'No rain: only melt from warm air leaves the snowpack.'",
+  "cs": "'Bez deště: ze sněhové pokrývky odtéká jen voda z tání teplým vzduchem.'"
+ },
+ {
+  "en": "The snowpack is still cold (cold content ${nf(m.cc,1)} mm): it acts as a sponge and most rain refreezes or is held. Outflow comes mostly through preferential paths, which isotopes can detect.",
+  "cs": "Sněhová pokrývka je stále studená (chladový obsah ${nf(m.cc,1)} mm): funguje jako houba a většina deště znovu zamrzne nebo se zadrží. Výtok vzniká hlavně preferenčními cestami, což mohou odhalit izotopy."
+ },
+ {
+  "en": "More water leaves than fell as rain: melt adds to it. This is the flood scenario.",
+  "cs": "Odteče víc vody, než napršelo: přidává se voda z tání. To je povodňový scénář."
+ },
+ {
+  "en": "' Darkening alone added '",
+  "cs": "' Samotné ztmavnutí přidalo '"
+ },
+ {
+  "en": "Part of the rain is stored, the rest drains.",
+  "cs": "Část deště se zadrží, zbytek odteče."
+ },
+ {
+  "en": "' Compared with clean snow, impurities changed outflow by '",
+  "cs": "' Oproti čistému sněhu změnily nečistoty výtok o '"
+ },
+ {
+  "en": "Where the water goes (rain + melt = ${nf(m.L,1)} mm)",
+  "cs": "Kam voda odchází (déšť + tání = ${nf(m.L,1)} mm)"
+ },
+ {
+  "en": "'refrozen'",
+  "cs": "'znovu zamrzlo'"
+ },
+ {
+  "en": "'held in snow'",
+  "cs": "'zadrženo ve sněhu'"
+ },
+ {
+  "en": "'preferential'",
+  "cs": "'preferenčně'"
+ },
+ {
+  "en": "'matrix drainage'",
+  "cs": "'odtok matricí'"
+ },
+ {
+  "en": "Load preset: ${p[0]}",
+  "cs": "Načíst předvolbu: ${p[0]}"
+ },
+ {
+  "en": "'Natural rain (δ¹⁸O)'",
+  "cs": "'Přirozený déšť (δ¹⁸O)'"
+ },
+ {
+  "en": "'δ¹⁸O of rain'",
+  "cs": "'δ¹⁸O deště'"
+ },
+ {
+  "en": "Mean isotopic value of the event rain (sequential samples).",
+  "cs": "Průměrná izotopová hodnota deště během události (sekvenční vzorky)."
+ },
+ {
+  "en": "'δ¹⁸O of pre-event water'",
+  "cs": "'δ¹⁸O předudálostní vody'"
+ },
+ {
+  "en": "Pre-event end-member: snowpack outflow sampled before the rain. The bulk snow profile is a poor proxy because melt fractionates isotopes (Taylor et al. 2001).",
+  "cs": "Předudálostní koncový člen: výtok ze sněhové pokrývky odebraný před deštěm. Směsný vzorek sněhového profilu je špatnou náhradou, protože tání izotopy frakcionuje (Taylor et al. 2001)."
+ },
+ {
+  "en": "'δ¹⁸O of outflow (measured)'",
+  "cs": "'δ¹⁸O výtoku (měřeno)'"
+ },
+ {
+  "en": "Value measured in snowpack outflow or the stream.",
+  "cs": "Hodnota změřená ve výtoku ze sněhové pokrývky nebo v toku."
+ },
+ {
+  "en": "'Spread of pre-event samples (σ)'",
+  "cs": "'Rozptyl předudálostních vzorků (σ)'",
+  "all": true
+ },
+ {
+  "en": "Sample-to-sample variability of the pre-event water; the main reason for needing many samples. The uncertainty uses the standard error σ/√n with Student t.",
+  "cs": "Variabilita předudálostní vody mezi vzorky; hlavní důvod, proč je potřeba mnoho vzorků. Nejistota vychází ze směrodatné chyby průměru σ/√n a Studentova t-rozdělení."
+ },
+ {
+  "en": "'Labelled rain (δ²H, experiment)'",
+  "cs": "'Značený déšť (δ²H, experiment)'"
+ },
+ {
+  "en": "'δ²H of sprinkled water (deuterium)'",
+  "cs": "'δ²H zadešťované vody (deuterium)'"
+ },
+ {
+  "en": "Deuterium-enriched water gives a huge contrast to snow (Juras et al. 2016, 2017).",
+  "cs": "Voda obohacená deuteriem dává oproti sněhu obrovský kontrast (Juras et al. 2016, 2017)."
+ },
+ {
+  "en": "'δ²H of pre-event water'",
+  "cs": "'δ²H předudálostní vody'"
+ },
+ {
+  "en": "Block outflow before sprinkling, or melt of the block snow.",
+  "cs": "Výtok z bloku před zadešťováním, nebo voda z tání sněhu bloku."
+ },
+ {
+  "en": "'δ²H of outflow (measured)'",
+  "cs": "'δ²H výtoku (měřeno)'"
+ },
+ {
+  "en": "Value measured in block outflow.",
+  "cs": "Hodnota změřená ve výtoku z bloku."
+ },
+ {
+  "en": "Sample-to-sample variability; standard error σ/√n with Student t.",
+  "cs": "Variabilita mezi vzorky; směrodatná chyba průměru σ/√n a Studentovo t-rozdělení."
+ },
+ {
+  "en": "'Pre-event samples'",
+  "cs": "'Předudálostní vzorky'"
+ },
+ {
+  "en": "Number of samples used for the pre-event end-member.",
+  "cs": "Počet vzorků pro předudálostní koncový člen."
+ },
+ {
+  "en": "'Rain samples'",
+  "cs": "'Vzorky deště'"
+ },
+ {
+  "en": "Number of rain samples for the rain end-member. With few samples the Student t factor is large (4.30 for three samples).",
+  "cs": "Počet vzorků deště pro dešťový koncový člen. Při malém počtu vzorků je Studentův koeficient t velký (4,30 pro tři vzorky)."
+ },
+ {
+  "en": "'Target precision'",
+  "cs": "'Cílová přesnost'"
+ },
+ {
+  "en": "Wanted 95 % half-width of the rain fraction, in percentage points.",
+  "cs": "Požadovaná polovina šířky 95% intervalu podílu dešťové vody, v procentních bodech."
+ },
+ {
+  "en": ">pre-event samples</text>",
+  "cs": ">předudálostní vzorky</text>"
+ },
+ {
+  "en": "target ±${nf(I.tg)} pp",
+  "cs": "cíl ±${nf(I.tg)} pp"
+ },
+ {
+  "en": "95 % uncertainty of the rain fraction as more pre-event samples are taken",
+  "cs": "95% nejistota podílu dešťové vody s rostoucím počtem předudálostních vzorků"
+ },
+ {
+  "en": "${I.ns} samples: ±${nf(u)} pp",
+  "cs": "n = ${I.ns}: ±${nf(u)} pp"
+ },
+ {
+  "en": "${nf(f)} % rain<small>± ${nf(u)} pp</small>",
+  "cs": "${nf(f)} % deště<small>± ${nf(u)} pp</small>"
+ },
+ {
+  "en": "'Rain and snow signatures are too similar for a separation. Use δ²H and d-excess as well, or a labelled-water experiment.'",
+  "cs": "'Signatury deště a sněhu jsou si pro separaci příliš podobné. Použijte také δ²H a deuteriový exces (d-excess), nebo experiment se značenou vodou.'"
+ },
+ {
+  "en": "'The outflow lies outside both end-members. A third source (old water from the base) or fractionation during melt is involved; that is a finding in itself.'",
+  "cs": "'Výtok leží mimo oba koncové členy. Uplatňuje se třetí zdroj (stará voda od báze) nebo frakcionace při tání; to je samo o sobě zjištění.'"
+ },
+ {
+  "en": "For ±${nf(I.tg)} pp you need ${need} snow",
+  "cs": "Pro ±${nf(I.tg)} pp je potřeba sněhových vzorků: ${need}"
+ },
+ {
+  "en": "'sample':'samples'",
+  "cs": "'':''"
+ },
+ {
+  "en": "(with ${I.nr} rain samples).",
+  "cs": "(při ${I.nr} vzorcích deště)."
+ },
+ {
+  "en": "Even 30 snow samples do not reach ±${nf(I.tg)} pp. You need a stronger contrast (labelled water) or more rain samples.",
+  "cs": "Ani 30 sněhových vzorků nedosáhne ±${nf(I.tg)} pp. Je potřeba silnější kontrast (značená voda) nebo více vzorků deště."
+ },
+ {
+  "en": "'Season length'",
+  "cs": "'Délka sezóny'"
+ },
+ {
+  "en": "'weeks'",
+  "cs": "'týdnů'"
+ },
+ {
+  "en": "From Monday 4 January 2027; 21 weeks reach the end of May.",
+  "cs": "Od pondělí 4. ledna 2027; 21 týdnů sahá do konce května."
+ },
+ {
+  "en": "'UAV plots'",
+  "cs": "'Plochy UAV'"
+ },
+ {
+  "en": "Plots flown every week, e.g. open slope, forest edge and a high reference.",
+  "cs": "Plochy nalétávané každý týden, např. otevřený svah, okraj lesa a vysoko položená referenční plocha."
+ },
+ {
+  "en": "'Routine flights per plot and week'",
+  "cs": "'Rutinní lety na plochu a týden'"
+ },
+ {
+  "en": "Clear-sky flights near solar noon.",
+  "cs": "Lety za jasné oblohy kolem slunečního poledne."
+ },
+ {
+  "en": "'Surface samples per flight'",
+  "cs": "'Povrchové vzorky na let'"
+ },
+ {
+  "en": "GNSS-marked points for impurities, grain size, density and liquid water.",
+  "cs": "Body zaměřené GNSS pro nečistoty, velikost zrn, hustotu a obsah kapalné vody."
+ },
+ {
+  "en": "'Rain-on-snow storms per season'",
+  "cs": "'Události deště na sníh za sezónu'"
+ },
+ {
+  "en": "Assumption. One storm usually hits all plots at once. Large snowpack runoff from rain-on-snow is commoner in autumn and late spring (Würzer 2018); count January–April storms from IMIS and MeteoSwiss records before the season.",
+  "cs": "Předpoklad. Jedna srážková událost obvykle zasáhne všechny plochy najednou. Velký odtok ze sněhové pokrývky při dešti na sníh je častější na podzim a koncem jara (Würzer 2018); události z ledna–dubna je třeba před sezónou spočítat ze záznamů IMIS a MeteoSwiss."
+ },
+ {
+  "en": "'Dust events per season'",
+  "cs": "'Prachové události za sezónu'"
+ },
+ {
+  "en": "Assumption. Saharan dust reaches the Alps in winter and spring; a verified long-term count per year was not found.",
+  "cs": "Předpoklad. Saharský prach se do Alp dostává v zimě a na jaře; ověřený dlouhodobý roční počet se nepodařilo najít."
+ },
+ {
+  "en": "'Rain-on-snow events needed'",
+  "cs": "'Potřebné události deště na sníh'"
+ },
+ {
+  "en": "Minimum number of fully sampled natural events for Paper B.",
+  "cs": "Minimální počet plně vzorkovaných přirozených událostí pro Článek B."
+ },
+ {
+  "en": "'Field availability'",
+  "cs": "'Dostupnost v terénu'"
+ },
+ {
+  "en": "Share of events you can actually sample: avalanche danger, travel, weather for flying.",
+  "cs": "Podíl událostí, které lze skutečně vzorkovat: lavinové nebezpečí, cestování, počasí pro létání."
+ },
+ {
+  "en": "'Sprinkling experiments'",
+  "cs": "'Zadešťovací experimenty'"
+ },
+ {
+  "en": "Labelled-water experiments on isolated 1 m² blocks.",
+  "cs": "Experimenty se značenou vodou na izolovaných blocích 1 m²."
+ },
+ {
+  "en": "'Isotope samples per plot and event'",
+  "cs": "'Izotopové vzorky na plochu a událost'"
+ },
+ {
+  "en": "Rain, outflow, stream and pre-event samples for one event at one plot.",
+  "cs": "Vzorky deště, výtoku, toku a předudálostní vzorky pro jednu událost na jedné ploše."
+ },
+ {
+  "en": "'Isotope samples per experiment'",
+  "cs": "'Izotopové vzorky na experiment'"
+ },
+ {
+  "en": "Outflow every 5–15 min plus snow layers.",
+  "cs": "Výtok každých 5–15 min plus vrstvy sněhu."
+ },
+ {
+  "en": "'Price per isotope analysis'",
+  "cs": "'Cena za izotopovou analýzu'"
+ },
+ {
+  "en": "Assumption; no European list price was found. Ask ČVUT LWIA and WSL.",
+  "cs": "Předpoklad; evropskou ceníkovou cenu se nepodařilo najít. Zeptat se ČVUT LWIA a WSL."
+ },
+ {
+  "en": "'open slope'",
+  "cs": "'otevřený svah'"
+ },
+ {
+  "en": "'forest edge'",
+  "cs": "'okraj lesa'"
+ },
+ {
+  "en": "'high reference'",
+  "cs": "'vysoká ref.'"
+ },
+ {
+  "en": "['Jan','Feb','Mar','Apr','May','Jun']",
+  "cs": "['led','úno','bře','dub','kvě','čvn']"
+ },
+ {
+  "en": "'plot '",
+  "cs": "'pl. '"
+ },
+ {
+  "en": "Routine flight, week ${w+1}",
+  "cs": "Rutinní let, týden ${w+1}"
+ },
+ {
+  "en": "Rain-on-snow event, week ${e.w+1}:",
+  "cs": "Událost deště na sníh, týden ${e.w+1}:"
+ },
+ {
+  "en": "'sampled':'missed'",
+  "cs": "'vzorkováno':'nezachyceno'",
+  "all": true
+ },
+ {
+  "en": "Dust deposition, week ${e.w+1}:",
+  "cs": "Spad prachu, týden ${e.w+1}:"
+ },
+ {
+  "en": "Sprinkling experiment, week ${e.w+1}",
+  "cs": "Zadešťovací experiment, týden ${e.w+1}"
+ },
+ {
+  "en": "Poisson probability, using the storm rate and field availability. One storm counts once, however many plots it hits.",
+  "cs": "Poissonova pravděpodobnost z četnosti srážkových událostí a dostupnosti v terénu. Jedna událost se počítá jednou, bez ohledu na to, kolik ploch zasáhne."
+ },
+ {
+  "en": "chance of ≥ ${P.kk} sampled rain-on-snow events",
+  "cs": "pravděpodobnost ≥ ${P.kk} vzorkovaných událostí deště na sníh"
+ },
+ {
+  "en": "Probability that at least one dust deposition is sampled.",
+  "cs": "Pravděpodobnost, že se podaří vzorkovat alespoň jeden spad prachu."
+ },
+ {
+  "en": "chance of ≥ 1 sampled dust event",
+  "cs": "pravděpodobnost ≥ 1 vzorkované prachové události"
+ },
+ {
+  "en": "Routine plus event flights (before and after).",
+  "cs": "Rutinní lety plus lety při událostech (před a po)."
+ },
+ {
+  "en": ">UAV flights<",
+  "cs": ">lety UAV<"
+ },
+ {
+  "en": "Surface samples for impurities and microstructure.",
+  "cs": "Povrchové vzorky na nečistoty a mikrostrukturu."
+ },
+ {
+  "en": ">surface samples<",
+  "cs": ">povrchové vzorky<"
+ },
+ {
+  "en": "Natural events, experiments and fortnightly snow-profile isotopes (10 samples each).",
+  "cs": "Přirozené události, experimenty a čtrnáctidenní izotopové profily sněhu (po 10 vzorcích)."
+ },
+ {
+  "en": "isotope samples · ~${nf(eur)} €",
+  "cs": "izotopové vzorky · ~${nf(eur)} €"
+ },
+ {
+  "en": "Rough estimate including pits; travel days not included.",
+  "cs": "Hrubý odhad včetně sněhových sond; bez dnů na cestu."
+ },
+ {
+  "en": ">field days<",
+  "cs": ">terénní dny<"
+ },
+ {
+  "en": "'Share of incoming sunlight that a surface reflects (0–1). Fresh snow is high, old or dusty snow lower.'",
+  "cs": "'Podíl dopadajícího slunečního záření, který povrch odrazí (0–1). Čerstvý sníh má vysoké, starý nebo zaprášený sníh nižší.'"
+ },
+ {
+  "en": "'rain-on-snow':'Rain falling on an existing snowpack; it can be stored, refreeze or produce runoff together with meltwater.'",
+  "cs": "'déšť na sníh':'Déšť padající na existující sněhovou pokrývku; může se zadržet, znovu zamrznout nebo spolu s vodou z tání vytvořit odtok.'"
+ },
+ {
+  "en": "'cold content':'Energy needed to warm the snowpack to 0 °C, expressed as millimetres of water that could refreeze.'",
+  "cs": "'chladový obsah':'Energie potřebná k ohřátí sněhové pokrývky na 0 °C, vyjádřená v milimetrech vody, která by mohla znovu zamrznout.'"
+ },
+ {
+  "en": "'liquid water':'Water held in the snow between grains; once the holding capacity is filled, water drains.'",
+  "cs": "'kapalné vody':'Kapalná voda zadržená ve sněhu mezi zrny; jakmile je retenční kapacita naplněna, voda odtéká.'"
+ },
+ {
+  "en": "'Snow water equivalent: the water depth you would get by melting the snowpack.'",
+  "cs": "'Vodní hodnota sněhu: výška vodního sloupce, která by vznikla roztáním celé sněhové pokrývky.'"
+ },
+ {
+  "en": "'impurities':'Light-absorbing particles in snow: mineral dust, black carbon, organic matter, algae.'",
+  "cs": "'nečistoty':'Částice ve sněhu pohlcující světlo: minerální prach, černý uhlík, organická hmota, řasy.'"
+ },
+ {
+  "en": "'black carbon':'Soot from combustion; absorbs light very strongly even at tiny concentrations.'",
+  "cs": "'černý uhlík':'Saze ze spalování; velmi silně pohlcují světlo i ve velmi nízkých koncentracích.'"
+ },
+ {
+  "en": "'Saharan dust':'Mineral dust carried from North Africa to the Alps, mostly in winter and spring, darkening the snow.'",
+  "cs": "'saharský prach':'Minerální prach přinášený ze severní Afriky do Alp, převážně v zimě a na jaře, který ztmavuje sníh.'"
+ },
+ {
+  "en": "'isotopes':'Stable water isotopes (δ¹⁸O, δ²H): natural fingerprints that differ between rain and snow.'",
+  "cs": "'izotopy':'Stabilní izotopy vody (δ¹⁸O, δ²H): přirozené otisky, které se liší mezi deštěm a sněhem.'"
+ },
+ {
+  "en": "'event water':'Water from the current rain event, as opposed to pre-event water already stored in the snow.'",
+  "cs": "'dešťové vody':'Dešťová voda: voda z právě probíhající dešťové události, na rozdíl od předudálostní vody již uložené ve sněhu.'"
+ },
+ {
+  "en": "'end-member':'A water source with a known isotopic signature used in mixing calculations (e.g. rain, snow).'",
+  "cs": "'koncový člen':'Zdroj vody se známou izotopovou signaturou, používaný ve směšovacích výpočtech (např. déšť, sníh).'"
+ },
+ {
+  "en": "'preferential flow':'Fast downward flow in narrow fingers that bypasses most of the snow.'",
+  "cs": "'preferenční proudění':'Rychlé proudění dolů úzkými prsty, které obchází většinu sněhu.'"
+ },
+ {
+  "en": "'sprinkling experiment':'Artificial rain from a portable simulator on a small snow block, often with labelled water.'",
+  "cs": "'zadešťovací experimenty':'Umělý déšť z přenosného simulátoru na malý blok sněhu, často se značenou vodou.'"
+ },
+ {
+  "en": "'photogrammetry':'3D surface reconstruction from overlapping photos (structure from motion); here used for snow depth.'",
+  "cs": "'fotogrammetrie':'3D rekonstrukce povrchu z překrývajících se fotografií (structure from motion); zde pro výšku sněhu.'"
+ },
+ {
+  "en": "'pyranometer':'Sensor for broadband solar radiation; an upward and downward pair gives albedo.'",
+  "cs": "'pyranometr':'Čidlo širokopásmového slunečního záření; dvojice otočená nahoru a dolů dává albedo.'"
+ },
+ {
+  "en": "'multispectral':'Camera recording several narrow wavelength bands, converted to broadband albedo with a calibration.'",
+  "cs": "'multispektrální':'Kamera snímající několik úzkých spektrálních pásem, která se kalibrací převádějí na širokopásmové albedo.'"
+ },
+ {
+  "en": "'One-dimensional physics-based snowpack model developed at SLF.'",
+  "cs": "'Jednorozměrný fyzikální model sněhové pokrývky vyvinutý v SLF.'"
+ },
+ {
+  "en": "'SLF distributed model built on SNOWPACK for mountain catchments.'",
+  "cs": "'Distribuovaný model SLF pro horská povodí postavený na modelu SNOWPACK.'"
+ },
+ {
+  "en": "'Flexible Snow Model, a modular energy-balance snow model, used e.g. in Swiss operational snow hydrology.'",
+  "cs": "'Flexible Snow Model, modulární model sněhu založený na energetické bilanci, používaný např. ve švýcarské operativní sněhové hydrologii.'"
+ },
+ {
+  "en": "'Radiative transfer model computing snow albedo from grain properties and impurities.'",
+  "cs": "'Model přenosu záření, který počítá albedo sněhu z vlastností zrn a nečistot.'"
+ },
+ {
+  "en": "'Snow, Ice and Aerosol Radiative model for snow albedo with impurities.'",
+  "cs": "'Snow, Ice and Aerosol Radiative model – model albeda sněhu s nečistotami.'"
+ },
+ {
+  "en": "'Bayesian mixing framework for attributing uncertain hydrological sources (Beria et al. 2020).'",
+  "cs": "'Bayesovský směšovací rámec pro přiřazení nejistých hydrologických zdrojů (Beria et al. 2020).'"
+ },
+ {
+  "en": "'Catchment near Davos (42.9 km², outlet 1 671 m) with an open high-resolution dataset 2016–2023.'",
+  "cs": "'Povodí u Davosu (42,9 km², uzávěrový profil 1 671 m) s otevřenou datovou sadou ve vysokém rozlišení 2016–2023.'"
+ },
+ {
+  "en": "'SLF high-altitude test site above Davos at 2 536 m, snow records since 1936.'",
+  "cs": "'Vysokohorská testovací plocha SLF nad Davosem ve výšce 2 536 m, záznamy o sněhu od roku 1936.'"
+ },
+ {
+  "en": "'equifinality':'Different model set-ups giving equally good discharge for different reasons.'",
+  "cs": "'ekvifinalita':'Různá nastavení modelu, která z různých důvodů dávají stejně dobrý průtok.'"
+ },
+ {
+  "en": "'ripe':'Isothermal (0 °C) snowpack that holds its full liquid water, so new water drains readily.'",
+  "cs": "'zralý':'Izotermní (0 °C) sněhová pokrývka s naplněnou retenční kapacitou pro kapalnou vodu, takže nová voda snadno odtéká.'"
+ },
+ {
+  "en": "'European satellite with 10–20 m optical bands, used for snow cover and albedo.'",
+  "cs": "'Evropská družice s optickými pásmy 10–20 m, používaná pro sněhovou pokrývku a albedo.'"
+ },
+ {
+  "en": "'Unmanned aerial vehicle, i.e. a drone.'",
+  "cs": "'Bezpilotní letadlo (unmanned aerial vehicle), tj. dron.'"
+ },
+ {
+  "en": "'metamorphism':'Change of snow grains over time (rounding, growth), which lowers albedo.'",
+  "cs": "'metamorfóza':'Změna sněhových zrn v čase (zakulacování, růst), která snižuje albedo.'"
+ },
+ {
+  "en": "'Overview'",
+  "cs": "'Přehled'"
+ },
+ {
+  "en": "'Tools'",
+  "cs": "'Nástroje'"
+ },
+ {
+  "en": "'Paper A'",
+  "cs": "'Článek A'"
+ },
+ {
+  "en": "'Paper B'",
+  "cs": "'Článek B'"
+ },
+ {
+  "en": "'Paper C'",
+  "cs": "'Článek C'"
+ },
+ {
+  "en": "'Field campaign'",
+  "cs": "'Terénní kampaň'"
+ },
+ {
+  "en": "'People and questions'",
+  "cs": "'Lidé a otázky'"
+ },
+ {
+  "en": "'Facts and ideas'",
+  "cs": "'Fakta a náměty'"
+ },
+ {
+  "en": "'References'",
+  "cs": "'Literatura'"
+ },
+ {
+  "en": "Leave a working comment on this section. It is sent to the authors and shown here.",
+  "cs": "Napište k této části pracovní komentář. Odešle se autorům a zobrazí se zde."
+ },
+ {
+  "en": "'Comment<",
+  "cs": "'Komentář<"
+ },
+ {
+  "en": "\"Your name\"",
+  "cs": "\"Vaše jméno\"",
+  "all": true
+ },
+ {
+  "en": "Comment on “${NAME[id]||id}”",
+  "cs": "Komentář k části „${NAME[id]||id}“"
+ },
+ {
+  "en": "\"Comment\"",
+  "cs": "\"Komentář\""
+ },
+ {
+  "en": ">Send</button>",
+  "cs": ">Odeslat</button>"
+ },
+ {
+  "en": "'Anonymous'",
+  "cs": "'Anonym'"
+ },
+ {
+  "en": "No comments yet. Be the first.",
+  "cs": "Zatím žádné komentáře. Buďte první."
+ },
+ {
+  "en": "'Open or close this section'",
+  "cs": "'Otevřít nebo zavřít tuto část'"
+ },
+ {
+  "en": "Your name (required)",
+  "cs": "Vaše jméno (povinné)"
+ },
+ {
+  "en": "Each person signs their own comment: type your name every time. Comments are saved and shown on this page for everyone with the link.",
+  "cs": "Každý podepisuje svůj komentář sám: jméno pokaždé napište. Komentáře se ukládají a zobrazují na této stránce všem, kdo mají odkaz."
+ },
+ {
+  "en": "'Sending…'",
+  "cs": "'Odesílám…'"
+ },
+ {
+  "en": "'Saved. Thank you, '+n+'. The next person can add their own comment.'",
+  "cs": "'Uloženo. Děkujeme, '+n+'. Další člověk může přidat svůj komentář.'"
+ },
+ {
+  "en": "Could not send (no connection?). Your text is still in the box, please try again.",
+  "cs": "Nepodařilo se odeslat (chybí připojení?). Text zůstal v políčku, zkuste to prosím znovu."
+ }
+]

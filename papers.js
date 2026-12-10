@@ -149,7 +149,7 @@ function figA(){const s=$('#figA'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)re
  // chart
  const cx0=narrow?44:sw+40,cy0=narrow?sh+18:28,cw2=(narrow?W:W)-cx0-14,ch=(narrow?H-sh-18:H-28)-34;
  const d=season(),X=i=>cx0+i/150*cw2,Y=a=>cy0+(1-(a-.4)/.5)*ch;
- for(let v=.4;v<=.901;v+=.1)o+=`<line x1="${cx0}" x2="${cx0+cw2}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/>${T(cx0-6,Y(v)+4,v.toFixed(1),'ax','end')}`;
+ for(let v=.4;v<=.901;v+=.1)o+=`<line x1="${cx0}" x2="${cx0+cw2}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/>${T(cx0-6,Y(v)+4,nf(v,1),'ax','end')}`;
  ['Jan','Feb','Mar','Apr','May'].forEach((m,i)=>o+=T(X(i*30+15),cy0+ch+18,m,'ax','middle'));
  let up='',lo='';d.forEach((a,i)=>{const sp=.02+i/150*.09;up+=`${i?'L':'M'}${X(i).toFixed(1)} ${Y(Math.min(.9,a+sp)).toFixed(1)}`;lo=`L${X(i).toFixed(1)} ${Y(Math.max(.4,a-sp)).toFixed(1)}`+lo});
  o+=`<path d="${up}${lo}Z" fill="var(--water)" opacity=".14" data-tip="Spatial spread of albedo across the plot (illustrative)."/>`;

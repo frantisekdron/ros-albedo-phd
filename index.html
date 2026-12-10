@@ -19,16 +19,17 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:Literata,Georgia,serif;letter-spacing:-.015em;line-height:1.12;margin:0}
 h1{font-size:clamp(32px,4.4vw,50px)}h2{font-size:clamp(25px,2.8vw,32px)}h3{font-size:clamp(19px,1.9vw,23px)}
 p{margin:.5em 0}a{color:var(--water)}
-.band{padding:clamp(20px,2.6vw,36px) max(5vw,16px)}
+.band{padding:clamp(30px,3.8vw,56px) max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center;padding:9px max(5vw,16px);font-size:14px}
 nav b{font-family:Literata,serif;margin-right:auto}
 .lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}.lang>*{margin:0!important;padding:2px 11px;font:600 12px/1.7 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.04em;opacity:1!important}.lang b{background:var(--ink);color:var(--bg)}.lang a:hover{background:var(--panel)}nav a{color:var(--ink);text-decoration:none;opacity:.8}nav a:hover{opacity:1;color:var(--water)}
+nav .wrap>a.on{opacity:1;color:var(--water);box-shadow:inset 0 -2px 0 var(--water)}
 .status{font-size:14px;color:var(--mut);margin-bottom:12px}
 .status b{color:var(--dust);font-weight:600}
 .hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
@@ -39,11 +40,11 @@ nav b{font-family:Literata,serif;margin-right:auto}
 .chain{position:relative;height:clamp(330px,33vw,410px)}.chain svg{position:absolute;inset:0;width:100%;height:100%}
 svg text{font:14px "IBM Plex Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
 svg .ax{fill:var(--mut);font-size:13px}
-.papers3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:14px}
-.pchip{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:relative;color:var(--ink);border:1px solid var(--line);border-radius:var(--r);padding:12px 40px 12px 14px;background:var(--panel)}.pchip::after{content:"";position:absolute;right:16px;top:50%;width:8px;height:8px;border:solid var(--water);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg);transition:transform .2s}.pchip[aria-expanded=true]{border-color:var(--water);box-shadow:inset 0 -3px 0 var(--water);background:var(--bg)}.pchip[aria-expanded=true]::after{transform:translateY(-30%) rotate(-135deg)}.pchip:focus-visible{outline:2px solid var(--water)}#paperList article{margin-top:14px}.flows{margin-top:12px}.flows summary{cursor:pointer;color:var(--water);font-weight:600;font-size:15px;width:max-content}.band.fold{padding-block:12px;border-top:1px solid var(--line)}.fold .sh{margin:0;align-items:center}.fold h2{cursor:pointer;font-size:clamp(19px,2vw,23px)}.fold .fbody{padding:12px 0 18px}.ftog{all:unset;cursor:pointer;flex:0 0 30px;width:30px;height:30px;display:inline-grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--water)}.ftog:hover,.ftog:focus-visible{border-color:var(--water)}.ftog svg{width:12px;height:12px;transition:transform .2s}.fold.open .ftog svg{transform:rotate(180deg)}
+.papers3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.pchip{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:relative;color:var(--ink);border:1px solid var(--line);border-radius:var(--r);padding:12px 40px 12px 14px;background:var(--panel)}.pchip::after{content:"";position:absolute;right:16px;top:50%;width:8px;height:8px;border:solid var(--water);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg);transition:transform .2s}.pchip[aria-expanded=true]{border-color:var(--water);box-shadow:inset 0 -3px 0 var(--water);background:var(--bg)}.pchip[aria-expanded=true]::after{transform:translateY(-30%) rotate(-135deg)}.pchip:focus-visible{outline:2px solid var(--water)}#paperList article{margin-top:14px}.flows{margin-top:12px}.flows summary{cursor:pointer;color:var(--water);font-weight:600;font-size:15px;width:max-content}.band.fold{padding-block:18px;border-top:1px solid var(--line)}.fold .sh{margin:0;align-items:center}.fold h2{cursor:pointer;font-size:clamp(19px,2vw,23px)}.fold .fbody{padding:12px 0 18px}.ftog{all:unset;cursor:pointer;flex:0 0 30px;width:30px;height:30px;display:inline-grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--water)}.ftog:hover,.ftog:focus-visible{border-color:var(--water)}.ftog svg{width:12px;height:12px;transition:transform .2s}.fold.open .ftog svg{transform:rotate(180deg)}
 .pchip:hover{border-color:var(--water)}.pchip i{font-style:normal;font-weight:600;color:var(--water);font-size:14px}.pchip span{display:block;font-size:15px;margin-top:2px}
 .tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
-.tile{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:64px 1fr;gap:12px;align-items:center;border:1px solid var(--line);border-radius:var(--r);padding:14px;background:var(--bg)}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;border:1px solid var(--line);border-radius:var(--r);padding:16px;background:var(--bg)}
 .tile:hover,.tile:focus-visible{border-color:var(--water);outline:none}.tile[aria-expanded=true]{border-color:var(--water);box-shadow:inset 0 -3px 0 var(--water)}
 .tile b{display:block;font-family:Literata,serif;font-size:18px}.tile small{display:block;color:var(--mut);font-size:14px;line-height:1.4}.tile svg{width:64px;height:64px}
 .tpanel{margin-top:14px;border:1px solid var(--line);border-radius:var(--r);padding:clamp(14px,2vw,22px);background:var(--bg)}
@@ -63,7 +64,7 @@ input[type=range].h{accent-color:var(--heat)}input[type=range].d{accent-color:va
 .leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mut)}.leg b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
 .note{font-size:13px;color:var(--mut)}
 section{scroll-margin-top:56px}
-.sh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}.sh h2{margin-right:auto}
+.sh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}.sh h2{margin-right:auto}
 .sub{color:var(--mut);max-width:72ch}
 .cbtn{font:inherit;font-size:14px;border:1px dashed var(--mut);background:transparent;color:var(--ink);border-radius:18px;padding:5px 12px;cursor:pointer;min-height:34px}
 .cbtn .n:not(:empty){background:var(--dust);color:#fff;border-radius:10px;padding:0 7px;margin-left:6px;font-size:12px}
@@ -72,6 +73,7 @@ section{scroll-margin-top:56px}
 .cbox form{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:8px}
 .cbox input,.cbox textarea{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
 .cbox textarea{min-height:44px;resize:vertical}
+.cbox .cnote{margin:8px 0 0;font-size:13px;color:var(--mut)}.cbox .cstat{margin:4px 0 0;font-size:14px;min-height:1em}.cbox .cstat.ok{color:var(--water)}.cbox .cstat.err{color:#c0392b}
 .paper{border-top:3px solid var(--ink);padding-top:18px;margin-top:34px}
 .ptag{font-size:14px;font-weight:600;color:var(--water)}
 .pq{font-size:18px;margin:10px 0 0;max-width:68ch}
@@ -102,7 +104,7 @@ footer{font-size:14px;color:var(--mut)}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b data-tip="Working draft of the PhD research plan. Everything on this page can be commented on.">PhD plan · snow albedo &amp; rain-on-snow</b><a href="#overview">Overview</a><a href="#tools">Tools</a><a href="#papers">Papers</a><a href="#campaign" class="o">Campaign</a><a href="#people" class="o">People</a><a href="#ideas">Ideas</a><a href="#refs" class="o">References</a><span class="lang" role="group" aria-label="Language"><b aria-current="true">EN</b><a href="cs.html" hreflang="cs" lang="cs" data-tip="Česká verze stránky">CS</a></span></div></nav>
+<nav><div class="wrap"><b data-tip="Working draft of the PhD research plan. Everything on this page can be commented on.">PhD plan · snow albedo &amp; rain-on-snow</b><a href="#overview">Overview</a><a href="#papers">Papers</a><a href="#tools">Tools</a><a href="#campaign" class="o">Campaign</a><a href="#people" class="o">People</a><a href="#ideas">Ideas</a><a href="#refs" class="o">References</a><span class="lang" role="group" aria-label="Language"><b aria-current="true">EN</b><a href="cs.html" hreflang="cs" lang="cs" data-tip="Česká verze stránky">CS</a></span></div></nav>
 
 <header class="band" id="overview" data-c="overview"><div class="wrap">
  <div class="status"><b>Draft for discussion</b> · meeting with Roman Juras and Harsh Beria, 10 December 2026 · comment on any section with the dashed button</div>
@@ -272,34 +274,56 @@ document.addEventListener('scroll',()=>tip.hidden=true,{passive:true});
 /* ---------- chain picture ---------- */
 function chain(){
  const s=$('#chainSvg'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
- const narrow=W<430,lwid=narrow?118:178,cw=Math.min(W-lwid-W*.2,230),x0=Math.max(W*.16,(W-lwid-cw)*.62),top=H*.30,gy=H*.80;let o='';
- o+=`<defs><linearGradient id="gsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wlt)"/><stop offset="1" stop-color="var(--bg)"/></linearGradient></defs>`;
- o+=`<rect x="0" y="0" width="${W}" height="${top}" fill="url(#gsk)" opacity=".55"/>`;
- // sun and rays
- const sx=W*.10+12,sy=H*.09+8;o+=`<g data-tip="Sunlight in the days before the storm. In spring it is usually the largest energy input on clear days."><circle cx="${sx}" cy="${sy}" r="15" fill="var(--heat)" opacity=".9"/>`;
- for(let i=0;i<3;i++){const tx=x0+cw*(.15+.22*i);o+=`<line x1="${sx+12}" y1="${sy+10}" x2="${tx}" y2="${top-4}" stroke="var(--heat)" stroke-width="${2.6-i*.5}" opacity=".8"/>`}
- o+=`</g><g data-tip="Reflected sunlight. Albedo is the reflected share: fresh snow reflects most, old or dusty snow much less."><line x1="${x0+cw*.6}" y1="${top-4}" x2="${x0+cw*.8}" y2="${top-48}" stroke="var(--heat)" stroke-width="1.4" stroke-dasharray="4 4" opacity=".7"/></g>`;
- // drone
- const dx=x0+cw*.72,dy=H*.08+6;o+=`<g data-tip="Drone with an upward and a downward pyranometer (albedometer, albedo over tens of metres) and a multispectral camera (metre-scale maps)."><line x1="${dx-26}" y1="${dy}" x2="${dx+26}" y2="${dy}" stroke="var(--ink)" stroke-width="3"/><ellipse cx="${dx-26}" cy="${dy-4}" rx="12" ry="2.5" fill="var(--mut)"/><ellipse cx="${dx+26}" cy="${dy-4}" rx="12" ry="2.5" fill="var(--mut)"/><rect x="${dx-9}" y="${dy-3}" width="18" height="10" rx="3" fill="var(--ink)"/><path d="M${dx-4} ${dy+7}L${dx-30} ${top-6}L${dx+22} ${top-6}L${dx+4} ${dy+7}Z" fill="var(--water)" opacity=".10"/></g>`;
- // rain
- sd=3;o+=`<g data-tip="The storm: rain falling on the snowpack.">`;for(let i=0;i<16;i++){const x=x0+cw*.35+rnd()*cw*.65;o+=`<line class="drop" x1="${x}" y1="${H*.16}" x2="${x-5}" y2="${top-6}" style="animation-delay:${(-rnd()).toFixed(2)}s"/>`}o+=`</g>`;
- // snow column
- const sh=gy-top,lay=[.12,.2,.22,.22,.24];let y=top;
- o+=`<g data-tip="Snowpack. Its cold content and liquid water at the moment rain starts decide whether rain is stored or released.">`;
- lay.forEach((f,i)=>{const h=sh*f;o+=`<rect x="${x0}" y="${y}" width="${cw}" height="${h}" fill="var(${i%2?'--snow2':'--snow'})" stroke="var(--line)"/>`;y+=h});
- o+=`<rect x="${x0}" y="${top}" width="${cw}" height="${sh*.035}" fill="var(--dust)" opacity=".75"/></g>`;
- sd=9;o+=`<g data-tip="Light-absorbing impurities (mineral dust, black carbon) darken the surface and concentrate there as snow melts.">`;for(let i=0;i<26;i++)o+=`<circle cx="${x0+4+rnd()*(cw-8)}" cy="${top+1+rnd()*sh*.05}" r="${(1+rnd()*1.6).toFixed(1)}" fill="var(--dust)"/>`;o+=`</g>`;
- o+=`<g data-tip="Wetted zone and preferential flow fingers carrying rain downward.">`;for(let i=0;i<4;i++){const xx=x0+cw*(.2+.2*i);let d=`M${xx} ${top+4}`;for(let yy=top+4;yy<gy;yy+=14)d+=` L${(xx+(rnd()-.5)*8).toFixed(1)} ${Math.min(gy,yy+14).toFixed(1)}`;o+=`<path d="${d}" fill="none" stroke="var(--water)" stroke-width="2" opacity=".7"/>`}o+=`</g>`;
- // ground and outflow
- o+=`<rect x="0" y="${gy}" width="${W}" height="${H-gy}" fill="var(--soil)" opacity=".9"/>`;
- o+=`<g data-tip="Outflow from the snowpack and the stream. Stable water isotopes (δ¹⁸O, δ²H) tell how much of it is fresh rain."><path d="M${x0+cw} ${gy+10} C ${x0+cw+30} ${gy+12}, ${x0+cw+40} ${gy+30}, ${W-14} ${gy+30}" fill="none" stroke="var(--water)" stroke-width="5" stroke-linecap="round"/><circle cx="${W-24}" cy="${gy+30}" r="7" fill="var(--wlt)" stroke="var(--water)" stroke-width="2"/></g>`;
- // labels A B C
- const lx=x0+cw+14,lab=(yy,t,c,tp)=>`<g data-tip="${tp}"><text x="${lx}" y="${yy}" style="font-weight:600;fill:${c}">${t}</text></g>`;
- o+=lab(top+14,narrow?'A · albedo':'A · albedo, its drivers','var(--water)','Paper A: what albedo is, where and when, and why.');
- o+=lab(top+sh*.45,narrow?'B · rain in snow':'B · rain through the pack','var(--water)','Paper B: how the antecedent state and impurities change the fate of rain.');
- o+=lab(gy+(H-gy)*.78,narrow?'C · runoff':'C · runoff in a model','var(--water)','Paper C: does the model reproduce discharge and the rain fraction once it knows albedo?');
- o+=`<text x="${sx-14}" y="${sy+36}" class="ax">days before</text><text x="${x0+cw+14}" y="${H*.2}" class="ax">then the storm</text>`;
+ const narrow=W<430,lwid=narrow?118:178,cw=Math.min(W-lwid-W*.2,230),x0=Math.max(W*.16,(W-lwid-cw)*.62),top=H*.34,gy=H*.80,sh=gy-top;let o='';
+ const f1=v=>v.toFixed(1);
+ o+=`<defs>
+<linearGradient id="gsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wlt)" stop-opacity=".9"/><stop offset="1" stop-color="var(--bg)" stop-opacity="0"/></linearGradient>
+<radialGradient id="gsun"><stop offset="0" stop-color="var(--heat)" stop-opacity=".45"/><stop offset="1" stop-color="var(--heat)" stop-opacity="0"/></radialGradient>
+<linearGradient id="gcone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--water)" stop-opacity=".05"/><stop offset="1" stop-color="var(--water)" stop-opacity=".28"/></linearGradient>
+<linearGradient id="gwet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--water)" stop-opacity=".30"/><stop offset="1" stop-color="var(--water)" stop-opacity="0"/></linearGradient>
+<linearGradient id="gsoil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--soil)"/><stop offset="1" stop-color="var(--soil)" stop-opacity=".75"/></linearGradient>
+<pattern id="pgrain" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="var(--mut)" opacity=".22"/><circle cx="6.5" cy="6" r=".7" fill="var(--mut)" opacity=".16"/></pattern>
+<clipPath id="ccol"><rect x="${x0}" y="${top}" width="${cw}" height="${sh+8}" rx="7"/></clipPath>
+</defs>`;
+ // sky and two distant ridges (Alpine setting)
+ o+=`<rect x="0" y="0" width="${W}" height="${top+6}" fill="url(#gsk)"/>`;
+ sd=5;const ridge=(yb,amp,step)=>{let d=`M0 ${top+6}L0 ${f1(yb)}`;for(let x=0;x<=W+step;x+=step)d+=` L${f1(x)} ${f1(yb-amp*(.35+rnd()*.65))}`;return d+` L${W} ${top+6}Z`};
+ o+=`<path d="${ridge(top-H*.04,H*.13,W/7)}" fill="var(--snow2)" opacity=".28"/><path d="${ridge(top+2,H*.08,W/11)}" fill="var(--line)" opacity=".55"/>`;
+ // sun with glow, incoming rays and the reflected (albedo) ray
+ const sx=W*.10+14,sy=H*.10+6;
+ o+=`<g data-tip="Sunlight in the days before the storm. In spring it is usually the largest energy input on clear days."><circle cx="${sx}" cy="${sy}" r="34" fill="url(#gsun)"/><circle cx="${sx}" cy="${sy}" r="13" fill="var(--heat)"/>`;
+ for(let i=0;i<3;i++){const tx=x0+cw*(.12+.2*i);o+=`<line x1="${f1(sx+10)}" y1="${f1(sy+9)}" x2="${f1(tx)}" y2="${f1(top-2)}" stroke="var(--heat)" stroke-width="${2.2-i*.45}" stroke-linecap="round" opacity=".75"/>`}
+ o+=`</g><g data-tip="Reflected sunlight. Albedo is the reflected share: fresh snow reflects most, old or dusty snow much less."><path d="M${f1(x0+cw*.52)} ${f1(top-2)} L${f1(x0+cw*.66)} ${f1(top-H*.13)}" stroke="var(--heat)" stroke-width="1.6" stroke-dasharray="3 4" stroke-linecap="round" opacity=".8"/><path d="M${f1(x0+cw*.66)} ${f1(top-H*.13)} l-7 1 m7 -1 l-1 7" stroke="var(--heat)" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".8"/></g>`;
+ // storm cloud and rain on the right half
+ const cx=x0+cw*.78,cy=H*.12;
+ o+=`<g data-tip="The storm: rain falling on the snowpack."><g fill="var(--mut)" opacity=".38"><ellipse cx="${f1(cx)}" cy="${f1(cy+6)}" rx="${f1(Math.min(62,cw*.34))}" ry="11"/><circle cx="${f1(cx-18)}" cy="${f1(cy)}" r="14"/><circle cx="${f1(cx+6)}" cy="${f1(cy-6)}" r="18"/><circle cx="${f1(cx+30)}" cy="${f1(cy+1)}" r="12"/></g>`;
+ sd=3;for(let i=0;i<18;i++){const x=cx-cw*.3+rnd()*cw*.62,y1=cy+16+rnd()*14,y2=top-4-rnd()*10;o+=`<line class="drop" x1="${f1(x)}" y1="${f1(y1)}" x2="${f1(x-6)}" y2="${f1(y2)}" stroke-linecap="round" style="animation-delay:${(-rnd()).toFixed(2)}s"/>`}
+ o+=`</g>`;
+ // drone and its sensor footprint
+ const dx=x0+cw*.36,dy=H*.075;
+ o+=`<g data-tip="Drone with an upward and a downward pyranometer (albedometer, albedo over tens of metres) and a multispectral camera (metre-scale maps)."><path d="M${f1(dx-3)} ${f1(dy+8)}L${f1(dx-cw*.3)} ${f1(top-1)}L${f1(dx+cw*.3)} ${f1(top-1)}L${f1(dx+3)} ${f1(dy+8)}Z" fill="url(#gcone)"/><line x1="${f1(dx-24)}" y1="${f1(dy)}" x2="${f1(dx+24)}" y2="${f1(dy)}" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="${f1(dx-24)}" cy="${f1(dy-3.5)}" rx="11" ry="2.2" fill="var(--mut)"/><ellipse cx="${f1(dx+24)}" cy="${f1(dy-3.5)}" rx="11" ry="2.2" fill="var(--mut)"/><rect x="${f1(dx-9)}" y="${f1(dy-3)}" width="18" height="9" rx="3" fill="var(--ink)"/><circle cx="${f1(dx)}" cy="${f1(dy+8)}" r="2.4" fill="var(--water)"/></g>`;
+ // snowpack: layers, grain texture, ice lens, wetted zone, flow fingers
+ const lay=[.14,.2,.2,.22,.24];let y=top;
+ o+=`<g data-tip="Snowpack. Its cold content and liquid water at the moment rain starts decide whether rain is stored or released."><g clip-path="url(#ccol)">`;
+ lay.forEach((f,i)=>{const h=sh*f;o+=`<rect x="${x0}" y="${f1(y)}" width="${cw}" height="${f1(h+.5)}" fill="var(${i%2?'--snow2':'--snow'})"/>`;if(i)o+=`<line x1="${x0}" y1="${f1(y)}" x2="${x0+cw}" y2="${f1(y)}" stroke="var(--line)" stroke-width="1"/>`;y+=h});
+ o+=`<rect x="${x0}" y="${top}" width="${cw}" height="${sh}" fill="url(#pgrain)"/>`;
+ const yl=top+sh*.54;o+=`<path d="M${x0} ${f1(yl)} Q${f1(x0+cw*.5)} ${f1(yl+3)} ${x0+cw} ${f1(yl-1)}" stroke="var(--ice)" stroke-width="2.2" fill="none" opacity=".9"/>`;
+ o+=`<rect x="${x0}" y="${top}" width="${cw}" height="${f1(sh*.42)}" fill="url(#gwet)"/>`;
+ o+=`</g><rect x="${x0}" y="${top}" width="${cw}" height="${sh+8}" rx="7" fill="none" stroke="var(--line)"/></g>`;
+ sd=9;o+=`<g data-tip="Light-absorbing impurities (mineral dust, black carbon) darken the surface and concentrate there as snow melts."><rect x="${x0+1}" y="${f1(top+1)}" width="${cw-2}" height="${f1(sh*.03)}" rx="3" fill="var(--dust)" opacity=".7"/>`;for(let i=0;i<30;i++)o+=`<circle cx="${f1(x0+5+rnd()*(cw-10))}" cy="${f1(top+2+rnd()*sh*.05)}" r="${(.9+rnd()*1.5).toFixed(1)}" fill="var(--dust)"/>`;o+=`</g>`;
+ o+=`<g data-tip="Wetted zone and preferential flow fingers carrying rain downward.">`;for(let i=0;i<4;i++){const xx=x0+cw*(.18+.21*i),end=i%2?gy:top+sh*(.62+.1*i);let d=`M${f1(xx)} ${f1(top+5)}`,px=xx;for(let yy=top+5;yy<end;yy+=18){const nx=xx+(rnd()-.5)*10,ny=Math.min(end,yy+18);d+=` Q${f1((px+nx)/2+(rnd()-.5)*6)} ${f1(yy+9)} ${f1(nx)} ${f1(ny)}`;px=nx}o+=`<path d="${d}" fill="none" stroke="var(--water)" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>`;if(i%2)o+=`<circle cx="${f1(px)}" cy="${f1(gy-2)}" r="2.6" fill="var(--water)"/>`}o+=`</g>`;
+ // ground, drainage and the stream with its gauge
+ o+=`<rect x="0" y="${f1(gy)}" width="${W}" height="${f1(H-gy)}" fill="url(#gsoil)"/><line x1="0" y1="${f1(gy)}" x2="${W}" y2="${f1(gy)}" stroke="var(--bg)" stroke-opacity=".25"/>`;
+ o+=`<g data-tip="Outflow from the snowpack and the stream. Stable water isotopes (δ¹⁸O, δ²H) tell how much of it is fresh rain."><rect x="${f1(x0-4)}" y="${f1(gy-1)}" width="${cw+8}" height="5" rx="2" fill="var(--mut)"/><path d="M${f1(x0+cw+4)} ${f1(gy+3)} C ${f1(x0+cw+34)} ${f1(gy+5)}, ${f1(x0+cw+40)} ${f1(gy+26)}, ${f1(W-34)} ${f1(gy+27)}" fill="none" stroke="var(--wlt)" stroke-width="9" stroke-linecap="round" opacity=".55"/><path d="M${f1(x0+cw+4)} ${f1(gy+3)} C ${f1(x0+cw+34)} ${f1(gy+5)}, ${f1(x0+cw+40)} ${f1(gy+26)}, ${f1(W-34)} ${f1(gy+27)}" fill="none" stroke="var(--water)" stroke-width="4" stroke-linecap="round"/><g transform="translate(${f1(W-24)} ${f1(gy+27)})"><circle r="9" fill="var(--bg)" stroke="var(--water)" stroke-width="2"/><path d="M-4.5 2.5 L-1.5 -1 L1.5 1 L4.5 -3" fill="none" stroke="var(--water)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+ // labels A B C on a soft pill, with a short leader to what they name
+ const lx=x0+cw+16,lab=(yy,ty,t,tp)=>`<g class="clab" data-tip="${tp}"><line x1="${x0+cw+2}" y1="${f1(ty)}" x2="${lx-3}" y2="${f1(yy-4)}" stroke="var(--water)" stroke-width="1.2" opacity=".7"/><text x="${lx}" y="${f1(yy)}" style="font-weight:600;fill:var(--water)">${t}</text></g>`;
+ o+=lab(top+16,top+3,narrow?'A · albedo':'A · albedo, its drivers','Paper A: what albedo is, where and when, and why.');
+ o+=lab(top+sh*.47,top+sh*.42,narrow?'B · rain in snow':'B · rain through the pack','Paper B: how the antecedent state and impurities change the fate of rain.');
+ o+=lab(gy+(H-gy)*.80,gy+(H-gy)*.62,narrow?'C · runoff':'C · runoff in a model','Paper C: does the model reproduce discharge and the rain fraction once it knows albedo?');
+ o+=`<text x="${f1(narrow?sx-13:sx+22)}" y="${f1(narrow?sy+33:sy+4)}" class="ax">days before</text>${(()=>{const cr=cx+Math.min(62,cw*.34)+8;return cr+104<W?`<text x="${f1(cr)}" y="${f1(cy+10)}" class="ax">then the storm</text>`:`<text x="${f1(cx+6)}" y="${f1(cy-28)}" class="ax" text-anchor="middle">then the storm</text>`})()}`;
  s.innerHTML=o;
+ // pill behind each label (measured after render)
+ s.querySelectorAll('.clab text').forEach(t=>{try{const b=t.getBBox(),r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('x',f1(b.x-6));r.setAttribute('y',f1(b.y-3));r.setAttribute('width',f1(b.width+12));r.setAttribute('height',f1(b.height+6));r.setAttribute('rx','9');r.setAttribute('fill','var(--bg)');r.setAttribute('opacity','.88');r.setAttribute('stroke','var(--line)');t.before(r)}catch(e){}});
 }
 const roCh=new ResizeObserver(chain);roCh.observe($('#chainSvg'));
 
@@ -351,26 +375,32 @@ function m0(s,alpha){
 function draw0(m,alpha){
  const s=$('#fig0'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
  const xl=W*.12,xr=W*.6,cwid=xr-xl,gH=Math.max(84,H*.2),gy=H-gH,sky=Math.max(70,H*.17);
- const sc=(gy-sky)/Math.max(180,A.hs),y0=gy-A.hs*sc;let o='';
- o+=`<rect x="0" y="${gy}" width="${W}" height="${gH}" fill="var(--soil)"/>`;
+ const sc=(gy-sky)/Math.max(180,A.hs),y0=gy-A.hs*sc,hs=A.hs*sc,f1=v=>v.toFixed(1);let o='';
+ o+=`<defs><radialGradient id="f0sun"><stop offset="0" stop-color="var(--heat)" stop-opacity=".45"/><stop offset="1" stop-color="var(--heat)" stop-opacity="0"/></radialGradient><linearGradient id="f0soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--soil)"/><stop offset="1" stop-color="var(--soil)" stop-opacity=".78"/></linearGradient><linearGradient id="f0wet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--water)" stop-opacity=".30"/><stop offset="1" stop-color="var(--water)" stop-opacity=".05"/></linearGradient><linearGradient id="f0lvl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--water)"/><stop offset="1" stop-color="var(--water)" stop-opacity=".7"/></linearGradient><pattern id="f0grain" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="var(--mut)" opacity=".22"/><circle cx="6.5" cy="6" r=".7" fill="var(--mut)" opacity=".16"/></pattern><clipPath id="f0clip"><rect x="${f1(xl)}" y="${f1(y0)}" width="${f1(cwid)}" height="${f1(hs+8)}" rx="6"/></clipPath></defs>`;
+ o+=`<rect x="0" y="${f1(gy)}" width="${W}" height="${f1(gH)}" fill="url(#f0soil)"/>`;
  const fr=[.14,.2,.18,.16,.17,.15];let y=y0;
- o+=`<g data-tip="Snowpack layers. Depth ${nf(A.hs)} cm, SWE ${nf(m.swe0)} mm.">`;fr.forEach((f,i)=>{const h=A.hs*sc*f;o+=`<rect x="${xl}" y="${y}" width="${cwid}" height="${h}" fill="var(${i%2?'--snow2':'--snow'})" stroke="var(--line)"/>`;y+=h});o+=`</g>`;
+ o+=`<g data-tip="Snowpack layers. Depth ${nf(A.hs)} cm, SWE ${nf(m.swe0)} mm."><g clip-path="url(#f0clip)">`;
+ fr.forEach((f,i)=>{const h=hs*f;o+=`<rect x="${f1(xl)}" y="${f1(y)}" width="${f1(cwid)}" height="${f1(h+.5)}" fill="var(${i%2?'--snow2':'--snow'})"/>`;if(i)o+=`<line x1="${f1(xl)}" x2="${f1(xr)}" y1="${f1(y)}" y2="${f1(y)}" stroke="var(--line)"/>`;y+=h});
+ o+=`<rect x="${f1(xl)}" y="${f1(y0)}" width="${f1(cwid)}" height="${f1(hs)}" fill="url(#f0grain)"/></g><rect x="${f1(xl)}" y="${f1(y0)}" width="${f1(cwid)}" height="${f1(hs+8)}" rx="6" fill="none" stroke="var(--line)"/></g>`;
+ if(m.lwc>.2){const h=Math.min(hs,(m.lwc/(m.hold||1))*hs*.5+6);o+=`<rect x="${f1(xl+1)}" y="${f1(y0)}" width="${f1(cwid-2)}" height="${f1(h)}" fill="url(#f0wet)" data-tip="Liquid water already stored before the rain: ${nf(m.lwc,1)} mm."/>`}
  const dark=Math.min(85,(0.9-alpha)*170);
- o+=`<rect x="${xl}" y="${y0}" width="${cwid}" height="${Math.max(5,A.hs*sc*.04)}" fill="color-mix(in srgb,var(--dust) ${dark.toFixed(0)}%,var(--snow))" stroke="var(--line)" data-tip="Surface: effective albedo ${nf(alpha,2)}. Darker means more absorbed sunlight."/>`;
- if(m.lwc>.2){const h=Math.min(A.hs*sc,(m.lwc/(m.hold||1))*A.hs*sc*.5+6);o+=`<rect x="${xl}" y="${y0}" width="${cwid}" height="${h}" fill="var(--water)" opacity=".16" data-tip="Liquid water already stored before the rain: ${nf(m.lwc,1)} mm."/>`}
+ o+=`<rect x="${f1(xl+1)}" y="${f1(y0)}" width="${f1(cwid-2)}" height="${f1(Math.max(5,hs*.04))}" rx="3" fill="color-mix(in srgb,var(--dust) ${dark.toFixed(0)}%,var(--snow))" stroke="var(--line)" data-tip="Surface: effective albedo ${nf(alpha,2)}. Darker means more absorbed sunlight."/>`;
  sd=11;const nfg=m.L>.5?Math.round(A.pf/5):0;
- for(let i=0;i<nfg;i++){const x=xl+cwid*(i+.5)/nfg+(rnd()-.5)*cwid/nfg*.5;let d=`M${x.toFixed(1)} ${y0.toFixed(1)}`;for(let yy=y0;yy<gy;yy+=14)d+=` L${(x+(rnd()-.5)*7).toFixed(1)} ${Math.min(gy,yy+14).toFixed(1)}`;o+=`<path d="${d}" fill="none" stroke="var(--water)" stroke-width="2" opacity=".75" data-tip="Preferential flow finger"/>`}
- if(m.refr>.5)o+=`<line x1="${xl}" x2="${xr}" y1="${y0+Math.min(A.hs*sc*.6,8+m.refr*2)}" y2="${y0+Math.min(A.hs*sc*.6,8+m.refr*2)}" stroke="var(--ice)" stroke-width="4" data-tip="Refreezing rain releases latent heat and can form an ice layer: ${nf(m.refr,1)} mm refrozen."/>`;
- const sx=W*.07+10,sy=24;if(A.days>0){const ab=(1-alpha)*A.sw;o+=`<g data-tip="${A.days} fair-weather days: ${nf(ab)} W/m² absorbed shortwave on average, net ${nf((m.Eday*Lf/86400))} W/m² with longwave and turbulent fluxes."><circle cx="${sx}" cy="${sy}" r="12" fill="var(--heat)"/><line x1="${sx+10}" y1="${sy+10}" x2="${xl+cwid*.3}" y2="${y0-3}" stroke="var(--heat)" stroke-width="${Math.max(1,ab/25)}" opacity=".8"/><line x1="${xl+cwid*.3}" y1="${y0-3}" x2="${xl+cwid*.5}" y2="${Math.max(8,y0-40)}" stroke="var(--heat)" stroke-width="${Math.max(1,alpha*A.sw/25)}" stroke-dasharray="4 4" opacity=".5"/><text x="${sx+18}" y="${sy+5}" class="ax">${A.days} d</text></g>`}
- sd=5;const nd=Math.min(46,Math.round(A.rain*.9)),dx=A.wind*2;
- for(let i=0;i<nd;i++){const x=xl+cwid*.35+rnd()*(cwid*.65-dx);o+=`<line class="drop" x1="${x.toFixed(1)}" y1="6" x2="${(x+dx).toFixed(1)}" y2="${(y0-4).toFixed(1)}" style="animation-delay:${(-rnd()).toFixed(2)}s"/>`}
- for(let c=0;c<=A.hs;c+=50){const yy=gy-c*sc;o+=`<line x1="${xl-6}" x2="${xl}" y1="${yy}" y2="${yy}" stroke="var(--mut)"/><text x="${xl-10}" y="${yy+5}" text-anchor="end" class="ax">${c}</text>`}
- const rx=xr+12;o+=`<text x="${rx}" y="${y0+16}">${nf(A.hs)} cm</text><text x="${rx}" y="${y0+34}" class="ax">SWE ${nf(m.swe0)} mm</text>`;
- o+=`<text x="${rx}" y="${y0+58}" class="ax">${m.cc>.05?'cold content '+nf(m.cc,1)+' mm':'isothermal, 0 °C'}</text>`;
- const vw=Math.min(W*.2,90),vx=Math.min(W-vw-10,xr+18),vt=gy+16,vh=gH-26,lv=vh*Math.min(1,m.out/100);
- o+=`<rect x="${xl-4}" y="${gy}" width="${cwid+8}" height="8" fill="var(--ink)" opacity=".85"/><path d="M${xr+4} ${gy+4} H${vx+vw/2} V${vt}" fill="none" stroke="var(--ink)" stroke-width="3"/>`;
- o+=`<g data-tip="Outflow collected at the snowpack base during the event: ${nf(m.out,1)} mm."><rect x="${vx}" y="${vt+vh-lv}" width="${vw}" height="${lv}" fill="var(--water)" opacity=".85"/><rect x="${vx}" y="${vt}" width="${vw}" height="${vh}" fill="none" stroke="var(--bg)" stroke-width="1.5"/></g>`;
- o+=`<text x="${xl}" y="${gy+30}" style="fill:var(--snow);stroke:var(--soil)">outflow</text><text x="${xl}" y="${gy+54}" style="fill:var(--snow);stroke:var(--soil);font-size:20px;font-weight:600">${nf(m.out,1)} mm</text>`;
+ for(let i=0;i<nfg;i++){const x=xl+cwid*(i+.5)/nfg+(rnd()-.5)*cwid/nfg*.5;let d=`M${f1(x)} ${f1(y0+3)}`,px=x;for(let yy=y0+3;yy<gy;yy+=16){const nx=x+(rnd()-.5)*8,ny=Math.min(gy,yy+16);d+=` Q${f1((px+nx)/2+(rnd()-.5)*5)} ${f1(yy+8)} ${f1(nx)} ${f1(ny)}`;px=nx}o+=`<g data-tip="Preferential flow finger"><path d="${d}" fill="none" stroke="var(--water)" stroke-width="2.2" stroke-linecap="round" opacity=".8"/><circle cx="${f1(px)}" cy="${f1(gy-2)}" r="2.4" fill="var(--water)"/></g>`}
+ if(m.refr>.5){const yi=y0+Math.min(hs*.6,8+m.refr*2);o+=`<line x1="${f1(xl+3)}" x2="${f1(xr-3)}" y1="${f1(yi)}" y2="${f1(yi)}" stroke="var(--ice)" stroke-width="4" stroke-linecap="round" data-tip="Refreezing rain releases latent heat and can form an ice layer: ${nf(m.refr,1)} mm refrozen."/>`}
+ const sx=W*.07+10,sy=26;if(A.days>0){const ab=(1-alpha)*A.sw;o+=`<g data-tip="${A.days} fair-weather days: ${nf(ab)} W/m² absorbed shortwave on average, net ${nf((m.Eday*Lf/86400))} W/m² with longwave and turbulent fluxes."><circle cx="${sx}" cy="${sy}" r="30" fill="url(#f0sun)"/><circle cx="${sx}" cy="${sy}" r="11" fill="var(--heat)"/><line x1="${f1(sx+9)}" y1="${f1(sy+9)}" x2="${f1(xl+cwid*.3)}" y2="${f1(y0-3)}" stroke="var(--heat)" stroke-width="${f1(Math.max(1,ab/25))}" stroke-linecap="round" opacity=".8"/><line x1="${f1(xl+cwid*.3)}" y1="${f1(y0-3)}" x2="${f1(xl+cwid*.5)}" y2="${f1(Math.max(8,y0-40))}" stroke="var(--heat)" stroke-width="${f1(Math.max(1,alpha*A.sw/25))}" stroke-dasharray="4 4" stroke-linecap="round" opacity=".55"/><text x="${sx+18}" y="${sy+5}" class="ax">${A.days} d</text></g>`}
+ sd=5;const nd=Math.min(46,Math.round(A.rain*.9)),dx=A.wind*2,rcx=xl+cwid*.68;
+ if(nd>0)o+=`<g fill="var(--mut)" opacity=".38"><ellipse cx="${f1(rcx)}" cy="20" rx="${f1(Math.min(70,cwid*.36))}" ry="10"/><circle cx="${f1(rcx-20)}" cy="15" r="12"/><circle cx="${f1(rcx+4)}" cy="10" r="15"/><circle cx="${f1(rcx+28)}" cy="16" r="10"/></g>`;
+ for(let i=0;i<nd;i++){const x=xl+cwid*.35+rnd()*(cwid*.65-dx);o+=`<line class="drop" x1="${f1(x)}" y1="${f1(28+rnd()*8)}" x2="${f1(x+dx)}" y2="${f1(y0-4)}" stroke-linecap="round" style="animation-delay:${(-rnd()).toFixed(2)}s"/>`}
+ for(let c=0;c<=A.hs;c+=50){const yy=gy-c*sc;o+=`<line x1="${f1(xl-6)}" x2="${f1(xl)}" y1="${f1(yy)}" y2="${f1(yy)}" stroke="var(--mut)"/><text x="${f1(xl-10)}" y="${f1(yy+5)}" text-anchor="end" class="ax">${c}</text>`}
+ const rx=xr+14;o+=`<text x="${f1(rx)}" y="${f1(y0+16)}" style="font-weight:600">${nf(A.hs)} cm</text><text x="${f1(rx)}" y="${f1(y0+35)}" class="ax">SWE ${nf(m.swe0)} mm</text>`;
+ o+=`<text x="${f1(rx)}" y="${f1(y0+56)}" class="ax">${m.cc>.05?'cold content '+nf(m.cc,1)+' mm':'isothermal, 0 °C'}</text>`;
+ const vw=Math.min(W*.13,64),vx=Math.min(W-vw-14,xr+30),vt=gy+14,vh=gH-24,lv=vh*Math.min(1,m.out/100);
+ o+=`<rect x="${f1(xl-4)}" y="${f1(gy-1)}" width="${f1(cwid+8)}" height="7" rx="2" fill="var(--mut)"/><path d="M${f1(xr+4)} ${f1(gy+3)} H${f1(vx+vw/2)} V${f1(vt-2)}" fill="none" stroke="var(--mut)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+ o+=`<g data-tip="Outflow collected at the snowpack base during the event: ${nf(m.out,1)} mm."><rect x="${f1(vx)}" y="${f1(vt)}" width="${f1(vw)}" height="${f1(vh)}" rx="5" fill="var(--bg)" opacity=".9"/><rect x="${f1(vx+2)}" y="${f1(vt+vh-lv)}" width="${f1(vw-4)}" height="${f1(Math.max(0,lv-2))}" rx="3" fill="url(#f0lvl)"/>`;
+ for(let k=1;k<5;k++){const yk=vt+vh*k/5;o+=`<line x1="${f1(vx+vw-9)}" x2="${f1(vx+vw-2)}" y1="${f1(yk)}" y2="${f1(yk)}" stroke="var(--mut)"/>`}
+ o+=`<rect x="${f1(vx)}" y="${f1(vt)}" width="${f1(vw)}" height="${f1(vh)}" rx="5" fill="none" stroke="var(--mut)" stroke-width="1.5"/></g>`;
+ o+=`<text x="${f1(xl)}" y="${f1(gy+30)}" style="fill:var(--snow);stroke:var(--soil)">outflow</text><text x="${f1(xl)}" y="${f1(gy+56)}" style="fill:var(--snow);stroke:var(--soil);font-size:22px;font-weight:600">${nf(m.out,1)} mm</text>`;
  s.innerHTML=o;
 }
 function bar(el,leg,parts,tot){$(el).innerHTML=parts.map(p=>`<i style="width:${tot>0?p[1]/tot*100:0}%;background:${p[2]}" data-tip="${p[0]}: ${nf(p[1],1)} mm"></i>`).join('');$(leg).innerHTML=parts.map(p=>`<span><b style="background:${p[2]}"></b>${p[0]} ${nf(p[1],1)} mm</span>`).join('')}
@@ -404,14 +434,19 @@ function draw1(){
  const s=$('#fig1'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const M=MODES[mode];
  const l=50,r=18,t=16,b=40,pts=[];for(let n=2;n<=30;n++)pts.push([n,unc(n,M)]);
  const ymax=Math.min(100,Math.max(20,Math.ceil(Math.max(pts[0][1],I.tg*1.6)/20)*20));
- const X=n=>l+(n-2)/28*(W-l-r),Y=v=>t+(1-Math.min(v,ymax)/ymax)*(H-t-b);let o='';
- for(let i=0;i<=4;i++){const v=ymax*i/4;o+=`<line x1="${l}" x2="${W-r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${l-8}" y="${Y(v)+5}" text-anchor="end" class="ax">±${nf(v)}</text>`}
- (W<520?[2,10,20,30]:[2,5,10,15,20,25,30]).forEach(n=>o+=`<text x="${X(n)}" y="${H-b+20}" text-anchor="middle" class="ax">${n}</text>`);
+ const X=n=>l+(n-2)/28*(W-l-r),Y=v=>t+(1-Math.min(v,ymax)/ymax)*(H-t-b),f1=v=>v.toFixed(1);let o='';
+ o+=`<defs><linearGradient id="f1a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--water)" stop-opacity=".22"/><stop offset="1" stop-color="var(--water)" stop-opacity=".02"/></linearGradient></defs>`;
+ o+=`<rect x="${l}" y="${f1(Y(I.tg))}" width="${W-l-r}" height="${f1(Y(0)-Y(I.tg))}" fill="var(--leaf)" opacity=".08"/>`;
+ for(let i=0;i<=4;i++){const v=ymax*i/4;o+=`<line x1="${l}" x2="${W-r}" y1="${f1(Y(v))}" y2="${f1(Y(v))}" stroke="var(--line)"${i?' stroke-dasharray="2 4"':''}/><text x="${l-8}" y="${f1(Y(v)+5)}" text-anchor="end" class="ax">±${nf(v)}</text>`}
+ (W<520?[2,10,20,30]:[2,5,10,15,20,25,30]).forEach(n=>o+=`<line x1="${f1(X(n))}" x2="${f1(X(n))}" y1="${f1(Y(0))}" y2="${f1(Y(0)+5)}" stroke="var(--mut)"/><text x="${f1(X(n))}" y="${H-b+21}" text-anchor="middle" class="ax">${n}</text>`);
  o+=`<text x="${W-r}" y="${H-4}" text-anchor="end" class="ax">pre-event samples</text>`;
- o+=`<line x1="${l}" x2="${W-r}" y1="${Y(I.tg)}" y2="${Y(I.tg)}" stroke="var(--heat)" stroke-dasharray="6 5" stroke-width="1.5"/><text x="${W-r}" y="${Y(I.tg)-7}" text-anchor="end" style="fill:var(--heat)">target ±${nf(I.tg)} pp</text>`;
- o+=`<path d="M${pts.map(p=>X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join(' L')}" fill="none" stroke="var(--water)" stroke-width="3" data-tip="95 % uncertainty of the rain fraction as more pre-event samples are taken"/>`;
- const u=unc(I.ns,M);o+=`<circle cx="${X(I.ns)}" cy="${Y(u)}" r="7" fill="var(--water)" stroke="var(--bg)" stroke-width="3"/>`;
- const lx=I.ns>20?X(I.ns)-12:X(I.ns)+12;o+=`<text x="${lx}" y="${Math.max(t+14,Y(u)-12)}" text-anchor="${I.ns>20?'end':'start'}" style="font-weight:600">${I.ns} samples: ±${nf(u)} pp</text>`;
+ const line=pts.map(p=>f1(X(p[0]))+' '+f1(Y(p[1]))).join(' L');
+ o+=`<path d="M${f1(X(2))} ${f1(Y(0))} L${line} L${f1(X(30))} ${f1(Y(0))} Z" fill="url(#f1a)"/>`;
+ o+=`<line x1="${l}" x2="${W-r}" y1="${f1(Y(I.tg))}" y2="${f1(Y(I.tg))}" stroke="var(--heat)" stroke-dasharray="6 5" stroke-width="1.5"/><text x="${W-r}" y="${f1(Y(I.tg)-7)}" text-anchor="end" style="fill:var(--heat)">target ±${nf(I.tg)} pp</text>`;
+ o+=`<path d="M${line}" fill="none" stroke="var(--water)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" data-tip="95 % uncertainty of the rain fraction as more pre-event samples are taken"/>`;
+ const hit=pts.find(p=>p[1]<=I.tg);if(hit&&hit[0]!==I.ns)o+=`<circle cx="${f1(X(hit[0]))}" cy="${f1(Y(I.tg))}" r="4.5" fill="var(--bg)" stroke="var(--leaf)" stroke-width="2.5"/><text x="${f1(X(hit[0]))}" y="${f1(Y(I.tg)+20)}" text-anchor="middle" style="fill:var(--leaf);font-weight:600">n ≥ ${hit[0]}</text>`;
+ const u=unc(I.ns,M);o+=`<line x1="${f1(X(I.ns))}" x2="${f1(X(I.ns))}" y1="${f1(Y(u))}" y2="${f1(Y(0))}" stroke="var(--water)" stroke-dasharray="3 4" opacity=".6"/><circle cx="${f1(X(I.ns))}" cy="${f1(Y(u))}" r="11" fill="var(--water)" opacity=".18"/><circle cx="${f1(X(I.ns))}" cy="${f1(Y(u))}" r="6.5" fill="var(--water)" stroke="var(--bg)" stroke-width="2.5"/>`;
+ const lx=I.ns>20?X(I.ns)-14:X(I.ns)+14;o+=`<text x="${f1(lx)}" y="${f1(Math.max(t+14,Y(u)-14))}" text-anchor="${I.ns>20?'end':'start'}" style="font-weight:600">${I.ns} samples: ±${nf(u)} pp</text>`;
  s.innerHTML=o;
 }
 function run1(){
@@ -451,15 +486,16 @@ function gen2(){sd=Math.round(P.lam*10)*31+P.site*7+P.wk*3+Math.round(P.av)+Math
  for(let i=0;i<P.exp;i++)ev.push({w:Math.floor(1+rnd()*(P.wk-2)),s:i%P.site,k:'e'})}
 function draw2(){
  const s=$('#fig2'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
- const lw=W<520?54:110,t=28,rh=(H-t-12)/P.site,cwk=(W-lw-12)/P.wk;let o='';
- const names=['open slope','forest edge','high reference'];const mon=['Jan','Feb','Mar','Apr','May','Jun'];let last=-1;
- for(let w=0;w<P.wk;w++){const d=new Date(2027,0,4+7*w),m=d.getMonth();if(m!==last){o+=`<text x="${lw+w*cwk+3}" y="18" class="ax">${mon[m]}</text><line x1="${lw+w*cwk}" x2="${lw+w*cwk}" y1="24" y2="${H-8}" stroke="var(--line)"/>`;last=m}}
- for(let j=0;j<P.site;j++){const yc=t+rh*j+rh/2;o+=`<text x="${lw-8}" y="${yc+5}" text-anchor="end">${W<520?'plot '+(j+1):names[j]}</text><line x1="${lw}" x2="${W-12}" y1="${yc}" y2="${yc}" stroke="var(--line)"/>`;
-  for(let w=0;w<P.wk;w++)for(let q=0;q<P.fly;q++){const x=lw+w*cwk+cwk*(q+1)/(P.fly+1);o+=`<path d="M${x-3.5} ${yc+3}L${x} ${yc-4}L${x+3.5} ${yc+3}Z" fill="var(--mut)" data-tip="Routine flight, week ${w+1}"/>`}}
+ const lw=W<520?54:110,t=30,rh=(H-t-12)/P.site,cwk=(W-lw-12)/P.wk,f1=v=>v.toFixed(1);let o='';
+ const names=['open slope','forest edge','high reference'];const mon=['Jan','Feb','Mar','Apr','May','Jun'];
+ const ms=[];let last=-1;for(let w=0;w<P.wk;w++){const m=new Date(2027,0,4+7*w).getMonth();if(m!==last){ms.push([w,m]);last=m}}
+ ms.forEach(([w,m],i)=>{const x=lw+w*cwk,x2=i+1<ms.length?lw+ms[i+1][0]*cwk:W-12;if(i%2)o+=`<rect x="${f1(x)}" y="22" width="${f1(x2-x)}" height="${f1(H-30)}" fill="var(--panel)"/>`;o+=`<text x="${f1(x+5)}" y="17" class="ax" style="font-weight:600">${mon[m]}</text><line x1="${f1(x)}" x2="${f1(x)}" y1="22" y2="${H-8}" stroke="var(--line)"/>`});
+ for(let j=0;j<P.site;j++){const yc=t+rh*j+rh/2;o+=`<text x="${lw-10}" y="${f1(yc+5)}" text-anchor="end" style="font-weight:600">${W<520?'plot '+(j+1):names[j]}</text><line x1="${lw}" x2="${W-12}" y1="${f1(yc)}" y2="${f1(yc)}" stroke="var(--line)" stroke-width="2" stroke-linecap="round"/>`;
+  for(let w=0;w<P.wk;w++)for(let q=0;q<P.fly;q++){const x=lw+w*cwk+cwk*(q+1)/(P.fly+1);o+=`<path d="M${f1(x-3.5)} ${f1(yc+3)}L${f1(x)} ${f1(yc-4)}L${f1(x+3.5)} ${f1(yc+3)}Z" fill="var(--mut)" data-tip="Routine flight, week ${w+1}"/>`}}
  const rr=Math.max(4.5,Math.min(8,cwk*.3));
- ev.forEach(e=>{const x=lw+(e.w+.5)*cwk;if(e.k==='r'){const yc=t+rh*e.s+rh/2-rr-6;o+=`<circle cx="${x}" cy="${yc}" r="${rr}" fill="${e.cap?'var(--water)':'var(--bg)'}" stroke="var(--water)" stroke-width="2" data-tip="Rain-on-snow event, week ${e.w+1}: ${e.cap?'sampled':'missed'}"/>`}
-  else if(e.k==='d'){for(let j=0;j<P.site;j++){const yc=t+rh*j+rh/2-rr-6;o+=`<circle cx="${x+rr*.4}" cy="${yc-rr*1.4}" r="${rr*.75}" fill="${e.cap?'var(--dust)':'var(--bg)'}" stroke="var(--dust)" stroke-width="2" data-tip="Dust deposition, week ${e.w+1}: ${e.cap?'sampled':'missed'}"/>`}}
-  else{const yc=t+rh*e.s+rh/2+rr+7;o+=`<rect x="${x-rr*.75}" y="${yc-rr*.75}" width="${rr*1.5}" height="${rr*1.5}" transform="rotate(45 ${x} ${yc})" fill="var(--heat)" data-tip="Sprinkling experiment, week ${e.w+1}"/>`}});
+ ev.forEach(e=>{const x=lw+(e.w+.5)*cwk;if(e.k==='r'){const yc=t+rh*e.s+rh/2-rr-7;o+=`<line x1="${f1(x)}" x2="${f1(x)}" y1="${f1(yc+rr)}" y2="${f1(t+rh*e.s+rh/2)}" stroke="var(--water)" opacity=".5"/><circle cx="${f1(x)}" cy="${f1(yc)}" r="${f1(rr)}" fill="${e.cap?'var(--water)':'var(--bg)'}" stroke="var(--water)" stroke-width="2" data-tip="Rain-on-snow event, week ${e.w+1}: ${e.cap?'sampled':'missed'}"/>`}
+  else if(e.k==='d'){for(let j=0;j<P.site;j++){const yc=t+rh*j+rh/2-rr-7;o+=`<circle cx="${f1(x+rr*.4)}" cy="${f1(yc-rr*1.4)}" r="${f1(rr*.75)}" fill="${e.cap?'var(--dust)':'var(--bg)'}" stroke="var(--dust)" stroke-width="2" data-tip="Dust deposition, week ${e.w+1}: ${e.cap?'sampled':'missed'}"/>`}}
+  else{const yc=t+rh*e.s+rh/2+rr+8;o+=`<rect x="${f1(x-rr*.75)}" y="${f1(yc-rr*.75)}" width="${f1(rr*1.5)}" height="${f1(rr*1.5)}" rx="1.5" transform="rotate(45 ${f1(x)} ${f1(yc)})" fill="var(--heat)" data-tip="Sprinkling experiment, week ${e.w+1}"/>`}});
  s.innerHTML=o;
 }
 function run2(k){
@@ -503,6 +539,10 @@ function openHash(){const id=decodeURIComponent(location.hash.slice(1));const el
  requestAnimationFrame(()=>el.scrollIntoView({block:'start'}))}
 addEventListener('hashchange',openHash);document.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))setTimeout(openHash,0)});openHash();
 
+/* ---------- nav: highlight the section in view ---------- */
+{const L=[...document.querySelectorAll('nav .wrap>a[href^="#"]')],S=L.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+ const upd=()=>{const y=innerHeight*.3;let cur=null;S.forEach(x=>{if(x.getBoundingClientRect().top<=y)cur=x});L.forEach(a=>a.classList.toggle('on',!!cur&&a.getAttribute('href')==='#'+cur.id))};
+ addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}
 /* ---------- glossary ---------- */
 const G={'albedo':'Share of incoming sunlight that a surface reflects (0–1). Fresh snow is high, old or dusty snow lower.','rain-on-snow':'Rain falling on an existing snowpack; it can be stored, refreeze or produce runoff together with meltwater.','cold content':'Energy needed to warm the snowpack to 0 °C, expressed as millimetres of water that could refreeze.','liquid water':'Water held in the snow between grains; once the holding capacity is filled, water drains.','SWE':'Snow water equivalent: the water depth you would get by melting the snowpack.','impurities':'Light-absorbing particles in snow: mineral dust, black carbon, organic matter, algae.','black carbon':'Soot from combustion; absorbs light very strongly even at tiny concentrations.','Saharan dust':'Mineral dust carried from North Africa to the Alps, mostly in winter and spring, darkening the snow.','isotopes':'Stable water isotopes (δ¹⁸O, δ²H): natural fingerprints that differ between rain and snow.','event water':'Water from the current rain event, as opposed to pre-event water already stored in the snow.','end-member':'A water source with a known isotopic signature used in mixing calculations (e.g. rain, snow).','preferential flow':'Fast downward flow in narrow fingers that bypasses most of the snow.','sprinkling experiment':'Artificial rain from a portable simulator on a small snow block, often with labelled water.','photogrammetry':'3D surface reconstruction from overlapping photos (structure from motion); here used for snow depth.','pyranometer':'Sensor for broadband solar radiation; an upward and downward pair gives albedo.','multispectral':'Camera recording several narrow wavelength bands, converted to broadband albedo with a calibration.','SNOWPACK':'One-dimensional physics-based snowpack model developed at SLF.','Alpine3D':'SLF distributed model built on SNOWPACK for mountain catchments.','FSM2':'Flexible Snow Model, a modular energy-balance snow model, used e.g. in Swiss operational snow hydrology.','TARTES':'Radiative transfer model computing snow albedo from grain properties and impurities.','SNICAR':'Snow, Ice and Aerosol Radiative model for snow albedo with impurities.','HydroMix':'Bayesian mixing framework for attributing uncertain hydrological sources (Beria et al. 2020).','Dischma':'Catchment near Davos (42.9 km², outlet 1 671 m) with an open high-resolution dataset 2016–2023.','Weissfluhjoch':'SLF high-altitude test site above Davos at 2 536 m, snow records since 1936.','equifinality':'Different model set-ups giving equally good discharge for different reasons.','ripe':'Isothermal (0 °C) snowpack that holds its full liquid water, so new water drains readily.','Sentinel-2':'European satellite with 10–20 m optical bands, used for snow cover and albedo.','UAV':'Unmanned aerial vehicle, i.e. a drone.','metamorphism':'Change of snow grains over time (rounding, growth), which lowers albedo.'};
 const keys=Object.keys(G).sort((a,b)=>b.length-a.length);
@@ -520,9 +560,13 @@ const NAME={overview:'Overview',tools:'Tools',paperA:'Paper A',paperB:'Paper B',
 let CM=[];const kc=c=>c.s+'|'+c.t+'|'+(c.n||'');
 $$('[data-c]').forEach(sec=>{const id=sec.dataset.c,head=sec.querySelector('.sh');if(!head)return;
  const b=document.createElement('button');b.className='cbtn';b.type='button';b.dataset.tip='Leave a working comment on this section. It is sent to the authors and shown here.';b.innerHTML='Comment<span class="n"></span>';head.appendChild(b);
- const box=document.createElement('div');box.className='cbox';box.hidden=true;box.innerHTML=`<ul class="clist"></ul><form><input id="cn_${id}" placeholder="Your name" autocomplete="name" aria-label="Your name"><textarea id="ct_${id}" placeholder="Comment on “${NAME[id]||id}”" aria-label="Comment" required></textarea><button class="btn pri" type="submit">Send</button></form>`;head.after(box);
- b.addEventListener('click',()=>{box.hidden=!box.hidden;if(!box.hidden){const n=box.querySelector('input');n.value=localStorage.getItem('rosName')||'';(n.value?box.querySelector('textarea'):n).focus()}});
- box.querySelector('form').addEventListener('submit',e=>{e.preventDefault();const n=box.querySelector('input').value.trim(),t=box.querySelector('textarea').value.trim();if(!t)return;send(id,n,t);box.querySelector('textarea').value=''})});
+ const box=document.createElement('div');box.className='cbox';box.hidden=true;box.innerHTML=`<ul class="clist"></ul><form><input id="cn_${id}" placeholder="Your name (required)" autocomplete="off" aria-label="Your name" required minlength="2" maxlength="60"><textarea id="ct_${id}" placeholder="Comment on “${NAME[id]||id}”" aria-label="Comment" required maxlength="4000"></textarea><button class="btn pri" type="submit">Send</button></form><p class="cnote">Each person signs their own comment: type your name every time. Comments are saved and shown on this page for everyone with the link.</p><p class="cstat" role="status" aria-live="polite"></p>`;head.after(box);
+ b.addEventListener('click',()=>{box.hidden=!box.hidden;if(!box.hidden)box.querySelector('input').focus()});
+ box.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();const ni=box.querySelector('input'),ti=box.querySelector('textarea'),st=box.querySelector('.cstat'),n=ni.value.trim(),t=ti.value.trim();
+  if(n.length<2){ni.focus();return}if(!t){ti.focus();return}
+  st.className='cstat';st.textContent='Sending…';const ok=await send(id,n,t);
+  if(ok){ni.value='';ti.value='';st.className='cstat ok';st.textContent='Saved. Thank you, '+n+'. The next person can add their own comment.'}
+  else{st.className='cstat err';st.textContent='Could not send (no connection?). Your text is still in the box, please try again.'}})});
 function render(){$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,L=CM.filter(c=>c.s===id),n=sec.querySelector('.cbtn .n'),ul=sec.querySelector('.clist');if(n)n.textContent=L.length||'';
  if(ul)ul.innerHTML=L.length?L.map(c=>`<li><b>${esc(c.n||'Anonymous')}</b> <time>${esc(new Date(c.d).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</time><p>${esc(c.t)}</p></li>`).join(''):'<li class="empty">No comments yet. Be the first.</li>'})}
 async function load(){const seen=new Set(),all=[];const add=c=>{if(!c||!c.s||!c.t)return;const k=kc(c);if(seen.has(k))return;seen.add(k);all.push(c)};
@@ -530,10 +574,11 @@ async function load(){const seen=new Set(),all=[];const add=c=>{if(!c||!c.s||!c.
  try{(await (await fetch(`https://ntfy.sh/${TV}/json?poll=1&since=all`)).text()).split('\n').forEach(l=>{if(!l.trim())return;try{const m=JSON.parse(l);if(m.event!=='message')return;const c=JSON.parse(m.message);c.d=c.d||m.time*1000;add(c)}catch(e){}})}catch(e){}
  try{JSON.parse(localStorage.getItem('rosC')||'[]').forEach(add)}catch(e){}
  CM=all.sort((a,b)=>a.d-b.d);render()}
-async function send(id,n,t){const c={s:id,n,t,d:Date.now()};
- try{const loc=JSON.parse(localStorage.getItem('rosC')||'[]');loc.push(c);localStorage.setItem('rosC',JSON.stringify(loc.slice(-200)));localStorage.setItem('rosName',n)}catch(e){}
- CM.push(c);render();const url=location.href.split('#')[0]+'#'+($(`[data-c="${id}"]`).id||'');
- try{await fetch('https://ntfy.sh/',{method:'POST',body:JSON.stringify({topic:TV,title:'Doktorát sníh – komentář ('+(NAME[id]||id)+')',message:JSON.stringify(c),click:url})})}catch(e){}}
+async function send(id,n,t){const c={s:id,n,t,d:Date.now()};const url=location.href.split('#')[0]+'#'+($(`[data-c="${id}"]`).id||'');
+ let ok=false;try{const r=await fetch('https://ntfy.sh/',{method:'POST',body:JSON.stringify({topic:TV,title:'Doktorát sníh – komentář ('+(NAME[id]||id)+')',message:JSON.stringify(c),click:url})});ok=r.ok}catch(e){}
+ if(!ok)return false;
+ try{const loc=JSON.parse(localStorage.getItem('rosC')||'[]');loc.push(c);localStorage.setItem('rosC',JSON.stringify(loc.slice(-200)))}catch(e){}
+ CM.push(c);render();return true}
 load();
 }
 </script>

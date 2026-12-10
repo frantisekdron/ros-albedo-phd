@@ -4,12 +4,583 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Albedo a déšť na sníh – česká verze se připravuje</title>
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:40rem;margin:18vh auto;padding:0 20px;color:#0d1b2a}a{color:#0b5cad}</style>
+<title>Albedo a déšť na sníh</title>
+<meta name="claude:search" content="Interaktivní plán doktorského výzkumu o albedu sněhu měřeném drony, nečistotách pohlcujících světlo a odtoku při dešti na sníh v okolí Davosu. Čtenáři otevřou tři kalkulačky (simulátor albedo → odtok, plánovač izotopových vzorků, plánovač terénní sezóny), přečtou si tři navrhované články se schématy a mohou okomentovat kteroukoli část. Vypadá jako vědecký projekt v paletě sněhově bílé a prachově okrové.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research proposal shown to a supervisor and a host scientist
+   IDEA a field notebook page from a snow lab: snow pit, albedo, rain, isotopes
+   PICTURE the causal chain sun → albedo → snowpack state → rain → runoff, drawn as a snow column with three paper zones
+   COLOUR snow white ground, glacier-ink blue, dust ochre for impurities, rain blue, one carmine for heat
+   TYPE Literata (display) + IBM Plex Sans (text)
+   LAYOUT laptop: title+abstract left, chain picture right, tools row beneath; phone: title, picture, tools stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1219);--panel:light-dark(#f4f7fa,#131c26);--ink:light-dark(#0d1b2a,#e4ecf3);--mut:light-dark(#566574,#9fb0c0);--line:light-dark(#dbe3eb,#273443);--deep:light-dark(#0b2c4d,#0b2c4d);--water:light-dark(#0b5cad,#5aa2e6);--wlt:light-dark(#d6e7f8,#1b3550);--heat:light-dark(#c1121f,#ff6b74);--hlt:light-dark(#f7d4d6,#4a1f24);--dust:light-dark(#a8661b,#e0a050);--dlt:light-dark(#f4e6cf,#41301a);--ice:#7cc4e0;--snow:light-dark(#ffffff,#e3ebf2);--snow2:light-dark(#edf2f7,#c9d6e2);--soil:#5b4a3a;--leaf:light-dark(#2f6b45,#5fb07c);--r:12px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.62 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Literata,Georgia,serif;letter-spacing:-.015em;line-height:1.12;margin:0}
+h1{font-size:clamp(32px,4.4vw,50px)}h2{font-size:clamp(25px,2.8vw,32px)}h3{font-size:clamp(19px,1.9vw,23px)}
+p{margin:.5em 0}a{color:var(--water)}
+.band{padding:clamp(30px,3.8vw,56px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px 18px;flex-wrap:wrap;align-items:center;padding:9px max(5vw,16px);font-size:14px}
+nav b{font-family:Literata,serif;margin-right:auto}
+.lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}.lang>*{margin:0!important;padding:2px 11px;font:600 12px/1.7 'IBM Plex Sans',system-ui,sans-serif;letter-spacing:.04em;opacity:1!important}.lang b{background:var(--ink);color:var(--bg)}.lang a:hover{background:var(--panel)}nav a{color:var(--ink);text-decoration:none;opacity:.8}nav a:hover{opacity:1;color:var(--water)}
+nav .wrap>a.on{opacity:1;color:var(--water);box-shadow:inset 0 -2px 0 var(--water)}
+.status{font-size:14px;color:var(--mut);margin-bottom:12px}
+.status b{color:var(--dust);font-weight:600}
+.hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(20px,3vw,44px);align-items:start}
+.lead{font-size:clamp(17px,1.6vw,19px);margin-top:14px}
+.off{font-size:14px;color:var(--mut);border-left:3px solid var(--dust);padding-left:10px;margin-top:14px}
+.keys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:18px}
+.keys div{border-top:2px solid var(--ink);padding-top:6px;font-size:14px;color:var(--mut)}.keys strong{display:block;color:var(--ink);font-size:17px}
+.chain{position:relative;height:clamp(330px,33vw,410px)}.chain svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:14px "IBM Plex Sans",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:4px;stroke-linejoin:round}
+svg .ax{fill:var(--mut);font-size:13px}
+.papers3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:20px}
+.pchip{all:unset;box-sizing:border-box;cursor:pointer;display:block;position:relative;color:var(--ink);border:1px solid var(--line);border-radius:var(--r);padding:12px 40px 12px 14px;background:var(--panel)}.pchip::after{content:"";position:absolute;right:16px;top:50%;width:8px;height:8px;border:solid var(--water);border-width:0 2px 2px 0;transform:translateY(-70%) rotate(45deg);transition:transform .2s}.pchip[aria-expanded=true]{border-color:var(--water);box-shadow:inset 0 -3px 0 var(--water);background:var(--bg)}.pchip[aria-expanded=true]::after{transform:translateY(-30%) rotate(-135deg)}.pchip:focus-visible{outline:2px solid var(--water)}#paperList article{margin-top:14px}.flows{margin-top:12px}.flows summary{cursor:pointer;color:var(--water);font-weight:600;font-size:15px;width:max-content}.band.fold{padding-block:18px;border-top:1px solid var(--line)}.fold .sh{margin:0;align-items:center}.fold h2{cursor:pointer;font-size:clamp(19px,2vw,23px)}.fold .fbody{padding:12px 0 18px}.ftog{all:unset;cursor:pointer;flex:0 0 30px;width:30px;height:30px;display:inline-grid;place-items:center;border:1px solid var(--line);border-radius:50%;color:var(--water)}.ftog:hover,.ftog:focus-visible{border-color:var(--water)}.ftog svg{width:12px;height:12px;transition:transform .2s}.fold.open .ftog svg{transform:rotate(180deg)}
+.pchip:hover{border-color:var(--water)}.pchip i{font-style:normal;font-weight:600;color:var(--water);font-size:14px}.pchip span{display:block;font-size:15px;margin-top:2px}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:14px}
+.tile{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:64px 1fr;gap:14px;align-items:center;border:1px solid var(--line);border-radius:var(--r);padding:16px;background:var(--bg)}
+.tile:hover,.tile:focus-visible{border-color:var(--water);outline:none}.tile[aria-expanded=true]{border-color:var(--water);box-shadow:inset 0 -3px 0 var(--water)}
+.tile b{display:block;font-family:Literata,serif;font-size:18px}.tile small{display:block;color:var(--mut);font-size:14px;line-height:1.4}.tile svg{width:64px;height:64px}
+.tpanel{margin-top:14px;border:1px solid var(--line);border-radius:var(--r);padding:clamp(14px,2vw,22px);background:var(--bg)}
+.tgrid{display:grid;grid-template-columns:minmax(260px,.85fr) minmax(0,1.4fr);gap:22px}
+.sl{margin:9px 0}.sl label{display:flex;justify-content:space-between;gap:8px;font-size:14px}.sl output{font-weight:600;white-space:nowrap}
+input[type=range]{width:100%;accent-color:var(--water);height:28px}
+input[type=range].h{accent-color:var(--heat)}input[type=range].d{accent-color:var(--dust)}
+.pre{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:6px}
+.pre button,.btn{font:inherit;font-size:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:20px;padding:6px 12px;cursor:pointer;min-height:36px}
+.pre button.on,.btn.pri{background:var(--water);border-color:var(--water);color:#fff}
+.fig{position:relative;min-height:400px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.big{font-family:Literata,serif;font-size:clamp(30px,3.4vw,42px);line-height:1}.big small{font:500 15px "IBM Plex Sans";color:var(--mut);margin-left:8px}
+.res{display:grid;grid-template-columns:repeat(auto-fit,minmax(8em,1fr));gap:10px;margin:10px 0}
+.res div{border-top:2px solid var(--line);padding-top:6px;font-size:14px;color:var(--mut)}.res strong{display:block;font-size:20px;color:var(--ink);font-family:Literata,serif}
+.say{font-size:15px;background:var(--panel);border-radius:8px;padding:10px 12px;margin:8px 0}
+.barw{display:flex;height:16px;border-radius:4px;overflow:hidden;background:var(--panel);margin:6px 0}.barw i{display:block;height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:13px;color:var(--mut)}.leg b{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.note{font-size:13px;color:var(--mut)}
+section{scroll-margin-top:56px}
+.sh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:10px}.sh h2{margin-right:auto}
+.sub{color:var(--mut);max-width:72ch}
+.cbtn{font:inherit;font-size:14px;border:1px dashed var(--mut);background:transparent;color:var(--ink);border-radius:18px;padding:5px 12px;cursor:pointer;min-height:34px}
+.cbtn .n:not(:empty){background:var(--dust);color:#fff;border-radius:10px;padding:0 7px;margin-left:6px;font-size:12px}
+.cbox{border:1px solid var(--dust);background:color-mix(in srgb,var(--dlt) 50%,var(--bg));border-radius:var(--r);padding:12px 14px;margin:10px 0 16px}
+.cbox ul{list-style:none;margin:0 0 8px;padding:0}.cbox li{border-bottom:1px solid var(--line);padding:6px 0;font-size:15px}.cbox li p{margin:2px 0}.cbox time{color:var(--mut);font-size:13px}.cbox .empty{color:var(--mut)}
+.cbox form{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:8px}
+.cbox input,.cbox textarea{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
+.cbox textarea{min-height:44px;resize:vertical}
+.cbox .cnote{margin:8px 0 0;font-size:13px;color:var(--mut)}.cbox .cstat{margin:4px 0 0;font-size:14px;min-height:1em}.cbox .cstat.ok{color:var(--water)}.cbox .cstat.err{color:#c0392b}
+.paper{border-top:3px solid var(--ink);padding-top:18px;margin-top:34px}
+.ptag{font-size:14px;font-weight:600;color:var(--water)}
+.pq{font-size:18px;margin:10px 0 0;max-width:68ch}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:26px;margin-top:14px}
+.blk{margin:0 0 14px}.blk h4{margin:0 0 4px;font-size:15px;font-weight:600}.blk p,.blk li{font-size:15.5px}.blk ul{margin:4px 0;padding-left:20px}.blk li{margin:3px 0}
+.pfig{position:relative;height:330px;border:1px solid var(--line);border-radius:var(--r);background:var(--panel);overflow:hidden}.pfig svg{position:absolute;inset:0;width:100%;height:100%}
+.figcap{font-size:13px;color:var(--mut);margin:6px 0 14px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14.5px}th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}th{font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.chips span{font-size:13px;border:1px solid var(--line);border-radius:14px;padding:2px 10px;color:var(--mut)}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.card{border:1px solid var(--line);border-radius:var(--r);padding:14px;background:var(--bg)}.card h4{margin:0 0 4px;font-size:16px}.card p{font-size:15px;margin:4px 0}
+.ideas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.idea{border-left:3px solid var(--dust);padding:4px 0 4px 12px}.idea h4{margin:0;font-size:16px}.idea p{font-size:15px;margin:4px 0}.idea .st{font-size:13px;color:var(--mut)}
+.asks{counter-reset:a;list-style:none;padding:0;margin:8px 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 20px}
+.asks li{counter-increment:a;padding-left:30px;position:relative;font-size:15.5px}.asks li::before{content:counter(a);position:absolute;left:0;top:1px;width:22px;height:22px;border-radius:50%;background:var(--water);color:#fff;font-size:13px;display:grid;place-items:center}
+ol.refs{font-size:14px;padding-left:24px}ol.refs li{margin:4px 0}
+.gl{border-bottom:1px dotted var(--mut);cursor:help}
+#tip{position:fixed;z-index:50;max-width:300px;background:var(--ink);color:var(--bg);font-size:13.5px;line-height:1.4;padding:8px 10px;border-radius:8px;pointer-events:none;box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.drop{stroke:var(--water);stroke-width:1.6;opacity:.6;stroke-dasharray:6 18;animation:fall 1.1s linear infinite}
+@keyframes fall{to{stroke-dashoffset:-24}}
+@media (prefers-reduced-motion:reduce){.drop{animation:none}html{scroll-behavior:auto}}
+footer{font-size:14px;color:var(--mut)}
+@media(max-width:900px){.hero,.pgrid,.tgrid{grid-template-columns:minmax(0,1fr)}.links{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.keys{grid-template-columns:repeat(2,minmax(0,1fr))}.tools,.papers3{grid-template-columns:minmax(0,1fr)}.ideas,.asks{grid-template-columns:minmax(0,1fr)}.cbox form{grid-template-columns:minmax(0,1fr)}nav .wrap a.o{display:none}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:600;color:var(--mut)}}
+@media print{nav,.cbtn,.cbox,.tools,.tpanel,.ftog{display:none}.fbody,#paperList article{display:block!important}}
+</style>
 </head>
 <body>
-<h1>Česká verze se připravuje</h1>
-<p>Překlad plánu právě dokončujeme. Zkuste to prosím za chvíli znovu.</p>
-<p><a href="index.html">English version →</a></p>
+<nav><div class="wrap"><b data-tip="Pracovní verze plánu doktorského výzkumu. Ke všemu na této stránce lze napsat komentář.">Plán PhD · albedo sněhu a déšť na sníh</b><a href="#overview">Přehled</a><a href="#papers">Články</a><a href="#tools">Nástroje</a><a href="#campaign" class="o">Kampaň</a><a href="#people" class="o">Lidé</a><a href="#ideas">Náměty</a><a href="#refs" class="o">Literatura</a><span class="lang" role="group" aria-label="Jazyk"><a href="index.html" hreflang="en" lang="en" data-tip="English version of this page">EN</a><b aria-current="true">CS</b></span></div></nav>
+
+<header class="band" id="overview" data-c="overview"><div class="wrap">
+ <div class="status"><b>Návrh k diskusi</b> · schůzka s Romanem Jurasem a Harshem Beriou, 10. prosince 2026 · ke každé části lze připojit komentář čárkovaným tlačítkem</div>
+ <div class="hero">
+  <div>
+   <div class="sh"><h1>Od pixelů albeda k odtoku při dešti na sníh</h1></div>
+   <p class="lead">Když padá déšť na sníh, sněhová pokrývka ho buď pohltí, nebo ho uvolní spolu s vodou z tání, někdy až jako povodeň. Co z toho nastane, závisí na tom, jak studená a jak vlhká je pokrývka v okamžiku, kdy začne pršet. Tento stav se utváří během dnů a týdnů předtím: na jaře hlavně slunečním zářením, které povrch pohltí a o jehož množství rozhoduje albedo; uprostřed zimy spíše dlouhovlnnou a turbulentní výměnou. Albedo se na svahu mění se stářím sněhu, terénem a zastíněním lesem a ovlivňují ho nečistoty, jako je saharský prach; modely ho přesto většinou jen odhadují.</p>
+   <p>Tento doktorský projekt mapuje albedo drony v metrovém měřítku po celou jednu sezónu u Davosu, pomocí stabilních izotopů vody sleduje, kam déšť odchází, a testuje, zda lepší albedo vede k lepším simulacím odtoku při dešti na sníh.</p>
+   <p class="off">Oficiální téma (anglicky ve studijním plánu): Integrating high-resolution UAV albedo products into distributed hydrological models for improved simulation of rain-on-snow runoff (ČZU v Praze, Fakulta životního prostředí)</p>
+   <div class="keys">
+    <div data-tip="Čtyři až pět měsíců terénní práce u hostitelského ústavu WSL Institute for Snow and Avalanche Research SLF."><strong>leden–květen 2027</strong>terénní sezóna, SLF Davos</div>
+    <div data-tip="Článek o měření, článek o procesech a modelový článek. Každý dodává vstupy dalšímu."><strong>3 články</strong>jako první autor, provázané</div>
+    <div data-tip="Školitel na ČZU a navrhovaný hostitelský vědec v SLF. Role je třeba dnes dohodnout."><strong>Juras · Beria</strong>ČZU · SLF</div>
+    <div data-tip="Plánováno v individuálním studijním plánu."><strong>2029</strong>plánovaná obhajoba</div>
+   </div>
+  </div>
+  <figure class="chain" style="margin:0" aria-label="Příčinný řetězec od slunečního záření a albeda k odtoku při dešti na sníh"><svg id="chainSvg"></svg></figure>
+ </div>
+</div></header>
+<section class="band" id="papers" style="padding-top:8px"><div class="wrap">
+ <div class="sh"><h2>Tři články, jeden řetězec</h2></div>
+ <p class="sub">Článek A měří povrch, Článek B sleduje déšť, který jím prochází, Článek C se ptá, zda model spočítá odtok správně, když zná obojí. Každá níže uvedená mezera byla ověřena vyhledáváním (nesystematickým) 10. prosince 2026; negativní výsledek hledání je takto označen.</p>
+ <div class="papers3" role="tablist">
+  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperA" data-tip="Článek A měří albedo drony každý týden a po událostech a vysvětluje, čím je dána jeho proměnlivost."><i>Článek A · Měření</i><span>Albedo z UAV po celou sezónu a co ho řídí</span></button>
+  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperB" data-tip="Článek B sleduje déšť v čistém a ztmavlém sněhu pomocí zadešťovacích experimentů s izotopově značenou vodou a přirozených událostí."><i>Článek B · Procesy</i><span>Co dělá déšť se ztmavlým sněhem – a naopak</span></button>
+  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperC" data-tip="Článek C vloží změřené albedo do distribuovaného sněhově-hydrologického modelu povodí Dischma a ověří ho proti průtoku a izotopům."><i>Článek C · Model</i><span>Zlepší skutečné albedo simulace odtoku?</span></button>
+ </div>
+ <div id="paperList"></div>
+ <details class="flows"><summary>Co si články předávají</summary>
+ <div class="links" style="margin-top:10px">
+  <div class="card" data-tip="Výstupy Článku A, které využívají ostatní články."><h4>A → B, C</h4><p>Mapy albeda ze dnů letů, změna albeda po každé události a statistický model řídicích faktorů (stáří, nečistoty, kapalná voda, terén, porost), kterým se albedo rozšíří i mimo nalétané plochy.</p></div>
+  <div class="card" data-tip="Výstupy Článku B, které využívá Článek C."><h4>B → C</h4><p>Retence deště v závislosti na předchozím přísunu energie, pokles albeda na událost, faktory vyplavování nečistot a podíly dešťové vody, které musí model reprodukovat.</p></div>
+  <div class="card" data-tip="Jak se Článek C promítne zpět do dalších terénních sezón."><h4>C → další sezóny</h4><p>Kde má albedo na odtok největší vliv, z čehož plyne, kde a kdy měřit v dalších letech (česká pohoří nebo lokality CryoSCOPE ve Finsku a v Himálaji).</p></div>
+ </div></details>
+</div></section>
+
+<section class="band" id="tools" data-c="tools" style="background:var(--panel)"><div class="wrap">
+ <div class="sh"><h2>Nástroje, které použijeme</h2></div>
+ <p class="sub">Tři funkční kalkulačky, o které se plán opírá. Otevřete jednu, posuňte jezdce a všechna čísla i obrázky se přepočítají. Jde o výukové modely s uvedenými předpoklady, nejde o předpovědi.</p>
+ <div class="tools" role="tablist">
+  <button class="tile" role="tab" aria-expanded="false" data-t="0" data-tip="Otevře simulátor albedo → odtok."><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="16" cy="14" r="7" fill="var(--heat)" opacity=".85"/><path d="M8 40h48v18H8z" fill="var(--snow2)" stroke="var(--line)"/><path d="M8 40h48v5H8z" fill="var(--dust)" opacity=".55"/><path d="M38 6l-3 10M46 4l-3 10M54 6l-3 10" stroke="var(--water)" stroke-width="2.5" stroke-linecap="round"/><path d="M20 24l8 14" stroke="var(--heat)" stroke-width="2.5"/></svg><span><b>Albedo → odtok</b><small>Stejná srážková událost, jiný povrch sněhu: kolik vody vyteče?</small></span></button>
+  <button class="tile" role="tab" aria-expanded="false" data-t="1" data-tip="Otevře kalkulačku počtu izotopových vzorků."><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M22 6h20v8l10 40a4 4 0 0 1-4 5H16a4 4 0 0 1-4-5l10-40z" fill="var(--wlt)" stroke="var(--water)" stroke-width="2"/><path d="M16 40h32l4 14a4 4 0 0 1-4 5H16a4 4 0 0 1-4-5z" fill="var(--water)" opacity=".75"/><circle cx="28" cy="30" r="3" fill="var(--water)"/><circle cx="36" cy="24" r="2" fill="var(--water)"/></svg><span><b>Kolik vzorků?</b><small>Izotopová separace hydrogramu: přesnost vs. počet vzorků</small></span></button>
+  <button class="tile" role="tab" aria-expanded="false" data-t="2" data-tip="Otevře plánovač terénní sezóny na leden až květen 2027."><svg viewBox="0 0 64 64" aria-hidden="true"><rect x="6" y="12" width="52" height="44" rx="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="2"/><path d="M6 22h52" stroke="var(--ink)" stroke-width="2"/><path d="M14 34l6-6 6 6M30 34l6-6 6 6" fill="none" stroke="var(--mut)" stroke-width="2"/><circle cx="22" cy="46" r="4" fill="var(--water)"/><circle cx="40" cy="46" r="4" fill="var(--dust)"/><rect x="47" y="42" width="7" height="7" transform="rotate(45 50.5 45.5)" fill="var(--heat)"/></svg><span><b>Plánovač sezóny</b><small>Lety, vzorky a šance zachytit události, leden–květen 2027</small></span></button>
+ </div>
+
+ <div class="tpanel" id="tp0" hidden>
+  <div class="tgrid">
+   <div>
+    <h3>Albedo připravuje sníh na déšť</h3>
+    <p class="note">Dvě fáze: N dní jasného počasí před srážkovou událostí (albedo rozhoduje, nakolik sluneční záření ohřeje a provlhčí sněhovou pokrývku), potom samotná dešťová událost.</p>
+    <div class="pre" id="pre0"></div>
+    <div id="ctl0"></div>
+   </div>
+   <div>
+    <div class="big" id="out0" data-tip="Voda vytékající z báze sněhové pokrývky během dešťové události (déšť plus tání minus to, co znovu zamrzne nebo se zadrží).">0</div>
+    <div class="res" id="res0"></div>
+    <div class="fig" id="fig0wrap" style="min-height:380px"><svg id="fig0" role="img" aria-label="Sněhový sloupec se sluncem, deštěm a výtokem"></svg></div>
+    <div class="note" id="fateK" style="margin-top:8px"></div><div class="barw" id="fate"></div><div class="leg" id="fateL"></div>
+    <p class="say" id="say0"></p>
+    <details class="note"><summary>Předpoklady</summary>Energetická bilance z denních průměrů, jedna vrstva. Energie před událostí = (1 − albedo) × krátkovlnné záření + bilance dlouhovlnného záření + turbulentní tok, po dobu N dní. Deficit pokrývku ochlazuje (tlumeno na 35 %, protože chladnoucí povrch méně vyzařuje, a omezeno průměrnou teplotou −15 °C); přebytek nejprve odstraní chladový obsah, pak naplní retenční kapacitu pro kapalnou vodu (5 % SWE) a teprve potom vytaví vodu, která odteče ještě před srážkovou událostí. Tání během události zahrnuje turbulentní přenos podle bulk metody (hustota vzduchu 1,05 kg/m³), teplo deště a dlouhovlnné záření oblačnosti. Srovnání s čerstvým sněhem zanedbává hmotu a chladový obsah, které sněžení přidá. Časový průběh (zpoždění v řádu hodin) a denní zpětné zamrzání se nemodelují. Čísla jsou ilustrační; v disertaci je nahradí změřené albedo a data ze stanic SLF.</details>
+   </div>
+  </div>
+ </div>
+
+ <div class="tpanel" id="tp1" hidden>
+  <div class="tgrid">
+   <div>
+    <h3>Kolik vzorků pro spolehlivý podíl dešťové vody?</h3>
+    <p class="note">Dvousložkové směšování: podíl dešťové vody f = (δ<sub>výtok</sub> − δ<sub>sníh</sub>) / (δ<sub>déšť</sub> − δ<sub>sníh</sub>), s 95% nejistotou dle Genereux (1998).</p>
+    <div class="pre" id="mode1"></div>
+    <div id="ctl1"></div>
+   </div>
+   <div>
+    <div class="big" id="out1" data-tip="Podíl deště (dešťové vody) ve výtoku a jeho 95% nejistota v procentních bodech.">0</div>
+    <div class="fig" style="min-height:320px"><svg id="fig1" role="img" aria-label="Nejistota podílu dešťové vody v závislosti na počtu předudálostních vzorků"></svg></div>
+    <p class="say" id="say1"></p>
+    <p class="note">Použitá laboratorní přesnost: δ¹⁸O 0,1 ‰ a δ²H 0,4 ‰, v praxi typická pro laserové analyzátory. Bayesovskou alternativou je HydroMix (Beria et al. 2020), který propaguje tytéž zdroje nejistoty.</p>
+   </div>
+  </div>
+ </div>
+
+ <div class="tpanel" id="tp2" hidden>
+  <div class="tgrid">
+   <div>
+    <h3>Plánovač sezóny, leden–květen 2027</h3>
+    <p class="note">Četnosti událostí jsou předpoklady, které je třeba před sezónou zkalibrovat podle záznamů IMIS a MeteoSwiss.</p>
+    <div id="ctl2"></div>
+   </div>
+   <div>
+    <div class="res" id="res2"></div>
+    <div class="fig" style="min-height:300px"><svg id="fig2" role="img" aria-label="Časová osa sezóny s lety, událostmi a experimenty"></svg></div>
+    <div class="leg"><span><b style="background:var(--mut)"></b>rutinní let UAV + povrchové vzorky</span><span><b style="background:var(--water)"></b>událost deště na sníh (plná = zachycená)</span><span><b style="background:var(--dust)"></b>prachová událost</span><span><b style="background:var(--heat)"></b>zadešťovací experiment</span></div>
+   </div>
+  </div>
+ </div>
+</div></section>
+
+
+<section class="band fold" id="campaign" data-c="campaign"><div class="wrap">
+ <div class="sh"><h2>Terénní kampaň 2027: rutina plus události</h2></div>
+ <p class="sub">Po celou dobu ruční odběr vzorků, takže plán nezávisí na lyzimetru. Na plochách v dolní části údolí Dischma je déšť na sníh v lednu–dubnu pravděpodobnější než na stanici Weissfluhjoch; Weissfluhjoch slouží jako vysoko položená referenční stanice.</p>
+ <div class="scroll"><table class="stack">
+  <thead><tr><th>Kdy</th><th>Co</th><th>Měření</th><th>Článek</th></tr></thead>
+  <tbody>
+   <tr><td data-l="Kdy">Týdně, za jasného dne</td><td data-l="Co">Let UAV (albedo + fotogrammetrie) na každé ploše</td><td data-l="Měření">albedometrické a multispektrální mapy, výška sněhu metodou SfM, pozemní albedometr; 10–15 povrchových bodů zaměřených GNSS: nečistoty, velikost zrn, hustota, obsah kapalné vody</td><td data-l="Článek">A</td></tr>
+   <tr><td data-l="Kdy">Týdně</td><td data-l="Co">Sněhová sonda na každé ploše</td><td data-l="Měření">stratigrafie, teplota, hustota, obsah kapalné vody; izotopový profil každé 2 týdny</td><td data-l="Článek">A, B</td></tr>
+   <tr><td data-l="Kdy">Po sněžení nebo spadu prachu</td><td data-l="Co">Let po události do 24–48 h</td><td data-l="Měření">obnova nebo pokles albeda, povrchové vzorky nečistot</td><td data-l="Článek">A</td></tr>
+   <tr><td data-l="Kdy">Předpověď ≥ 10 mm deště, hranice déšť/sníh nad plochou</td><td data-l="Co">Protokol pro déšť na sníh</td><td data-l="Měření">let před událostí a po ní; sonda před událostí a do 24 h po ní; sekvenční vzorky deště; vzorky výtoku a toku (Dischma u Kriegsmatte) na δ¹⁸O, δ²H</td><td data-l="Článek">B, C</td></tr>
+   <tr><td data-l="Kdy">6–10 dní v průběhu sezóny</td><td data-l="Co">Zadešťovací experimenty</td><td data-l="Měření">přenosný simulátor deště, voda značená δ²H na izolovaných blocích 1 m², čistý vs. ztmavlý sníh, výtok každých 5–15 min, na závěr barvivo</td><td data-l="Článek">B</td></tr>
+  </tbody></table></div>
+ <p class="note">Počty vzorků pro jednotlivé volby uvádí plánovač sezóny výše. Bezpečnost: terénní dny se řídí lavinovými pravidly SLF; lety dodržují pravidla EU pro drony, která Švýcarsko uplatňuje od 1. ledna 2023 (otevřená kategorie bez povolení FOCA; lety mimo dohled pilota (BVLOS) vyžadují specifickou kategorii).</p>
+</div></section>
+
+<section class="band fold" id="people" data-c="people"><div class="wrap">
+ <div class="sh"><h2>Na čem a na kom stavíme</h2></div>
+ <div class="links">
+  <div class="card"><h4>ČZU v Praze · Roman Juras</h4><p>Přenosný simulátor deště a zadešťovací experimenty s vodou značenou deuteriem, mj. čtyři u Davosu v zimě 2015 se SLF (déšť nikdy nepřesáhl 86 % výtoku). Klimatologie dešťů na sníh v českých horách: 82 % z 611 událostí nevedlo k významnému nárůstu odtoku. ČZU je partnerem projektu CryoSCOPE (Horizon Europe, 2025–2029).</p></div>
+  <div class="card"><h4>SLF · Harsh Beria</h4><p>Vědecký pracovník, skupina Snow Processes. Stabilní izotopy vody a cesty vody od srážek do toků; autor bayesovského směšovacího nástroje HydroMix a modelování průtoku s izotopy ve strmém alpském povodí; projekce sněhu pro Švýcarsko ve 21. století podle scénářů Climate CH2025.</p></div>
+  <div class="card"><h4>SLF · data a předchozí práce</h4><p>Profily albeda z dronu nad členitým terénem u Davosu (Mödl et al. 2026, Snow Processes). Výška sněhu z UAV u Davosu (Bühler et al. 2016). Otevřená datová sada Dischma 2016–2023 s meteorologickými vstupy, průtokem a sněhem (Magnusson et al. 2025). Weissfluhjoch 2 536 m se záznamy od roku 1936. Skupina Snow Hydrology (T. Jonas): odtok při dešti na sníh v modelu SNOWPACK.</p></div>
+ </div>
+ <h3 style="margin-top:26px">Otázky na dnešek</h3>
+ <ol class="asks">
+  <li>Na které plochy mám přístup a kde smím létat (Dischma, Weissfluhjoch) a kdo má povolení?</li>
+  <li>Má SLF k dispozici dron a albedometr, nebo přivezeme vlastní vybavení?</li>
+  <li>Izotopové analýzy: ČVUT LWIA v Praze, nebo laboratoř WSL, a za jakou cenu za vzorek?</li>
+  <li>Analýzy nečistot: jen gravimetricky prach, nebo také černý uhlík, a kde?</li>
+  <li>Model pro Článek C: Alpine3D, FSM2, nebo konfigurace, ze které vychází datová sada Dischma?</li>
+  <li>Spoluškolitelství, spoluautorství a sdílení dat mezi ČZU a SLF.</li>
+ </ol>
+</div></section>
+
+<section class="band fold" id="ideas" data-c="ideas"><div class="wrap">
+ <div class="sh"><h2>Fakta a náměty k zvážení</h2></div>
+ <p class="sub">Zatím nejsou součástí jádra plánu: věci nejisté, sporné, volitelné nebo na pozdější roky. Každá z nich by mohla posílit některý článek.</p>
+ <div class="ideas" id="ideaList"></div>
+</div></section>
+
+<section class="band fold" id="refs" data-c="refs"><div class="wrap">
+ <div class="sh"><h2>Literatura</h2></div>
+ <p class="sub">Všechny DOI ověřeny v Crossref nebo DataCite. Preprinty jsou označeny.</p>
+ <ol class="refs" id="refList"></ol>
+</div></section>
+
+<footer class="band" style="background:var(--panel)"><div class="wrap">
+ <p>Komentáře dostávají autoři a zobrazují se na této stránce všem, kdo mají odkaz. Pracovní verze, necitovat. Obrázky označené jako „schéma“ nebo „ilustrační“ nejsou data.</p>
+</div></footer>
+
+<div id="tip" hidden></div>
+
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.querySelectorAll('.lang a').forEach(a=>a.addEventListener('click',()=>{a.href=a.getAttribute('href').split('#')[0]+location.hash}));
+const nf=(v,d=0)=>Number(v).toLocaleString('cs-CZ',{minimumFractionDigits:d,maximumFractionDigits:d});
+let sd=1;const rnd=()=>(sd=sd*16807%2147483647)/2147483647;
+
+/* ---------- tooltips ---------- */
+const tip=$('#tip');
+function place(x,y){const w=tip.offsetWidth,h=tip.offsetHeight;tip.style.left=Math.max(8,Math.min(innerWidth-w-8,x+14))+'px';tip.style.top=(y+h+24>innerHeight?y-h-12:y+18)+'px'}
+document.addEventListener('pointerover',e=>{const t=e.target.closest('[data-tip]');if(!t){tip.hidden=true;return}tip.textContent=t.dataset.tip;tip.hidden=false;place(e.clientX,e.clientY)});
+document.addEventListener('pointermove',e=>{if(!tip.hidden)place(e.clientX,e.clientY)});
+document.addEventListener('focusin',e=>{const t=e.target.closest('[data-tip]');if(!t)return;tip.textContent=t.dataset.tip;tip.hidden=false;const r=t.getBoundingClientRect();place(r.left,r.bottom)});
+document.addEventListener('focusout',()=>tip.hidden=true);
+document.addEventListener('scroll',()=>tip.hidden=true,{passive:true});
+
+/* ---------- chain picture ---------- */
+function chain(){
+ const s=$('#chainSvg'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const narrow=W<430,lwid=narrow?118:178,cw=Math.min(W-lwid-W*.2,230),x0=Math.max(W*.16,(W-lwid-cw)*.62),top=H*.34,gy=H*.80,sh=gy-top;let o='';
+ const f1=v=>v.toFixed(1);
+ o+=`<defs>
+<linearGradient id="gsk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--wlt)" stop-opacity=".9"/><stop offset="1" stop-color="var(--bg)" stop-opacity="0"/></linearGradient>
+<radialGradient id="gsun"><stop offset="0" stop-color="var(--heat)" stop-opacity=".45"/><stop offset="1" stop-color="var(--heat)" stop-opacity="0"/></radialGradient>
+<linearGradient id="gcone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--water)" stop-opacity=".05"/><stop offset="1" stop-color="var(--water)" stop-opacity=".28"/></linearGradient>
+<linearGradient id="gwet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--water)" stop-opacity=".30"/><stop offset="1" stop-color="var(--water)" stop-opacity="0"/></linearGradient>
+<linearGradient id="gsoil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--soil)"/><stop offset="1" stop-color="var(--soil)" stop-opacity=".75"/></linearGradient>
+<pattern id="pgrain" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="var(--mut)" opacity=".22"/><circle cx="6.5" cy="6" r=".7" fill="var(--mut)" opacity=".16"/></pattern>
+<clipPath id="ccol"><rect x="${x0}" y="${top}" width="${cw}" height="${sh+8}" rx="7"/></clipPath>
+</defs>`;
+ // sky and two distant ridges (Alpine setting)
+ o+=`<rect x="0" y="0" width="${W}" height="${top+6}" fill="url(#gsk)"/>`;
+ sd=5;const ridge=(yb,amp,step)=>{let d=`M0 ${top+6}L0 ${f1(yb)}`;for(let x=0;x<=W+step;x+=step)d+=` L${f1(x)} ${f1(yb-amp*(.35+rnd()*.65))}`;return d+` L${W} ${top+6}Z`};
+ o+=`<path d="${ridge(top-H*.04,H*.13,W/7)}" fill="var(--snow2)" opacity=".28"/><path d="${ridge(top+2,H*.08,W/11)}" fill="var(--line)" opacity=".55"/>`;
+ // sun with glow, incoming rays and the reflected (albedo) ray
+ const sx=W*.10+14,sy=H*.10+6;
+ o+=`<g data-tip="Sluneční záření ve dnech před srážkovou událostí. Na jaře je za jasných dnů obvykle největším přísunem energie."><circle cx="${sx}" cy="${sy}" r="34" fill="url(#gsun)"/><circle cx="${sx}" cy="${sy}" r="13" fill="var(--heat)"/>`;
+ for(let i=0;i<3;i++){const tx=x0+cw*(.12+.2*i);o+=`<line x1="${f1(sx+10)}" y1="${f1(sy+9)}" x2="${f1(tx)}" y2="${f1(top-2)}" stroke="var(--heat)" stroke-width="${2.2-i*.45}" stroke-linecap="round" opacity=".75"/>`}
+ o+=`</g><g data-tip="Odražené sluneční záření. Albedo je odražený podíl: čerstvý sníh odráží nejvíc, starý nebo zaprášený sníh mnohem méně."><path d="M${f1(x0+cw*.52)} ${f1(top-2)} L${f1(x0+cw*.66)} ${f1(top-H*.13)}" stroke="var(--heat)" stroke-width="1.6" stroke-dasharray="3 4" stroke-linecap="round" opacity=".8"/><path d="M${f1(x0+cw*.66)} ${f1(top-H*.13)} l-7 1 m7 -1 l-1 7" stroke="var(--heat)" stroke-width="1.6" stroke-linecap="round" fill="none" opacity=".8"/></g>`;
+ // storm cloud and rain on the right half
+ const cx=x0+cw*.78,cy=H*.12;
+ o+=`<g data-tip="Srážková událost: déšť padající na sněhovou pokrývku."><g fill="var(--mut)" opacity=".38"><ellipse cx="${f1(cx)}" cy="${f1(cy+6)}" rx="${f1(Math.min(62,cw*.34))}" ry="11"/><circle cx="${f1(cx-18)}" cy="${f1(cy)}" r="14"/><circle cx="${f1(cx+6)}" cy="${f1(cy-6)}" r="18"/><circle cx="${f1(cx+30)}" cy="${f1(cy+1)}" r="12"/></g>`;
+ sd=3;for(let i=0;i<18;i++){const x=cx-cw*.3+rnd()*cw*.62,y1=cy+16+rnd()*14,y2=top-4-rnd()*10;o+=`<line class="drop" x1="${f1(x)}" y1="${f1(y1)}" x2="${f1(x-6)}" y2="${f1(y2)}" stroke-linecap="round" style="animation-delay:${(-rnd()).toFixed(2)}s"/>`}
+ o+=`</g>`;
+ // drone and its sensor footprint
+ const dx=x0+cw*.36,dy=H*.075;
+ o+=`<g data-tip="Dron s pyranometrem otočeným nahoru a druhým dolů (albedometr, albedo z plochy desítek metrů) a multispektrální kamerou (mapy v metrovém měřítku)."><path d="M${f1(dx-3)} ${f1(dy+8)}L${f1(dx-cw*.3)} ${f1(top-1)}L${f1(dx+cw*.3)} ${f1(top-1)}L${f1(dx+3)} ${f1(dy+8)}Z" fill="url(#gcone)"/><line x1="${f1(dx-24)}" y1="${f1(dy)}" x2="${f1(dx+24)}" y2="${f1(dy)}" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="${f1(dx-24)}" cy="${f1(dy-3.5)}" rx="11" ry="2.2" fill="var(--mut)"/><ellipse cx="${f1(dx+24)}" cy="${f1(dy-3.5)}" rx="11" ry="2.2" fill="var(--mut)"/><rect x="${f1(dx-9)}" y="${f1(dy-3)}" width="18" height="9" rx="3" fill="var(--ink)"/><circle cx="${f1(dx)}" cy="${f1(dy+8)}" r="2.4" fill="var(--water)"/></g>`;
+ // snowpack: layers, grain texture, ice lens, wetted zone, flow fingers
+ const lay=[.14,.2,.2,.22,.24];let y=top;
+ o+=`<g data-tip="Sněhová pokrývka. Její chladový obsah a obsah kapalné vody v okamžiku, kdy začne pršet, rozhodují, zda se déšť zadrží, nebo uvolní."><g clip-path="url(#ccol)">`;
+ lay.forEach((f,i)=>{const h=sh*f;o+=`<rect x="${x0}" y="${f1(y)}" width="${cw}" height="${f1(h+.5)}" fill="var(${i%2?'--snow2':'--snow'})"/>`;if(i)o+=`<line x1="${x0}" y1="${f1(y)}" x2="${x0+cw}" y2="${f1(y)}" stroke="var(--line)" stroke-width="1"/>`;y+=h});
+ o+=`<rect x="${x0}" y="${top}" width="${cw}" height="${sh}" fill="url(#pgrain)"/>`;
+ const yl=top+sh*.54;o+=`<path d="M${x0} ${f1(yl)} Q${f1(x0+cw*.5)} ${f1(yl+3)} ${x0+cw} ${f1(yl-1)}" stroke="var(--ice)" stroke-width="2.2" fill="none" opacity=".9"/>`;
+ o+=`<rect x="${x0}" y="${top}" width="${cw}" height="${f1(sh*.42)}" fill="url(#gwet)"/>`;
+ o+=`</g><rect x="${x0}" y="${top}" width="${cw}" height="${sh+8}" rx="7" fill="none" stroke="var(--line)"/></g>`;
+ sd=9;o+=`<g data-tip="Nečistoty pohlcující světlo (minerální prach, černý uhlík) ztmavují povrch a při tání se na něm koncentrují."><rect x="${x0+1}" y="${f1(top+1)}" width="${cw-2}" height="${f1(sh*.03)}" rx="3" fill="var(--dust)" opacity=".7"/>`;for(let i=0;i<30;i++)o+=`<circle cx="${f1(x0+5+rnd()*(cw-10))}" cy="${f1(top+2+rnd()*sh*.05)}" r="${(.9+rnd()*1.5).toFixed(1)}" fill="var(--dust)"/>`;o+=`</g>`;
+ o+=`<g data-tip="Provlhčená zóna a prsty preferenčního proudění, které odvádějí déšť dolů.">`;for(let i=0;i<4;i++){const xx=x0+cw*(.18+.21*i),end=i%2?gy:top+sh*(.62+.1*i);let d=`M${f1(xx)} ${f1(top+5)}`,px=xx;for(let yy=top+5;yy<end;yy+=18){const nx=xx+(rnd()-.5)*10,ny=Math.min(end,yy+18);d+=` Q${f1((px+nx)/2+(rnd()-.5)*6)} ${f1(yy+9)} ${f1(nx)} ${f1(ny)}`;px=nx}o+=`<path d="${d}" fill="none" stroke="var(--water)" stroke-width="2.2" stroke-linecap="round" opacity=".8"/>`;if(i%2)o+=`<circle cx="${f1(px)}" cy="${f1(gy-2)}" r="2.6" fill="var(--water)"/>`}o+=`</g>`;
+ // ground, drainage and the stream with its gauge
+ o+=`<rect x="0" y="${f1(gy)}" width="${W}" height="${f1(H-gy)}" fill="url(#gsoil)"/><line x1="0" y1="${f1(gy)}" x2="${W}" y2="${f1(gy)}" stroke="var(--bg)" stroke-opacity=".25"/>`;
+ o+=`<g data-tip="Výtok ze sněhové pokrývky a tok. Stabilní izotopy vody (δ¹⁸O, δ²H) ukazují, kolik z toho je čerstvý déšť."><rect x="${f1(x0-4)}" y="${f1(gy-1)}" width="${cw+8}" height="5" rx="2" fill="var(--mut)"/><path d="M${f1(x0+cw+4)} ${f1(gy+3)} C ${f1(x0+cw+34)} ${f1(gy+5)}, ${f1(x0+cw+40)} ${f1(gy+26)}, ${f1(W-34)} ${f1(gy+27)}" fill="none" stroke="var(--wlt)" stroke-width="9" stroke-linecap="round" opacity=".55"/><path d="M${f1(x0+cw+4)} ${f1(gy+3)} C ${f1(x0+cw+34)} ${f1(gy+5)}, ${f1(x0+cw+40)} ${f1(gy+26)}, ${f1(W-34)} ${f1(gy+27)}" fill="none" stroke="var(--water)" stroke-width="4" stroke-linecap="round"/><g transform="translate(${f1(W-24)} ${f1(gy+27)})"><circle r="9" fill="var(--bg)" stroke="var(--water)" stroke-width="2"/><path d="M-4.5 2.5 L-1.5 -1 L1.5 1 L4.5 -3" fill="none" stroke="var(--water)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></g></g>`;
+ // labels A B C on a soft pill, with a short leader to what they name
+ const lx=x0+cw+16,lab=(yy,ty,t,tp)=>`<g class="clab" data-tip="${tp}"><line x1="${x0+cw+2}" y1="${f1(ty)}" x2="${lx-3}" y2="${f1(yy-4)}" stroke="var(--water)" stroke-width="1.2" opacity=".7"/><text x="${lx}" y="${f1(yy)}" style="font-weight:600;fill:var(--water)">${t}</text></g>`;
+ o+=lab(top+16,top+3,narrow?'A · albedo':'A · albedo a jeho faktory','Článek A: jaké je albedo, kde a kdy, a proč.');
+ o+=lab(top+sh*.47,top+sh*.42,narrow?'B · déšť ve sněhu':'B · déšť skrz pokrývku','Článek B: jak předchozí stav a nečistoty mění osud deště.');
+ o+=lab(gy+(H-gy)*.80,gy+(H-gy)*.62,narrow?'C · odtok':'C · odtok v modelu','Článek C: reprodukuje model průtok a podíl dešťové vody, když zná albedo?');
+ o+=`<text x="${f1(narrow?sx-13:sx+22)}" y="${f1(narrow?sy+33:sy+4)}" class="ax">dny předtím</text>${(()=>{const cr=cx+Math.min(62,cw*.34)+8;return cr+104<W?`<text x="${f1(cr)}" y="${f1(cy+10)}" class="ax">pak přijde déšť</text>`:`<text x="${f1(cx+6)}" y="${f1(cy-28)}" class="ax" text-anchor="middle">pak přijde déšť</text>`})()}`;
+ s.innerHTML=o;
+ // pill behind each label (measured after render)
+ s.querySelectorAll('.clab text').forEach(t=>{try{const b=t.getBBox(),r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('x',f1(b.x-6));r.setAttribute('y',f1(b.y-3));r.setAttribute('width',f1(b.width+12));r.setAttribute('height',f1(b.height+6));r.setAttribute('rx','9');r.setAttribute('fill','var(--bg)');r.setAttribute('opacity','.88');r.setAttribute('stroke','var(--line)');t.before(r)}catch(e){}});
+}
+const roCh=new ResizeObserver(chain);roCh.observe($('#chainSvg'));
+
+/* ---------- slider helper ---------- */
+const setP=()=>{};
+function sliders(box,defs,st,on,px){
+ box.innerHTML=defs.map(d=>`<div class="sl" data-tip="${esc(d.tip||d.l)}"><label for="${px+d.k}"><span>${d.l}</span><output id="o_${px+d.k}"></output></label><input type="range" id="${px+d.k}" min="${d.min}" max="${d.max}" step="${d.st}" value="${st[d.k]}"${d.c?` class="${d.c}"`:''}></div>`).join('');
+ defs.forEach(d=>{const el=$('#'+px+d.k),o=$('#o_'+px+d.k);const show=()=>o.textContent=(d.f?d.f(st[d.k]):nf(st[d.k],d.st<1?(d.st<.1?2:1):0))+(d.u?' '+d.u:'');el.addEventListener('input',()=>{st[d.k]=+el.value;show();on(d.k)});show()});
+}
+function sync(defs,st,px){defs.forEach(d=>{const el=$('#'+px+d.k);el.value=st[d.k];$('#o_'+px+d.k).textContent=(d.f?d.f(st[d.k]):nf(st[d.k],d.st<1?(d.st<.1?2:1):0))+(d.u?' '+d.u:'')})}
+
+/* ---------- tool 0: albedo → runoff ---------- */
+const Lf=334e3,cw=4186,ci=2100,Lv=2.5e6,sig=5.67e-8,Ch=.002,cp=1005,pa=850,th=.05,ra=1.05;
+const es=T=>6.112*Math.exp(17.67*T/(T+243.5));
+const A={a0:.78,dl:.02,days:6,sw:220,lw:-60,tb:10,hs:120,rho:300,ts:-2,rain:30,ta:4,wind:4,dur:12,pf:15};
+const AD=[
+ {k:'a0',l:'Albedo čistého sněhu',min:.55,max:.9,st:.01,u:'',c:'',tip:'Albedo sněhu bez nečistot. Čerstvý sníh má vysoké, starý hrubozrnný sníh nižší. U Davosu daly profily albeda z dronu v kombinaci s modelem Groundeye hodnoty 0,54–0,98 podle času, sklonu, orientace svahu a terénu (Mödl et al. 2026).'},
+ {k:'dl',l:'Ztmavnutí nečistotami',min:0,max:.2,st:.01,u:'',c:'d',tip:'Snížení albeda prachem a černým uhlíkem. Na alpském ledovci snížil saharský prach spolu s černým uhlíkem průměrné roční albedo o 0,04–0,06 (Gabbi et al. 2015); čerstvé vrstvy prachu mohou dočasně působit víc.'},
+ {k:'days',l:'Dny jasného počasí před deštěm',min:0,max:14,st:1,u:'d',tip:'Dny s převážně jasnou oblohou mezi posledním sněžením nebo deštěm a srážkovou událostí.'},
+ {k:'sw',l:'Dopadající krátkovlnné záření, denní průměr',min:60,max:320,st:5,u:'W/m²',c:'h',tip:'Za jasných dnů v zeměpisné šířce Davosu asi 100 W/m² v lednu a 250 W/m² i více v dubnu; méně pod lesem nebo na severních svazích.'},
+ {k:'lw',l:'Bilance dlouhovlnného záření, denní průměr',min:-100,max:0,st:5,u:'W/m²',tip:'Jasné noci sníh silně ochlazují; typické hodnoty za jasné oblohy jsou výrazně záporné.'},
+ {k:'tb',l:'Turbulentní teplo před deštěm',min:-20,max:40,st:5,u:'W/m²',tip:'Výměna zjevného a latentního tepla se vzduchem ve dnech jasného počasí.'},
+ {k:'hs',l:'Výška sněhu',min:30,max:250,st:5,u:'cm',tip:'Celková výška sněhové pokrývky.'},
+ {k:'rho',l:'Hustota sněhu',min:150,max:450,st:10,u:'kg/m³',tip:'Průměrná objemová hustota; výška × hustota dává vodní hodnotu sněhu (SWE).'},
+ {k:'ts',l:'Teplota sněhu na začátku',min:-12,max:0,st:.5,u:'°C',c:'h',tip:'Průměrná teplota sněhové pokrývky N dní před srážkovou událostí. Určuje počáteční chladový obsah.'},
+ {k:'rain',l:'Déšť',min:0,max:80,st:1,u:'mm',tip:'Celkový úhrn deště za událost.'},
+ {k:'ta',l:'Teplota vzduchu během deště',min:0,max:10,st:.5,u:'°C',c:'h',tip:'Teplota vzduchu a deště během události.'},
+ {k:'wind',l:'Vítr během deště',min:0,max:12,st:.5,u:'m/s',tip:'Vítr pohání turbulentní přenos tepla, který je při dešti na sníh v otevřeném terénu často hlavním zdrojem tání (Garvelmann et al. 2014).'},
+ {k:'dur',l:'Trvání události',min:2,max:48,st:1,u:'h',tip:'Délka dešťové události.'},
+ {k:'pf',l:'Podíl preferenčního proudění',min:0,max:50,st:1,u:'%',tip:'Podíl kapalného vstupu, který v prstech proudění obchází sněhovou matrici. Juras et al. (2017) pozorovali preferenční proudění i v nezralém sněhu.'}];
+const PRE0=[
+ ['Leden, čistý sníh',{a0:.86,dl:0,days:5,sw:100,lw:-55,tb:30,hs:150,rho:250,ts:-6,rain:15,ta:2,wind:3,dur:10,pf:10}],
+ ['Březen, starší sníh',{a0:.78,dl:.02,days:6,sw:220,lw:-60,tb:10,hs:120,rho:300,ts:-2,rain:30,ta:4,wind:4,dur:12,pf:15}],
+ ['Březen po spadu prachu',{a0:.78,dl:.14,days:6,sw:220,lw:-60,tb:10,hs:120,rho:300,ts:-2,rain:30,ta:4,wind:4,dur:12,pf:15}],
+ ['Duben, zralý sníh',{a0:.68,dl:.05,days:4,sw:260,lw:-60,tb:15,hs:100,rho:380,ts:-1,rain:25,ta:5,wind:4,dur:12,pf:15}],
+ ['Stín lesa, březen',{a0:.72,dl:.03,days:6,sw:90,lw:-25,tb:0,hs:100,rho:300,ts:-3,rain:30,ta:4,wind:1.5,dur:12,pf:15}]];
+function m0(s,alpha){
+ const swe0=s.hs*s.rho/100,sec=s.dur*3600;
+ let cc=swe0*ci*(-s.ts)/Lf,lwc=0,preOut=0,swe=swe0;
+ const Eday=((1-alpha)*s.sw+s.lw+s.tb)*86400/Lf;let E=Eday*s.days;
+ if(E<0)cc=Math.min(swe0*ci*15/Lf,cc-E*.35);else{const r=Math.min(E,cc);cc-=r;E-=r;const f=Math.min(E,th*swe);lwc+=f;E-=f;preOut=E;swe-=E;const ex=Math.max(0,(lwc-th*swe)/(1-th));lwc-=ex;preOut+=ex;swe-=ex}
+ const hold=th*swe,room=Math.max(0,hold-lwc);
+ const Hs=ra*cp*Ch*s.wind*s.ta,LE=ra*Lv*Ch*s.wind*.622*(.95*es(s.ta)-es(0))/pa,LW=sig*((s.ta+273.15)**4-273.15**4);
+ const mT=Math.max(0,(Hs+LE)*sec/Lf),mR=Math.max(0,LW*sec/Lf),mP=s.rain*cw*s.ta/Lf,melt=mT+mR+mP;
+ const L=s.rain+melt,fast=L*s.pf/100,mat=L-fast;
+ const refr=Math.min(mat,cc),held=Math.min(mat-refr,room),outM=mat-refr-held,out=outM+fast;
+ return {swe0,swe,cc0:swe0*ci*(-s.ts)/Lf,cc,lwc,hold,preOut,Eday,mT,mR,mP,melt,L,fast,refr,held,outM,out};
+}
+function draw0(m,alpha){
+ const s=$('#fig0'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const xl=W*.12,xr=W*.6,cwid=xr-xl,gH=Math.max(84,H*.2),gy=H-gH,sky=Math.max(70,H*.17);
+ const sc=(gy-sky)/Math.max(180,A.hs),y0=gy-A.hs*sc,hs=A.hs*sc,f1=v=>v.toFixed(1);let o='';
+ o+=`<defs><radialGradient id="f0sun"><stop offset="0" stop-color="var(--heat)" stop-opacity=".45"/><stop offset="1" stop-color="var(--heat)" stop-opacity="0"/></radialGradient><linearGradient id="f0soil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--soil)"/><stop offset="1" stop-color="var(--soil)" stop-opacity=".78"/></linearGradient><linearGradient id="f0wet" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--water)" stop-opacity=".30"/><stop offset="1" stop-color="var(--water)" stop-opacity=".05"/></linearGradient><linearGradient id="f0lvl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--water)"/><stop offset="1" stop-color="var(--water)" stop-opacity=".7"/></linearGradient><pattern id="f0grain" width="9" height="9" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".9" fill="var(--mut)" opacity=".22"/><circle cx="6.5" cy="6" r=".7" fill="var(--mut)" opacity=".16"/></pattern><clipPath id="f0clip"><rect x="${f1(xl)}" y="${f1(y0)}" width="${f1(cwid)}" height="${f1(hs+8)}" rx="6"/></clipPath></defs>`;
+ o+=`<rect x="0" y="${f1(gy)}" width="${W}" height="${f1(gH)}" fill="url(#f0soil)"/>`;
+ const fr=[.14,.2,.18,.16,.17,.15];let y=y0;
+ o+=`<g data-tip="Vrstvy sněhové pokrývky. Výška ${nf(A.hs)} cm, SWE ${nf(m.swe0)} mm."><g clip-path="url(#f0clip)">`;
+ fr.forEach((f,i)=>{const h=hs*f;o+=`<rect x="${f1(xl)}" y="${f1(y)}" width="${f1(cwid)}" height="${f1(h+.5)}" fill="var(${i%2?'--snow2':'--snow'})"/>`;if(i)o+=`<line x1="${f1(xl)}" x2="${f1(xr)}" y1="${f1(y)}" y2="${f1(y)}" stroke="var(--line)"/>`;y+=h});
+ o+=`<rect x="${f1(xl)}" y="${f1(y0)}" width="${f1(cwid)}" height="${f1(hs)}" fill="url(#f0grain)"/></g><rect x="${f1(xl)}" y="${f1(y0)}" width="${f1(cwid)}" height="${f1(hs+8)}" rx="6" fill="none" stroke="var(--line)"/></g>`;
+ if(m.lwc>.2){const h=Math.min(hs,(m.lwc/(m.hold||1))*hs*.5+6);o+=`<rect x="${f1(xl+1)}" y="${f1(y0)}" width="${f1(cwid-2)}" height="${f1(h)}" fill="url(#f0wet)" data-tip="Kapalná voda zadržená už před deštěm: ${nf(m.lwc,1)} mm."/>`}
+ const dark=Math.min(85,(0.9-alpha)*170);
+ o+=`<rect x="${f1(xl+1)}" y="${f1(y0)}" width="${f1(cwid-2)}" height="${f1(Math.max(5,hs*.04))}" rx="3" fill="color-mix(in srgb,var(--dust) ${dark.toFixed(0)}%,var(--snow))" stroke="var(--line)" data-tip="Povrch: efektivní albedo ${nf(alpha,2)}. Tmavší znamená více pohlceného slunečního záření."/>`;
+ sd=11;const nfg=m.L>.5?Math.round(A.pf/5):0;
+ for(let i=0;i<nfg;i++){const x=xl+cwid*(i+.5)/nfg+(rnd()-.5)*cwid/nfg*.5;let d=`M${f1(x)} ${f1(y0+3)}`,px=x;for(let yy=y0+3;yy<gy;yy+=16){const nx=x+(rnd()-.5)*8,ny=Math.min(gy,yy+16);d+=` Q${f1((px+nx)/2+(rnd()-.5)*5)} ${f1(yy+8)} ${f1(nx)} ${f1(ny)}`;px=nx}o+=`<g data-tip="Prst preferenčního proudění"><path d="${d}" fill="none" stroke="var(--water)" stroke-width="2.2" stroke-linecap="round" opacity=".8"/><circle cx="${f1(px)}" cy="${f1(gy-2)}" r="2.4" fill="var(--water)"/></g>`}
+ if(m.refr>.5){const yi=y0+Math.min(hs*.6,8+m.refr*2);o+=`<line x1="${f1(xl+3)}" x2="${f1(xr-3)}" y1="${f1(yi)}" y2="${f1(yi)}" stroke="var(--ice)" stroke-width="4" stroke-linecap="round" data-tip="Znovu zamrzající déšť uvolňuje latentní teplo a může vytvořit ledovou vrstvu: znovu zamrzlo ${nf(m.refr,1)} mm."/>`}
+ const sx=W*.07+10,sy=26;if(A.days>0){const ab=(1-alpha)*A.sw;o+=`<g data-tip="Dny jasného počasí: ${A.days}; v průměru ${nf(ab)} W/m² pohlceného krátkovlnného záření, po započtení dlouhovlnného záření a turbulentních toků celkem ${nf((m.Eday*Lf/86400))} W/m²."><circle cx="${sx}" cy="${sy}" r="30" fill="url(#f0sun)"/><circle cx="${sx}" cy="${sy}" r="11" fill="var(--heat)"/><line x1="${f1(sx+9)}" y1="${f1(sy+9)}" x2="${f1(xl+cwid*.3)}" y2="${f1(y0-3)}" stroke="var(--heat)" stroke-width="${f1(Math.max(1,ab/25))}" stroke-linecap="round" opacity=".8"/><line x1="${f1(xl+cwid*.3)}" y1="${f1(y0-3)}" x2="${f1(xl+cwid*.5)}" y2="${f1(Math.max(8,y0-40))}" stroke="var(--heat)" stroke-width="${f1(Math.max(1,alpha*A.sw/25))}" stroke-dasharray="4 4" stroke-linecap="round" opacity=".55"/><text x="${sx+18}" y="${sy+5}" class="ax">${A.days} d</text></g>`}
+ sd=5;const nd=Math.min(46,Math.round(A.rain*.9)),dx=A.wind*2,rcx=xl+cwid*.68;
+ if(nd>0)o+=`<g fill="var(--mut)" opacity=".38"><ellipse cx="${f1(rcx)}" cy="20" rx="${f1(Math.min(70,cwid*.36))}" ry="10"/><circle cx="${f1(rcx-20)}" cy="15" r="12"/><circle cx="${f1(rcx+4)}" cy="10" r="15"/><circle cx="${f1(rcx+28)}" cy="16" r="10"/></g>`;
+ for(let i=0;i<nd;i++){const x=xl+cwid*.35+rnd()*(cwid*.65-dx);o+=`<line class="drop" x1="${f1(x)}" y1="${f1(28+rnd()*8)}" x2="${f1(x+dx)}" y2="${f1(y0-4)}" stroke-linecap="round" style="animation-delay:${(-rnd()).toFixed(2)}s"/>`}
+ for(let c=0;c<=A.hs;c+=50){const yy=gy-c*sc;o+=`<line x1="${f1(xl-6)}" x2="${f1(xl)}" y1="${f1(yy)}" y2="${f1(yy)}" stroke="var(--mut)"/><text x="${f1(xl-10)}" y="${f1(yy+5)}" text-anchor="end" class="ax">${c}</text>`}
+ const rx=xr+14;o+=`<text x="${f1(rx)}" y="${f1(y0+16)}" style="font-weight:600">${nf(A.hs)} cm</text><text x="${f1(rx)}" y="${f1(y0+35)}" class="ax">SWE ${nf(m.swe0)} mm</text>`;
+ o+=`<text x="${f1(rx)}" y="${f1(y0+56)}" class="ax">${m.cc>.05?'chladový obsah '+nf(m.cc,1)+' mm':'izotermní, 0 °C'}</text>`;
+ const vw=Math.min(W*.13,64),vx=Math.min(W-vw-14,xr+30),vt=gy+14,vh=gH-24,lv=vh*Math.min(1,m.out/100);
+ o+=`<rect x="${f1(xl-4)}" y="${f1(gy-1)}" width="${f1(cwid+8)}" height="7" rx="2" fill="var(--mut)"/><path d="M${f1(xr+4)} ${f1(gy+3)} H${f1(vx+vw/2)} V${f1(vt-2)}" fill="none" stroke="var(--mut)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>`;
+ o+=`<g data-tip="Výtok zachycený na bázi sněhové pokrývky během události: ${nf(m.out,1)} mm."><rect x="${f1(vx)}" y="${f1(vt)}" width="${f1(vw)}" height="${f1(vh)}" rx="5" fill="var(--bg)" opacity=".9"/><rect x="${f1(vx+2)}" y="${f1(vt+vh-lv)}" width="${f1(vw-4)}" height="${f1(Math.max(0,lv-2))}" rx="3" fill="url(#f0lvl)"/>`;
+ for(let k=1;k<5;k++){const yk=vt+vh*k/5;o+=`<line x1="${f1(vx+vw-9)}" x2="${f1(vx+vw-2)}" y1="${f1(yk)}" y2="${f1(yk)}" stroke="var(--mut)"/>`}
+ o+=`<rect x="${f1(vx)}" y="${f1(vt)}" width="${f1(vw)}" height="${f1(vh)}" rx="5" fill="none" stroke="var(--mut)" stroke-width="1.5"/></g>`;
+ o+=`<text x="${f1(xl)}" y="${f1(gy+30)}" style="fill:var(--snow);stroke:var(--soil)">výtok</text><text x="${f1(xl)}" y="${f1(gy+56)}" style="fill:var(--snow);stroke:var(--soil);font-size:22px;font-weight:600">${nf(m.out,1)} mm</text>`;
+ s.innerHTML=o;
+}
+function bar(el,leg,parts,tot){$(el).innerHTML=parts.map(p=>`<i style="width:${tot>0?p[1]/tot*100:0}%;background:${p[2]}" data-tip="${p[0]}: ${nf(p[1],1)} mm"></i>`).join('');$(leg).innerHTML=parts.map(p=>`<span><b style="background:${p[2]}"></b>${p[0]} ${nf(p[1],1)} mm</span>`).join('')}
+function run0(){
+ const al=Math.max(.3,A.a0-A.dl),m=m0(A,al),ref=m0(A,Math.min(.9,A.a0)),fresh=m0(A,.86),pct=A.rain>0?m.out/A.rain*100:0;
+ $('#out0').innerHTML=`${nf(m.out,1)} mm<small>${A.rain>0?'= '+nf(pct)+' % deště':''}</small>`;
+ $('#res0').innerHTML=`<div data-tip="Albedo povrchu po ztmavnutí."><strong>${nf(al,2)}</strong>efektivní albedo</div><div data-tip="Stejné počasí, stejný sníh, ale bez nečistot."><strong>${nf(ref.out,1)} mm</strong>kdyby byl sníh čistý</div><div data-tip="Stejné počasí, ale čerstvý čistý sníh s albedem 0,86."><strong>${nf(fresh.out,1)} mm</strong>u čerstvého sněhu (0,86)</div><div data-tip="Voda z tání, která ze sněhové pokrývky odtekla už ve dnech jasného počasí."><strong>${nf(m.preOut,1)} mm</strong>tání před deštěm</div>`;
+ const d=m.out-ref.out;
+ $('#say0').textContent=A.rain===0?'Bez deště: ze sněhové pokrývky odtéká jen voda z tání teplým vzduchem.':m.cc>.5&&m.out<.2*A.rain?`Sněhová pokrývka je stále studená (chladový obsah ${nf(m.cc,1)} mm): funguje jako houba a většina deště znovu zamrzne nebo se zadrží. Výtok vzniká hlavně preferenčními cestami, což mohou odhalit izotopy.`:m.out>A.rain?`Odteče víc vody, než napršelo: přidává se voda z tání. To je povodňový scénář.${d>1?' Samotné ztmavnutí přidalo '+nf(d,1)+' mm.':''}`:`Část deště se zadrží, zbytek odteče.${Math.abs(d)>.5?' Oproti čistému sněhu změnily nečistoty výtok o '+(d>0?'+':'')+nf(d,1)+' mm.':''}`;
+ $('#fateK').textContent=`Kam voda odchází (déšť + tání = ${nf(m.L,1)} mm)`;
+ bar('#fate','#fateL',[['znovu zamrzlo',m.refr,'var(--ice)'],['zadrženo ve sněhu',m.held,'var(--wlt)'],['preferenčně',m.fast,'var(--water)'],['odtok matricí',m.outM,'color-mix(in srgb,var(--water) 60%,var(--ink))']],m.L);
+ draw0(m,al);
+}
+$('#pre0').innerHTML=PRE0.map((p,i)=>`<button type="button" data-i="${i}"${i===1?' class="on"':''} data-tip="Načíst předvolbu: ${p[0]}">${p[0]}</button>`).join('');
+$('#pre0').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;Object.assign(A,PRE0[b.dataset.i][1]);sync(AD,A,'a_');$$('#pre0 button').forEach(c=>c.classList.toggle('on',c===b));run0()});
+sliders($('#ctl0'),AD,A,()=>{$$('#pre0 button').forEach(c=>c.classList.remove('on'));run0()},'a_');
+const ro0=new ResizeObserver(()=>{const al=Math.max(.3,A.a0-A.dl);draw0(m0(A,al),al)});ro0.observe($('#fig0'));
+
+/* ---------- tool 1: isotopes ---------- */
+const MODES={o:{n:'Přirozený déšť (δ¹⁸O)',lab:.1,sr:1,st:{dr:-9,ds:-16,dq:-13,ss:1.8,ns:8,nr:4,tg:10},
+ d:[{k:'dr',l:'δ¹⁸O deště',min:-16,max:-3,st:.1,u:'‰',tip:'Průměrná izotopová hodnota deště během události (sekvenční vzorky).'},{k:'ds',l:'δ¹⁸O předudálostní vody',min:-25,max:-8,st:.1,u:'‰',tip:'Předudálostní koncový člen: výtok ze sněhové pokrývky odebraný před deštěm. Směsný vzorek sněhového profilu je špatnou náhradou, protože tání izotopy frakcionuje (Taylor et al. 2001).'},{k:'dq',l:'δ¹⁸O výtoku (měřeno)',min:-25,max:-3,st:.1,u:'‰',tip:'Hodnota změřená ve výtoku ze sněhové pokrývky nebo v toku.'},{k:'ss',l:'Rozptyl předudálostních vzorků (σ)',min:.2,max:4,st:.1,u:'‰',tip:'Variabilita předudálostní vody mezi vzorky; hlavní důvod, proč je potřeba mnoho vzorků. Nejistota vychází ze směrodatné chyby průměru σ/√n a Studentova t-rozdělení.'}]},
+ h:{n:'Značený déšť (δ²H, experiment)',lab:.4,sr:8,st:{dr:150,ds:-110,dq:-30,ss:14,ns:6,nr:3,tg:5},
+ d:[{k:'dr',l:'δ²H zadešťované vody (deuterium)',min:0,max:400,st:5,u:'‰',tip:'Voda obohacená deuteriem dává oproti sněhu obrovský kontrast (Juras et al. 2016, 2017).'},{k:'ds',l:'δ²H předudálostní vody',min:-180,max:-60,st:1,u:'‰',tip:'Výtok z bloku před zadešťováním, nebo voda z tání sněhu bloku.'},{k:'dq',l:'δ²H výtoku (měřeno)',min:-180,max:400,st:1,u:'‰',tip:'Hodnota změřená ve výtoku z bloku.'},{k:'ss',l:'Rozptyl předudálostních vzorků (σ)',min:2,max:30,st:1,u:'‰',tip:'Variabilita mezi vzorky; směrodatná chyba průměru σ/√n a Studentovo t-rozdělení.'}]}};
+const ND=[{k:'ns',l:'Předudálostní vzorky',min:2,max:30,st:1,u:'',tip:'Počet vzorků pro předudálostní koncový člen.'},{k:'nr',l:'Vzorky deště',min:2,max:12,st:1,u:'',tip:'Počet vzorků deště pro dešťový koncový člen. Při malém počtu vzorků je Studentův koeficient t velký (4,30 pro tři vzorky).'},{k:'tg',l:'Cílová přesnost',min:3,max:25,st:1,u:'pp',c:'h',tip:'Požadovaná polovina šířky 95% intervalu podílu dešťové vody, v procentních bodech.'}];
+let mode='o',I={...MODES.o.st};
+const T95=[12.706,4.303,3.182,2.776,2.571,2.447,2.365,2.306,2.262,2.228,2.201,2.179,2.160,2.145,2.131,2.120,2.110,2.101,2.093,2.086,2.080,2.074,2.069,2.064,2.060,2.056,2.052,2.048,2.045,2.042],tq=n=>T95[Math.max(1,n-1)-1]||1.96;
+function unc(n,M){const dd=I.dr-I.ds;if(Math.abs(dd)<1e-6)return Infinity;
+ const Ws=tq(n)*Math.sqrt(I.ss**2+M.lab**2)/Math.sqrt(n),Wr=tq(I.nr)*Math.sqrt(M.sr**2+M.lab**2)/Math.sqrt(I.nr),Wq=1.96*M.lab;
+ return 100*Math.sqrt((Wq/dd)**2+(Wr*(I.dq-I.ds)/dd**2)**2+(Ws*(I.dq-I.dr)/dd**2)**2)}
+function draw1(){
+ const s=$('#fig1'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;const M=MODES[mode];
+ const l=50,r=18,t=16,b=40,pts=[];for(let n=2;n<=30;n++)pts.push([n,unc(n,M)]);
+ const ymax=Math.min(100,Math.max(20,Math.ceil(Math.max(pts[0][1],I.tg*1.6)/20)*20));
+ const X=n=>l+(n-2)/28*(W-l-r),Y=v=>t+(1-Math.min(v,ymax)/ymax)*(H-t-b),f1=v=>v.toFixed(1);let o='';
+ o+=`<defs><linearGradient id="f1a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--water)" stop-opacity=".22"/><stop offset="1" stop-color="var(--water)" stop-opacity=".02"/></linearGradient></defs>`;
+ o+=`<rect x="${l}" y="${f1(Y(I.tg))}" width="${W-l-r}" height="${f1(Y(0)-Y(I.tg))}" fill="var(--leaf)" opacity=".08"/>`;
+ for(let i=0;i<=4;i++){const v=ymax*i/4;o+=`<line x1="${l}" x2="${W-r}" y1="${f1(Y(v))}" y2="${f1(Y(v))}" stroke="var(--line)"${i?' stroke-dasharray="2 4"':''}/><text x="${l-8}" y="${f1(Y(v)+5)}" text-anchor="end" class="ax">±${nf(v)}</text>`}
+ (W<520?[2,10,20,30]:[2,5,10,15,20,25,30]).forEach(n=>o+=`<line x1="${f1(X(n))}" x2="${f1(X(n))}" y1="${f1(Y(0))}" y2="${f1(Y(0)+5)}" stroke="var(--mut)"/><text x="${f1(X(n))}" y="${H-b+21}" text-anchor="middle" class="ax">${n}</text>`);
+ o+=`<text x="${W-r}" y="${H-4}" text-anchor="end" class="ax">předudálostní vzorky</text>`;
+ const line=pts.map(p=>f1(X(p[0]))+' '+f1(Y(p[1]))).join(' L');
+ o+=`<path d="M${f1(X(2))} ${f1(Y(0))} L${line} L${f1(X(30))} ${f1(Y(0))} Z" fill="url(#f1a)"/>`;
+ o+=`<line x1="${l}" x2="${W-r}" y1="${f1(Y(I.tg))}" y2="${f1(Y(I.tg))}" stroke="var(--heat)" stroke-dasharray="6 5" stroke-width="1.5"/><text x="${W-r}" y="${f1(Y(I.tg)-7)}" text-anchor="end" style="fill:var(--heat)">cíl ±${nf(I.tg)} pp</text>`;
+ o+=`<path d="M${line}" fill="none" stroke="var(--water)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" data-tip="95% nejistota podílu dešťové vody s rostoucím počtem předudálostních vzorků"/>`;
+ const hit=pts.find(p=>p[1]<=I.tg);if(hit&&hit[0]!==I.ns)o+=`<circle cx="${f1(X(hit[0]))}" cy="${f1(Y(I.tg))}" r="4.5" fill="var(--bg)" stroke="var(--leaf)" stroke-width="2.5"/><text x="${f1(X(hit[0]))}" y="${f1(Y(I.tg)+20)}" text-anchor="middle" style="fill:var(--leaf);font-weight:600">n ≥ ${hit[0]}</text>`;
+ const u=unc(I.ns,M);o+=`<line x1="${f1(X(I.ns))}" x2="${f1(X(I.ns))}" y1="${f1(Y(u))}" y2="${f1(Y(0))}" stroke="var(--water)" stroke-dasharray="3 4" opacity=".6"/><circle cx="${f1(X(I.ns))}" cy="${f1(Y(u))}" r="11" fill="var(--water)" opacity=".18"/><circle cx="${f1(X(I.ns))}" cy="${f1(Y(u))}" r="6.5" fill="var(--water)" stroke="var(--bg)" stroke-width="2.5"/>`;
+ const lx=I.ns>20?X(I.ns)-14:X(I.ns)+14;o+=`<text x="${f1(lx)}" y="${f1(Math.max(t+14,Y(u)-14))}" text-anchor="${I.ns>20?'end':'start'}" style="font-weight:600">n = ${I.ns}: ±${nf(u)} pp</text>`;
+ s.innerHTML=o;
+}
+function run1(){
+ const M=MODES[mode],dd=I.dr-I.ds,f=dd?(I.dq-I.ds)/dd*100:NaN,u=unc(I.ns,M);
+ $('#out1').innerHTML=isFinite(f)?`${nf(f)} % deště<small>± ${nf(u)} pp</small>`:'—';
+ let need=0;for(let n=1;n<=30;n++)if(unc(n,M)<=I.tg){need=n;break}
+ const lim=mode==='o'?2:30;let t='';
+ if(Math.abs(dd)<lim)t='Signatury deště a sněhu jsou si pro separaci příliš podobné. Použijte také δ²H a deuteriový exces (d-excess), nebo experiment se značenou vodou.';
+ else if(f<0||f>100)t='Výtok leží mimo oba koncové členy. Uplatňuje se třetí zdroj (stará voda od báze) nebo frakcionace při tání; to je samo o sobě zjištění.';
+ else t=need?`Pro ±${nf(I.tg)} pp je potřeba sněhových vzorků: ${need} ${need===1?'':''} (při ${I.nr} vzorcích deště).`:`Ani 30 sněhových vzorků nedosáhne ±${nf(I.tg)} pp. Je potřeba silnější kontrast (značená voda) nebo více vzorků deště.`;
+ $('#say1').textContent=t;draw1();
+}
+function iso(){I={...MODES[mode].st};sliders($('#ctl1'),[...MODES[mode].d,...ND],I,run1,'i_');
+ $('#mode1').innerHTML=Object.entries(MODES).map(([k,v])=>`<button type="button" data-m="${k}"${k===mode?' class="on"':''}>${v.n}</button>`).join('');run1()}
+$('#mode1').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;mode=b.dataset.m;iso()});
+const ro1=new ResizeObserver(draw1);ro1.observe($('#fig1'));
+
+/* ---------- tool 2: season planner ---------- */
+const P={wk:20,site:2,fly:1,pts:12,lam:3,dust:2,kk:3,av:75,exp:8,iev:30,iex:25,pr:15};
+const PD=[{k:'wk',l:'Délka sezóny',min:10,max:21,st:1,u:'týdnů',tip:'Od pondělí 4. ledna 2027; 21 týdnů sahá do konce května.'},
+ {k:'site',l:'Plochy UAV',min:1,max:3,st:1,u:'',tip:'Plochy nalétávané každý týden, např. otevřený svah, okraj lesa a vysoko položená referenční plocha.'},
+ {k:'fly',l:'Rutinní lety na plochu a týden',min:0,max:3,st:1,u:'',tip:'Lety za jasné oblohy kolem slunečního poledne.'},
+ {k:'pts',l:'Povrchové vzorky na let',min:0,max:30,st:1,u:'',tip:'Body zaměřené GNSS pro nečistoty, velikost zrn, hustotu a obsah kapalné vody.'},
+ {k:'lam',l:'Události deště na sníh za sezónu',min:.5,max:10,st:.5,u:'',c:'h',tip:'Předpoklad. Jedna srážková událost obvykle zasáhne všechny plochy najednou. Velký odtok ze sněhové pokrývky při dešti na sníh je častější na podzim a koncem jara (Würzer 2018); události z ledna–dubna je třeba před sezónou spočítat ze záznamů IMIS a MeteoSwiss.'},
+ {k:'dust',l:'Prachové události za sezónu',min:0,max:6,st:.5,u:'',c:'d',tip:'Předpoklad. Saharský prach se do Alp dostává v zimě a na jaře; ověřený dlouhodobý roční počet se nepodařilo najít.'},
+ {k:'kk',l:'Potřebné události deště na sníh',min:1,max:8,st:1,u:'',tip:'Minimální počet plně vzorkovaných přirozených událostí pro Článek B.'},
+ {k:'av',l:'Dostupnost v terénu',min:40,max:100,st:5,u:'%',tip:'Podíl událostí, které lze skutečně vzorkovat: lavinové nebezpečí, cestování, počasí pro létání.'},
+ {k:'exp',l:'Zadešťovací experimenty',min:0,max:16,st:1,u:'',tip:'Experimenty se značenou vodou na izolovaných blocích 1 m².'},
+ {k:'iev',l:'Izotopové vzorky na plochu a událost',min:10,max:80,st:1,u:'',tip:'Vzorky deště, výtoku, toku a předudálostní vzorky pro jednu událost na jedné ploše.'},
+ {k:'iex',l:'Izotopové vzorky na experiment',min:10,max:60,st:1,u:'',tip:'Výtok každých 5–15 min plus vrstvy sněhu.'},
+ {k:'pr',l:'Cena za izotopovou analýzu',min:5,max:40,st:1,u:'€',tip:'Předpoklad; evropskou ceníkovou cenu se nepodařilo najít. Zeptat se ČVUT LWIA a WSL.'}];
+const pois=(m,k)=>{let s=0,t=Math.exp(-m);for(let i=0;i<k;i++){s+=t;t*=m/(i+1)}return 1-s};
+let ev=[];
+function gen2(){sd=Math.round(P.lam*10)*31+P.site*7+P.wk*3+Math.round(P.av)+Math.round(P.dust*10)+1;ev=[];
+ const K=Math.round(P.lam*P.wk/21);for(let i=0;i<K;i++){let w;do{w=Math.floor(rnd()*P.wk)}while(rnd()>.4+.6*w/P.wk);const cap=rnd()<P.av/100;for(let j=0;j<P.site;j++)ev.push({w,s:j,k:'r',cap})}
+ const D=Math.round(P.dust*P.wk/21);for(let i=0;i<D;i++){const w=Math.floor(rnd()*P.wk);ev.push({w,s:-1,k:'d',cap:rnd()<P.av/100})}
+ for(let i=0;i<P.exp;i++)ev.push({w:Math.floor(1+rnd()*(P.wk-2)),s:i%P.site,k:'e'})}
+function draw2(){
+ const s=$('#fig2'),W=s.clientWidth,H=s.clientHeight;if(!W||!H)return;
+ const lw=W<520?54:110,t=30,rh=(H-t-12)/P.site,cwk=(W-lw-12)/P.wk,f1=v=>v.toFixed(1);let o='';
+ const names=['otevřený svah','okraj lesa','vysoká ref.'];const mon=['led','úno','bře','dub','kvě','čvn'];
+ const ms=[];let last=-1;for(let w=0;w<P.wk;w++){const m=new Date(2027,0,4+7*w).getMonth();if(m!==last){ms.push([w,m]);last=m}}
+ ms.forEach(([w,m],i)=>{const x=lw+w*cwk,x2=i+1<ms.length?lw+ms[i+1][0]*cwk:W-12;if(i%2)o+=`<rect x="${f1(x)}" y="22" width="${f1(x2-x)}" height="${f1(H-30)}" fill="var(--panel)"/>`;o+=`<text x="${f1(x+5)}" y="17" class="ax" style="font-weight:600">${mon[m]}</text><line x1="${f1(x)}" x2="${f1(x)}" y1="22" y2="${H-8}" stroke="var(--line)"/>`});
+ for(let j=0;j<P.site;j++){const yc=t+rh*j+rh/2;o+=`<text x="${lw-10}" y="${f1(yc+5)}" text-anchor="end" style="font-weight:600">${W<520?'pl. '+(j+1):names[j]}</text><line x1="${lw}" x2="${W-12}" y1="${f1(yc)}" y2="${f1(yc)}" stroke="var(--line)" stroke-width="2" stroke-linecap="round"/>`;
+  for(let w=0;w<P.wk;w++)for(let q=0;q<P.fly;q++){const x=lw+w*cwk+cwk*(q+1)/(P.fly+1);o+=`<path d="M${f1(x-3.5)} ${f1(yc+3)}L${f1(x)} ${f1(yc-4)}L${f1(x+3.5)} ${f1(yc+3)}Z" fill="var(--mut)" data-tip="Rutinní let, týden ${w+1}"/>`}}
+ const rr=Math.max(4.5,Math.min(8,cwk*.3));
+ ev.forEach(e=>{const x=lw+(e.w+.5)*cwk;if(e.k==='r'){const yc=t+rh*e.s+rh/2-rr-7;o+=`<line x1="${f1(x)}" x2="${f1(x)}" y1="${f1(yc+rr)}" y2="${f1(t+rh*e.s+rh/2)}" stroke="var(--water)" opacity=".5"/><circle cx="${f1(x)}" cy="${f1(yc)}" r="${f1(rr)}" fill="${e.cap?'var(--water)':'var(--bg)'}" stroke="var(--water)" stroke-width="2" data-tip="Událost deště na sníh, týden ${e.w+1}: ${e.cap?'vzorkováno':'nezachyceno'}"/>`}
+  else if(e.k==='d'){for(let j=0;j<P.site;j++){const yc=t+rh*j+rh/2-rr-7;o+=`<circle cx="${f1(x+rr*.4)}" cy="${f1(yc-rr*1.4)}" r="${f1(rr*.75)}" fill="${e.cap?'var(--dust)':'var(--bg)'}" stroke="var(--dust)" stroke-width="2" data-tip="Spad prachu, týden ${e.w+1}: ${e.cap?'vzorkováno':'nezachyceno'}"/>`}}
+  else{const yc=t+rh*e.s+rh/2+rr+8;o+=`<rect x="${f1(x-rr*.75)}" y="${f1(yc-rr*.75)}" width="${f1(rr*1.5)}" height="${f1(rr*1.5)}" rx="1.5" transform="rotate(45 ${f1(x)} ${f1(yc)})" fill="var(--heat)" data-tip="Zadešťovací experiment, týden ${e.w+1}"/>`}});
+ s.innerHTML=o;
+}
+function run2(k){
+ if(!k||['lam','site','wk','av','exp','dust'].includes(k))gen2();
+ const m=P.lam*P.wk/21*P.av/100,p=pois(m,P.kk),md=P.dust*P.wk/21*P.av/100,pd=1-Math.exp(-md);
+ const fl=P.wk*P.fly*P.site+Math.round((m+md)*P.site)*2,lap=fl*P.pts,iso=Math.round(m)*P.site*P.iev+P.exp*P.iex+Math.ceil(P.wk/2)*P.site*10,eur=iso*P.pr;
+ const days=Math.round(P.wk*P.fly*P.site*.6+Math.round(m)*2+P.exp*1.5+P.wk*P.site*.4);
+ $('#res2').innerHTML=`<div data-tip="Poissonova pravděpodobnost z četnosti srážkových událostí a dostupnosti v terénu. Jedna událost se počítá jednou, bez ohledu na to, kolik ploch zasáhne."><strong>${nf(p*100)} %</strong>pravděpodobnost ≥ ${P.kk} vzorkovaných událostí deště na sníh</div><div data-tip="Pravděpodobnost, že se podaří vzorkovat alespoň jeden spad prachu."><strong>${nf(pd*100)} %</strong>pravděpodobnost ≥ 1 vzorkované prachové události</div><div data-tip="Rutinní lety plus lety při událostech (před a po)."><strong>${nf(fl)}</strong>lety UAV</div><div data-tip="Povrchové vzorky na nečistoty a mikrostrukturu."><strong>${nf(lap)}</strong>povrchové vzorky</div><div data-tip="Přirozené události, experimenty a čtrnáctidenní izotopové profily sněhu (po 10 vzorcích)."><strong>${nf(iso)}</strong>izotopové vzorky · ~${nf(eur)} €</div><div data-tip="Hrubý odhad včetně sněhových sond; bez dnů na cestu."><strong>~${nf(days)}</strong>terénní dny</div>`;
+ draw2();
+}
+sliders($('#ctl2'),PD,P,run2,'p_');
+const ro2=new ResizeObserver(draw2);ro2.observe($('#fig2'));
+
+/* ---------- tool tiles ---------- */
+let inited=[0,0,0];
+$$('.tile').forEach(b=>b.addEventListener('click',()=>{const i=+b.dataset.t,open=b.getAttribute('aria-expanded')==='true';
+ $$('.tile').forEach(x=>x.setAttribute('aria-expanded','false'));$$('.tpanel').forEach(p=>p.hidden=true);
+ if(open)return;b.setAttribute('aria-expanded','true');$('#tp'+i).hidden=false;
+ if(!inited[i]){inited[i]=1;[run0,iso,run2][i]()}
+ $('#tp'+i).scrollIntoView({behavior:'smooth',block:'nearest'})}));
+
+window.ROS={$, $$, esc, nf, rnd:()=>rnd(), seed:v=>sd=v};
+}
+</script>
+<script src="papers.cs.js?v=1210b"></script>
+<script>
+{
+const {$, $$, esc}=window.ROS;
+/* ---------- compact layout: paper tiles and folded sections ---------- */
+const ARTS=[...document.querySelectorAll('#paperList article.paper')];ARTS.forEach(a=>a.hidden=true);
+function showPaper(id,scroll){document.querySelectorAll('.pchip').forEach(b=>b.setAttribute('aria-expanded',String(b.dataset.p===id)));ARTS.forEach(a=>a.hidden=a.id!==id);if(scroll&&id)document.getElementById(id).scrollIntoView({behavior:'smooth',block:'start'})}
+document.querySelectorAll('.pchip').forEach(b=>b.addEventListener('click',()=>{const open=b.getAttribute('aria-expanded')==='true';showPaper(open?null:b.dataset.p,!open)}));
+document.querySelectorAll('section.fold').forEach(sec=>{const w=sec.querySelector('.wrap'),h=w.querySelector('.sh'),h2=h.querySelector('h2');
+ const body=document.createElement('div');body.className='fbody';body.hidden=true;while(h.nextSibling)body.appendChild(h.nextSibling);w.appendChild(body);
+ const t=document.createElement('button');t.type='button';t.className='ftog';t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Otevřít nebo zavřít tuto část');
+ t.innerHTML='<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>';
+ const tog=o=>{body.hidden=!o;t.setAttribute('aria-expanded',String(o));sec.classList.toggle('open',o)};
+ t.addEventListener('click',()=>tog(body.hidden));h2.addEventListener('click',()=>tog(body.hidden));h.insertBefore(t,h2);sec._tog=tog});
+function openHash(){const id=decodeURIComponent(location.hash.slice(1));const el=id&&document.getElementById(id);if(!el)return;
+ const art=el.closest('article.paper');if(art)showPaper(art.id,false);const sec=el.closest('section.fold');if(sec&&sec._tog)sec._tog(true);
+ requestAnimationFrame(()=>el.scrollIntoView({block:'start'}))}
+addEventListener('hashchange',openHash);document.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))setTimeout(openHash,0)});openHash();
+
+/* ---------- nav: highlight the section in view ---------- */
+{const L=[...document.querySelectorAll('nav .wrap>a[href^="#"]')],S=L.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+ const upd=()=>{const y=innerHeight*.3;let cur=null;S.forEach(x=>{if(x.getBoundingClientRect().top<=y)cur=x});L.forEach(a=>a.classList.toggle('on',!!cur&&a.getAttribute('href')==='#'+cur.id))};
+ addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}
+/* ---------- glossary ---------- */
+const G={'albedo':'Podíl dopadajícího slunečního záření, který povrch odrazí (0–1). Čerstvý sníh má vysoké, starý nebo zaprášený sníh nižší.','déšť na sníh':'Déšť padající na existující sněhovou pokrývku; může se zadržet, znovu zamrznout nebo spolu s vodou z tání vytvořit odtok.','chladový obsah':'Energie potřebná k ohřátí sněhové pokrývky na 0 °C, vyjádřená v milimetrech vody, která by mohla znovu zamrznout.','kapalné vody':'Kapalná voda zadržená ve sněhu mezi zrny; jakmile je retenční kapacita naplněna, voda odtéká.','SWE':'Vodní hodnota sněhu: výška vodního sloupce, která by vznikla roztáním celé sněhové pokrývky.','nečistoty':'Částice ve sněhu pohlcující světlo: minerální prach, černý uhlík, organická hmota, řasy.','černý uhlík':'Saze ze spalování; velmi silně pohlcují světlo i ve velmi nízkých koncentracích.','saharský prach':'Minerální prach přinášený ze severní Afriky do Alp, převážně v zimě a na jaře, který ztmavuje sníh.','izotopy':'Stabilní izotopy vody (δ¹⁸O, δ²H): přirozené otisky, které se liší mezi deštěm a sněhem.','dešťové vody':'Dešťová voda: voda z právě probíhající dešťové události, na rozdíl od předudálostní vody již uložené ve sněhu.','koncový člen':'Zdroj vody se známou izotopovou signaturou, používaný ve směšovacích výpočtech (např. déšť, sníh).','preferenční proudění':'Rychlé proudění dolů úzkými prsty, které obchází většinu sněhu.','zadešťovací experimenty':'Umělý déšť z přenosného simulátoru na malý blok sněhu, často se značenou vodou.','fotogrammetrie':'3D rekonstrukce povrchu z překrývajících se fotografií (structure from motion); zde pro výšku sněhu.','pyranometr':'Čidlo širokopásmového slunečního záření; dvojice otočená nahoru a dolů dává albedo.','multispektrální':'Kamera snímající několik úzkých spektrálních pásem, která se kalibrací převádějí na širokopásmové albedo.','SNOWPACK':'Jednorozměrný fyzikální model sněhové pokrývky vyvinutý v SLF.','Alpine3D':'Distribuovaný model SLF pro horská povodí postavený na modelu SNOWPACK.','FSM2':'Flexible Snow Model, modulární model sněhu založený na energetické bilanci, používaný např. ve švýcarské operativní sněhové hydrologii.','TARTES':'Model přenosu záření, který počítá albedo sněhu z vlastností zrn a nečistot.','SNICAR':'Snow, Ice and Aerosol Radiative model – model albeda sněhu s nečistotami.','HydroMix':'Bayesovský směšovací rámec pro přiřazení nejistých hydrologických zdrojů (Beria et al. 2020).','Dischma':'Povodí u Davosu (42,9 km², uzávěrový profil 1 671 m) s otevřenou datovou sadou ve vysokém rozlišení 2016–2023.','Weissfluhjoch':'Vysokohorská testovací plocha SLF nad Davosem ve výšce 2 536 m, záznamy o sněhu od roku 1936.','ekvifinalita':'Různá nastavení modelu, která z různých důvodů dávají stejně dobrý průtok.','zralý':'Izotermní (0 °C) sněhová pokrývka s naplněnou retenční kapacitou pro kapalnou vodu, takže nová voda snadno odtéká.','Sentinel-2':'Evropská družice s optickými pásmy 10–20 m, používaná pro sněhovou pokrývku a albedo.','UAV':'Bezpilotní letadlo (unmanned aerial vehicle), tj. dron.','metamorfóza':'Změna sněhových zrn v čase (zakulacování, růst), která snižuje albedo.'};
+const keys=Object.keys(G).sort((a,b)=>b.length-a.length);
+const rx=new RegExp('(?<![\\p{L}\\p{N}])('+keys.map(k=>k.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('|')+')(?![\\p{L}\\p{N}])','iu');
+function gloss(root){const seen=new WeakMap(),q=[];const SK='svg,button,a,label,output,input,textarea,.gl,[data-tip],h1,h2,h3,h4,script,style,summary,.cbox,nav,.st';
+ const w=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:n=>n.parentElement.closest(SK)?2:1});while(w.nextNode())q.push(w.currentNode);
+ while(q.length){const n=q.shift(),blk=n.parentElement.closest('p,li,td,.card,div')||root;let S=seen.get(blk);if(!S){S=new Set();seen.set(blk,S)}
+  const re=new RegExp(rx.source,'gi');let m;while((m=re.exec(n.nodeValue))){const k=keys.find(x=>x.toLowerCase()===m[1].toLowerCase());if(!k||S.has(k)||(/^[A-Z0-9]+$/.test(k)&&m[1]!==k))continue;S.add(k);
+   const after=n.splitText(m.index);after.nodeValue=after.nodeValue.slice(m[1].length);const sp=document.createElement('span');sp.className='gl';sp.dataset.tip=G[k];sp.textContent=m[1];n.parentNode.insertBefore(sp,after);q.unshift(after);break}}}
+['#overview .lead','#paperList','#campaign','#people','#ideas'].forEach(s=>{const el=$(s);if(el)gloss(el)});
+
+/* ---------- comments ---------- */
+const TV='ros-albedo-f7089552aa20';
+const NAME={overview:'Přehled',tools:'Nástroje',paperA:'Článek A',paperB:'Článek B',paperC:'Článek C',campaign:'Terénní kampaň',people:'Lidé a otázky',ideas:'Fakta a náměty',refs:'Literatura'};
+let CM=[];const kc=c=>c.s+'|'+c.t+'|'+(c.n||'');
+$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,head=sec.querySelector('.sh');if(!head)return;
+ const b=document.createElement('button');b.className='cbtn';b.type='button';b.dataset.tip='Napište k této části pracovní komentář. Odešle se autorům a zobrazí se zde.';b.innerHTML='Komentář<span class="n"></span>';head.appendChild(b);
+ const box=document.createElement('div');box.className='cbox';box.hidden=true;box.innerHTML=`<ul class="clist"></ul><form><input id="cn_${id}" placeholder="Vaše jméno (povinné)" autocomplete="off" aria-label="Vaše jméno" required minlength="2" maxlength="60"><textarea id="ct_${id}" placeholder="Komentář k části „${NAME[id]||id}“" aria-label="Komentář" required maxlength="4000"></textarea><button class="btn pri" type="submit">Odeslat</button></form><p class="cnote">Každý podepisuje svůj komentář sám: jméno pokaždé napište. Komentáře se ukládají a zobrazují na této stránce všem, kdo mají odkaz.</p><p class="cstat" role="status" aria-live="polite"></p>`;head.after(box);
+ b.addEventListener('click',()=>{box.hidden=!box.hidden;if(!box.hidden)box.querySelector('input').focus()});
+ box.querySelector('form').addEventListener('submit',async e=>{e.preventDefault();const ni=box.querySelector('input'),ti=box.querySelector('textarea'),st=box.querySelector('.cstat'),n=ni.value.trim(),t=ti.value.trim();
+  if(n.length<2){ni.focus();return}if(!t){ti.focus();return}
+  st.className='cstat';st.textContent='Odesílám…';const ok=await send(id,n,t);
+  if(ok){ni.value='';ti.value='';st.className='cstat ok';st.textContent='Uloženo. Děkujeme, '+n+'. Další člověk může přidat svůj komentář.'}
+  else{st.className='cstat err';st.textContent='Nepodařilo se odeslat (chybí připojení?). Text zůstal v políčku, zkuste to prosím znovu.'}})});
+function render(){$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,L=CM.filter(c=>c.s===id),n=sec.querySelector('.cbtn .n'),ul=sec.querySelector('.clist');if(n)n.textContent=L.length||'';
+ if(ul)ul.innerHTML=L.length?L.map(c=>`<li><b>${esc(c.n||'Anonym')}</b> <time>${esc(new Date(c.d).toLocaleString('cs-CZ',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</time><p>${esc(c.t)}</p></li>`).join(''):'<li class="empty">Zatím žádné komentáře. Buďte první.</li>'})}
+async function load(){const seen=new Set(),all=[];const add=c=>{if(!c||!c.s||!c.t)return;const k=kc(c);if(seen.has(k))return;seen.add(k);all.push(c)};
+ try{(await (await fetch('comments.json',{cache:'no-store'})).json()).forEach(add)}catch(e){}
+ try{(await (await fetch(`https://ntfy.sh/${TV}/json?poll=1&since=all`)).text()).split('\n').forEach(l=>{if(!l.trim())return;try{const m=JSON.parse(l);if(m.event!=='message')return;const c=JSON.parse(m.message);c.d=c.d||m.time*1000;add(c)}catch(e){}})}catch(e){}
+ try{JSON.parse(localStorage.getItem('rosC')||'[]').forEach(add)}catch(e){}
+ CM=all.sort((a,b)=>a.d-b.d);render()}
+async function send(id,n,t){const c={s:id,n,t,d:Date.now()};const url=location.href.split('#')[0]+'#'+($(`[data-c="${id}"]`).id||'');
+ let ok=false;try{const r=await fetch('https://ntfy.sh/',{method:'POST',body:JSON.stringify({topic:TV,title:'Doktorát sníh – komentář ('+(NAME[id]||id)+')',message:JSON.stringify(c),click:url})});ok=r.ok}catch(e){}
+ if(!ok)return false;
+ try{const loc=JSON.parse(localStorage.getItem('rosC')||'[]');loc.push(c);localStorage.setItem('rosC',JSON.stringify(loc.slice(-200)))}catch(e){}
+ CM.push(c);render();return true}
+load();
+}
+</script>
 </body>
 </html>
