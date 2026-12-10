@@ -5,7 +5,7 @@
 <script>if(!/[?&]full\b/.test(location.search))document.documentElement.classList.add('short')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Albedo a déšť na sníh</title>
+<title>Déšť na sníh – plán doktorátu</title>
 <meta name="claude:search" content="Interaktivní plán doktorského výzkumu o albedu sněhu měřeném drony, nečistotách pohlcujících světlo a odtoku při dešti na sníh v okolí Davosu. Čtenáři otevřou tři kalkulačky (simulátor albedo → odtok, plánovač izotopových vzorků, plánovač terénní sezóny), přečtou si tři navrhované články se schématy a mohou okomentovat kteroukoli část. Vypadá jako vědecký projekt v paletě sněhově bílé a prachově okrové.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Literata:opsz,wght@7..72,600;7..72,700&display=swap" rel="stylesheet">
@@ -137,11 +137,12 @@ footer{font-size:14px;color:var(--mut)}
 @media(max-width:900px){.hero,.pgrid,.tgrid{grid-template-columns:minmax(0,1fr)}.links{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.keys{grid-template-columns:repeat(2,minmax(0,1fr))}.tools,.papers3{grid-template-columns:minmax(0,1fr)}.ideas,.asks{grid-template-columns:minmax(0,1fr)}.cbox form{grid-template-columns:minmax(0,1fr)}nav .wrap a.o{display:none}}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:600;color:var(--mut)}}
+html.nocom .cinv,html.nocom .cbtn,html.nocom .cbox,html.nocom .uact,html.nocom .uform,html.nocom .ulog{display:none!important}
 @media print{nav,.cbtn,.cbox,.cinv,.tools,.tpanel,.ftog{display:none}.fbody,#paperList article{display:block!important}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b data-tip="Pracovní verze plánu doktorského výzkumu. Ke všemu na této stránce lze napsat komentář.">Plán PhD · albedo sněhu a déšť na sníh</b><a href="#overview">Přehled</a><a href="#papers">Články</a><a href="#campaign">Plán</a><a href="#questions">Otázky</a><a href="#refs" class="o">Literatura</a><a href="#tools" class="o">Nástroje</a><a href="#people" class="o">Lidé</a><a href="#ideas" class="o">Náměty</a><a href="#uncertain" class="o">Nejisté</a><span class="lang" role="group" aria-label="Jazyk"><a href="index.html" hreflang="en" lang="en" data-tip="English version of this page">EN</a><b aria-current="true">CS</b></span></div></nav>
+<nav><div class="wrap"><b data-tip="Pracovní verze plánu doktorského výzkumu.">Plán PhD · albedo sněhu a déšť na sníh</b><a href="#overview">Přehled</a><a href="#papers">Články</a><a href="#campaign">Plán</a><a href="#questions">Otázky</a><a href="#refs" class="o">Literatura</a><a href="#tools" class="o">Nástroje</a><a href="#people" class="o">Lidé</a><a href="#ideas" class="o">Náměty</a><a href="#uncertain" class="o">Nejisté</a><span class="lang" role="group" aria-label="Jazyk"><a href="index.html" hreflang="en" lang="en" data-tip="English version of this page">EN</a><b aria-current="true">CS</b></span></div></nav>
 
 <header class="band" id="overview" data-c="overview"><div class="wrap">
  <div class="status"><b>Návrh k diskusi</b> · schůzka s Romanem Jurasem a Harshem Beriou, 10. prosince 2026</div>
@@ -149,7 +150,7 @@ footer{font-size:14px;color:var(--mut)}
  <div class="hero">
   <div>
    <p class="who" data-tip="Kdo prezentuje: doktorandka (ČZU Praha)">Mgr. Barbora Fürychová, MSc.</p>
-   <div class="sh"><h1>Od pixelů albeda k odtoku při dešti na sníh</h1></div>
+   <div class="sh"><h1>Déšť na sníh: kam voda odchází a proč</h1></div>
    <p class="lead">Když padá déšť na sníh, sněhová pokrývka ho buď pohltí, nebo ho uvolní spolu s vodou z tání, někdy až jako povodeň. Co z toho nastane, závisí na tom, jak studená a jak vlhká je pokrývka v okamžiku, kdy začne pršet. Tento stav se utváří během dnů a týdnů předtím: na jaře hlavně slunečním zářením, které povrch pohltí a o jehož množství rozhoduje albedo; uprostřed zimy spíše dlouhovlnnou a turbulentní výměnou. Albedo se na svahu mění se stářím sněhu, terénem a zastíněním lesem a ovlivňují ho nečistoty, jako je saharský prach; modely ho přesto většinou jen odhadují.</p>
    <p>Tento doktorský projekt pomocí stabilních izotopů vody sleduje, kam ve sněhové pokrývce odchází déšť, a zkoumá, jak stav sněhu před deštěm (na jaře daný hlavně albedem) rozhodne, zda se déšť zadrží, nebo odteče. Pokud bude na SLF k dispozici dron, zmapuje se navíc albedo v metrovém měřítku po celou sezónu u Davosu.</p>
    <p class="off">Oficiální téma (anglicky ve studijním plánu): Integrating high-resolution UAV albedo products into distributed hydrological models for improved simulation of rain-on-snow runoff (ČZU v Praze, Fakulta životního prostředí)</p>
@@ -316,7 +317,7 @@ footer{font-size:14px;color:var(--mut)}
 </div></section>
 
 <footer class="band" style="background:var(--panel)"><div class="wrap">
- <p>Komentáře dostávají autoři a zobrazují se na této stránce všem, kdo mají odkaz. Pracovní verze, necitovat. Obrázky označené jako „schéma“ nebo „ilustrační“ nejsou data.</p>
+ <p>Pracovní verze, necitovat. Obrázky označené jako „schéma“ nebo „ilustrační“ nejsou data.</p>
 </div></footer>
 
 <div id="tip" hidden></div>
@@ -624,9 +625,11 @@ function gloss(root){const seen=new WeakMap(),q=[];const SK='svg,button,a,label,
 
 /* ---------- comments ---------- */
 const TV='ros-albedo-f7089552aa20';
+const COMMENTS=false; /* comments switched off on 10 Dec 2026 (Franta); true turns them back on */
+document.documentElement.classList.toggle('nocom',!COMMENTS);
 const NAME={overview:'Přehled',tools:'Nástroje',paperA:'Článek A',paperB:'Článek B',paperC:'Článek C',campaign:'Plán 2027',people:'Lidé a otázky',ideas:'Fakta a náměty',refs:'Literatura',uncertain:'Nejisté',tp0:'Nástroj: albedo → odtok',tp1:'Nástroj: kolik vzorků?',tp2:'Nástroj: plánovač sezóny',questions:'Otázky pro Dr. Harshe Beriu'};
 let CM=[];const kc=c=>c.s+'|'+c.t+'|'+(c.n||'');
-$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,head=sec.querySelector('.sh');if(!head)return;
+$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,head=sec.querySelector('.sh');if(!head||!COMMENTS)return;
  const b=document.createElement('button');b.className='cbtn';b.type='button';b.dataset.tip='Napište k této části pracovní komentář. Odešle se autorům a zobrazí se zde.';b.innerHTML='<svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A2.5 2.5 0 0 1 4 13.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8 8.5h8M8 11.5h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>Přidat komentář<span class="n"></span>';head.appendChild(b);
  const box=document.createElement('div');box.className='cbox';box.hidden=true;box.innerHTML=`<ul class="clist"></ul><form><input id="cn_${id}" data-tip="Vaše jméno. Povinné: každý podepisuje svůj komentář." placeholder="Vaše jméno (povinné)" autocomplete="off" aria-label="Vaše jméno" required minlength="2" maxlength="60"><textarea id="ct_${id}" data-tip="Váš komentář k této části" placeholder="Komentář k části „${NAME[id]||id}“" aria-label="Komentář" required maxlength="4000"></textarea><button class="btn pri" type="submit" data-tip="Odeslat komentář: dostanou ho autoři a zůstane na této stránce">Odeslat</button></form><p class="cnote">Každý podepisuje svůj komentář sám: jméno pokaždé napište. Komentáře se ukládají a zobrazují na této stránce všem, kdo mají odkaz.</p><p class="cstat" role="status" aria-live="polite"></p>`;head.after(box);
  b.addEventListener('click',()=>{box.hidden=!box.hidden;if(!box.hidden)box.querySelector('input').focus()});
@@ -648,14 +651,14 @@ async function send(id,n,t){const c={s:id,n,t,d:Date.now()};const url=location.h
  if(!ok)return false;
  try{const loc=JSON.parse(localStorage.getItem('rosC')||'[]');loc.push(c);localStorage.setItem('rosC',JSON.stringify(loc.slice(-200)))}catch(e){}
  CM.push(c);render();return true}
-load();
+if(COMMENTS)load();
 
 /* ---------- a tooltip on everything (by structure, so EN and CS behave the same) ---------- */
 {const T=(el,t)=>{if(el&&t&&!el.closest('[data-tip]'))el.dataset.tip=t};
- const NAV={overview:'Přejít na přehled: celý doktorát na jednom obrázku',papers:'Přejít na tři články; článek otevřete kliknutím na dlaždici',tools:'Přejít na tři kalkulačky',campaign:'Přejít na plán: kdy, co, jak a co je potřeba',people:'Přejít na lidi a na to, na čem práce staví',ideas:'Přejít na fakta a náměty k diskusi',refs:'Přejít na seznam citované literatury',uncertain:'Přejít na tvrzení, která ještě nejsou ověřená na 100 %',questions:'Přejít na otázky pro Dr. Harshe Beriu'};
+ const NAV={overview:'Přejít na přehled: celý doktorát na jednom obrázku',papers:'Přejít na články (dva hlavní a jeden záložní); článek otevřete kliknutím na dlaždici',tools:'Přejít na tři kalkulačky',campaign:'Přejít na plán: kdy, co, jak a co je potřeba',people:'Přejít na lidi a na to, na čem práce staví',ideas:'Přejít na fakta a náměty k diskusi',refs:'Přejít na seznam citované literatury',uncertain:'Přejít na tvrzení, která ještě nejsou ověřená na 100 %',questions:'Přejít na otázky pro Dr. Harshe Beriu'};
  $$('nav .wrap>a[href^="#"]').forEach(a=>T(a,NAV[a.getAttribute('href').slice(1)]));
- T($('h1'),'Pracovní název plánu doktorátu: od albeda změřeného dronem k lepší simulaci odtoku, když prší na sníh');
- const SEC={papers:'Tři plánované články, vždy jako první autor; každý navazuje na předchozí.',tools:'Interaktivní výukové kalkulačky: posuňte posuvníky a čísla i obrázky se přepočítají.',campaign:'Kdy, co, jak a co je potřeba u každého článku a terénní sezóna 2027 na SLF v Davosu.',people:'Školitel a hostitelé a data a předchozí práce, na kterých doktorát staví.',ideas:'Ověřená fakta a otevřené náměty, o kterých stojí za to na schůzce mluvit.',refs:'Všechna citovaná díla s odkazy na originály (DOI).',uncertain:'Tvrzení, která ještě nejsou ověřená na 100 %, s tlačítky pro potvrzení, opravu nebo vyřazení.',questions:'Na co se zeptat Dr. Harshe Berii (SLF), abychom věděli, co je k dispozici a co je proveditelné.'};
+ T($('h1'),'Pracovní název plánu doktorátu: sledování deště ve sněhové pokrývce pomocí izotopů a jak stav sněhu rozhodne, zda se déšť zadrží, nebo odteče');
+ const SEC={papers:'Dva hlavní články, vždy jako první autor, a záložní návrh navazující na Článek B.',tools:'Interaktivní výukové kalkulačky: posuňte posuvníky a čísla i obrázky se přepočítají.',campaign:'Kdy, co, jak a co je potřeba u každého článku a terénní sezóna 2027 na SLF v Davosu.',people:'Školitel a hostitelé a data a předchozí práce, na kterých doktorát staví.',ideas:'Ověřená fakta a otevřené náměty, o kterých stojí za to na schůzce mluvit.',refs:'Všechna citovaná díla s odkazy na originály (DOI).',uncertain:'Tvrzení, která ještě nejsou ověřená na 100 %, s tlačítky pro potvrzení, opravu nebo vyřazení.',questions:'Na co se zeptat Dr. Harshe Berii (SLF), abychom věděli, co je k dispozici a co je proveditelné.'};
  Object.entries(SEC).forEach(([id,t])=>{const x=document.getElementById(id);if(x)T(x.querySelector('h2'),t+(x.classList.contains('fold')?' Kliknutím otevřete nebo zavřete.':''))});
  $$('.ftog').forEach(b=>T(b,b.getAttribute('aria-label')));
  const H4=['Úvod: proč je otázka důležitá a jakou mezeru v poznání článek zaplní','Výzkumné otázky (RQ), na které článek odpovídá, a hypotézy (H), které testuje','Uspořádání: kde, jak často a jakými přístroji se sbírají data','Analýza: jak se data zpracují a statisticky otestují','Očekávané výstupy: co článek přinese','Rizika a záložní plán, když něco nevyjde','Co je potřeba: vybavení, lidé, data a povolení, na kterých článek stojí'];
@@ -694,6 +697,7 @@ if(!UNC.length){const x=$('#uncertain'),l=$('nav a[href="#uncertain"]');if(x)x.h
    else{st.className='cstat err';st.textContent='Nepodařilo se odeslat (chybí připojení?). Text zůstal v políčku, zkuste to prosím znovu.'}})});
  UNC.forEach(u=>(u.at||[]).forEach((a,k)=>{const r=document.getElementById(a.sec),el=r&&r.querySelectorAll(a.tag)[a.i];if(!el)return;const b=document.createElement('a');b.className='ubadge';b.href='#u-'+u.id;b.id='um-'+u.id+'-'+k;b.textContent='?';b.dataset.tip='Neověřeno na 100 %: '+(u[UL]||u.en).claim+' Kliknutím zobrazíte proč a můžete tvrzení ověřit, opravit nebo vyřadit.';el.appendChild(b)}));
 }}
+if(!COMMENTS)renderU();
 function renderU(){UNC.forEach(u=>{const el=document.getElementById('u-'+u.id);if(!el)return;const st=uState(u.id),L=CM.filter(c=>c.s==='unc-'+u.id);el.className='ui s-'+st;const b=el.querySelector('.ust');b.className='ust s-'+st;b.textContent=UST[st];
  el.querySelector('.ulog').innerHTML=L.map(c=>`<li><b>${esc(c.n||'Anonym')}</b> <time>${esc(new Date(c.d).toLocaleString('cs-CZ',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</time> ${esc(c.t)}</li>`).join('');
  $$(`a.ubadge[id^="um-${u.id}-"]`).forEach(x=>x.className='ubadge s-'+st)})}

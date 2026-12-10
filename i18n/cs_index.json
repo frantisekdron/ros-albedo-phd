@@ -1,15 +1,15 @@
 [
  {
-  "en": "Albedo and rain-on-snow",
-  "cs": "Albedo a déšť na sníh"
+  "en": "Rain on snow – PhD plan",
+  "cs": "Déšť na sníh – plán doktorátu"
  },
  {
   "en": "Interactive PhD research plan on snow albedo measured by drones, light-absorbing impurities and rain-on-snow runoff around Davos. Readers open three calculators (albedo-to-runoff simulator, isotope sample planner, field-season planner), read three proposed papers with diagrams, and leave a comment on any section. Looks like a scientific proposal with a snow-white and dust-ochre palette.",
   "cs": "Interaktivní plán doktorského výzkumu o albedu sněhu měřeném drony, nečistotách pohlcujících světlo a odtoku při dešti na sníh v okolí Davosu. Čtenáři otevřou tři kalkulačky (simulátor albedo → odtok, plánovač izotopových vzorků, plánovač terénní sezóny), přečtou si tři navrhované články se schématy a mohou okomentovat kteroukoli část. Vypadá jako vědecký projekt v paletě sněhově bílé a prachově okrové."
  },
  {
-  "en": "Working draft of the PhD research plan. Everything on this page can be commented on.",
-  "cs": "Pracovní verze plánu doktorského výzkumu. Ke všemu na této stránce lze napsat komentář."
+  "en": "Working draft of the PhD research plan.",
+  "cs": "Pracovní verze plánu doktorského výzkumu."
  },
  {
   "en": "PhD plan · snow albedo &amp; rain-on-snow",
@@ -48,8 +48,8 @@
   "cs": "schůzka s Romanem Jurasem a Harshem Beriou, 10. prosince 2026"
  },
  {
-  "en": "From albedo pixels to rain-on-snow runoff",
-  "cs": "Od pixelů albeda k odtoku při dešti na sníh"
+  "en": "Rain on snow: where the water goes, and why",
+  "cs": "Déšť na sníh: kam voda odchází a proč"
  },
  {
   "en": "When rain falls on snow, the snowpack either soaks it up or releases it together with meltwater, sometimes as a flood. Which of the two happens depends on how cold and how wet the snowpack is when the rain starts. That state is built over the days and weeks before: in spring largely by the sunlight the surface absorbs, which is set by albedo; in mid-winter more by longwave and turbulent exchange. Albedo changes across a slope with snow age, terrain, forest shade and impurities such as Saharan dust, yet models mostly estimate it.",
@@ -446,8 +446,8 @@
   "cs": "Všechny DOI ověřeny v Crossref nebo DataCite. Preprinty jsou označeny."
  },
  {
-  "en": "Comments go to the authors and appear on this page for everyone with the link. Working draft, not for citation. Figures marked “schematic” or “illustrative” are not data.",
-  "cs": "Komentáře dostávají autoři a zobrazují se na této stránce všem, kdo mají odkaz. Pracovní verze, necitovat. Obrázky označené jako „schéma“ nebo „ilustrační“ nejsou data."
+  "en": "Working draft, not for citation. Figures marked “schematic” or “illustrative” are not data.",
+  "cs": "Pracovní verze, necitovat. Obrázky označené jako „schéma“ nebo „ilustrační“ nejsou data."
  },
  {
   "en": "Sunlight in the days before the storm. In spring it is usually the largest energy input on clear days.",
@@ -1320,8 +1320,8 @@
   "cs": "Přejít na přehled: celý doktorát na jednom obrázku"
  },
  {
-  "en": "Jump to the three papers; click a tile to open one",
-  "cs": "Přejít na tři články; článek otevřete kliknutím na dlaždici"
+  "en": "Jump to the papers (two core papers and a backup); click a tile to open one",
+  "cs": "Přejít na články (dva hlavní a jeden záložní); článek otevřete kliknutím na dlaždici"
  },
  {
   "en": "Jump to the three calculators",
@@ -1348,12 +1348,12 @@
   "cs": "Přejít na tvrzení, která ještě nejsou ověřená na 100 %"
  },
  {
-  "en": "Working title of the PhD plan: from albedo measured by drone to better simulations of runoff when rain falls on snow",
-  "cs": "Pracovní název plánu doktorátu: od albeda změřeného dronem k lepší simulaci odtoku, když prší na sníh"
+  "en": "Working title of the PhD plan: following rain through the snowpack with isotopes, and how the state of the snow decides whether it is held back or runs off",
+  "cs": "Pracovní název plánu doktorátu: sledování deště ve sněhové pokrývce pomocí izotopů a jak stav sněhu rozhodne, zda se déšť zadrží, nebo odteče"
  },
  {
-  "en": "The three planned first-author papers; each builds on the one before.",
-  "cs": "Tři plánované články, vždy jako první autor; každý navazuje na předchozí."
+  "en": "Two core first-author papers and a backup proposal that builds on Paper B.",
+  "cs": "Dva hlavní články, vždy jako první autor, a záložní návrh navazující na Článek B."
  },
  {
   "en": "Interactive teaching calculators: move the sliders and the numbers and drawings update.",
