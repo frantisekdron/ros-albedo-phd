@@ -28,10 +28,6 @@
   "cs": ">Články</a>"
  },
  {
-  "en": ">Campaign</a>",
-  "cs": ">Kampaň</a>"
- },
- {
   "en": ">People</a>",
   "cs": ">Lidé</a>"
  },
@@ -60,10 +56,6 @@
   "cs": "Když padá déšť na sníh, sněhová pokrývka ho buď pohltí, nebo ho uvolní spolu s vodou z tání, někdy až jako povodeň. Co z toho nastane, závisí na tom, jak studená a jak vlhká je pokrývka v okamžiku, kdy začne pršet. Tento stav se utváří během dnů a týdnů předtím: na jaře hlavně slunečním zářením, které povrch pohltí a o jehož množství rozhoduje albedo; uprostřed zimy spíše dlouhovlnnou a turbulentní výměnou. Albedo se na svahu mění se stářím sněhu, terénem a zastíněním lesem a ovlivňují ho nečistoty, jako je saharský prach; modely ho přesto většinou jen odhadují."
  },
  {
-  "en": "This PhD maps albedo with drones at metre scale through one full season near Davos, traces where rain goes with stable water isotopes, and tests whether better albedo gives better rain-on-snow runoff simulations.",
-  "cs": "Tento doktorský projekt mapuje albedo drony v metrovém měřítku po celou jednu sezónu u Davosu, pomocí stabilních izotopů vody sleduje, kam déšť odchází, a testuje, zda lepší albedo vede k lepším simulacím odtoku při dešti na sníh."
- },
- {
   "en": "Official topic: Integrating high-resolution UAV albedo products into distributed hydrological models for improved simulation of rain-on-snow runoff (ČZU Prague, Faculty of Environmental Sciences)",
   "cs": "Oficiální téma (anglicky ve studijním plánu): Integrating high-resolution UAV albedo products into distributed hydrological models for improved simulation of rain-on-snow runoff (ČZU v Praze, Fakulta životního prostředí)"
  },
@@ -80,16 +72,16 @@
   "cs": "terénní sezóna, SLF Davos"
  },
  {
-  "en": "A measure paper, a process paper and a model paper. Each feeds the next.",
-  "cs": "Článek o měření, článek o procesech a modelový článek. Každý dodává vstupy dalšímu."
+  "en": "Two core papers: albedo measured by drone (needs a drone) and rain followed with isotopes. The model paper is a backup proposal.",
+  "cs": "Dva hlavní články: albedo měřené dronem (potřebuje dron) a déšť sledovaný pomocí izotopů. Modelový článek je záložní návrh."
  },
  {
-  "en": ">3 papers<",
-  "cs": ">3 články<"
+  "en": ">2 + 1 papers<",
+  "cs": ">2 + 1 články<"
  },
  {
-  "en": "first-author, linked",
-  "cs": "jako první autor, provázané"
+  "en": "two core, one backup",
+  "cs": "dva hlavní, jeden záložní"
  },
  {
   "en": "Supervisor at ČZU and proposed host scientist at SLF. Roles to be agreed today.",
@@ -108,8 +100,8 @@
   "cs": "Příčinný řetězec od slunečního záření a albeda k odtoku při dešti na sníh"
  },
  {
-  "en": "Paper A measures albedo with drones every week and after events, and explains what makes it vary.",
-  "cs": "Článek A měří albedo drony každý týden a po událostech a vysvětluje, čím je dána jeho proměnlivost."
+  "en": "Proposal, needs a drone at SLF. Paper A measures albedo with drones every week and after events, and explains what makes it vary.",
+  "cs": "Návrh, potřebuje dron na SLF. Článek A měří albedo drony každý týden a po událostech a vysvětluje, čím je dána jeho proměnlivost."
  },
  {
   "en": "Paper A · Measure",
@@ -132,16 +124,16 @@
   "cs": "Co dělá déšť se ztmavlým sněhem – a naopak"
  },
  {
-  "en": "Paper C puts the measured albedo into a distributed snow-hydrological model of the Dischma catchment and checks it against discharge and isotopes.",
-  "cs": "Článek C vloží změřené albedo do distribuovaného sněhově-hydrologického modelu povodí Dischma a ověří ho proti průtoku a izotopům."
+  "en": "Backup proposal, builds on Paper B. Paper C puts the measured albedo into a distributed snow-hydrological model of the Dischma catchment and checks it against discharge and isotopes.",
+  "cs": "Záložní návrh, navazuje na Článek B. Článek C vloží změřené albedo do distribuovaného sněhově-hydrologického modelu povodí Dischma a ověří ho proti průtoku a izotopům."
  },
  {
-  "en": "Paper C · Model",
-  "cs": "Článek C · Model"
+  "en": "Paper C · Backup",
+  "cs": "Článek C · Záloha"
  },
  {
   "en": "Does real albedo improve runoff simulations?",
-  "cs": "Zlepší skutečné albedo simulace odtoku?"
+  "cs": "Zlepší se simulace odtoku díky skutečnému albedu?"
  },
  {
   "en": "Tools we will use",
@@ -260,12 +252,12 @@
   "cs": ">zadešťovací experiment<"
  },
  {
-  "en": "Three papers, one chain",
-  "cs": "Tři články, jeden řetězec"
+  "en": "Two papers and a backup",
+  "cs": "Dva články a jeden záložní"
  },
  {
-  "en": "Paper A measures the surface, Paper B follows the rain through it, Paper C asks whether a model gets the runoff right once it knows both. Every gap below was searched for (not systematically) on 10 December 2026; a negative search is flagged as such.",
-  "cs": "Článek A měří povrch, Článek B sleduje déšť, který jím prochází, Článek C se ptá, zda model spočítá odtok správně, když zná obojí. Každá níže uvedená mezera byla ověřena vyhledáváním (nesystematickým) 10. prosince 2026; negativní výsledek hledání je takto označen."
+  "en": "Paper A measures the snow surface (a proposal that needs a drone), Paper B follows the rain through the snowpack with isotopes. Paper C, a model study, is a backup proposal that builds on Paper B.",
+  "cs": "Článek A měří povrch sněhu (návrh, který potřebuje dron), Článek B sleduje pomocí izotopů déšť, který prochází sněhovou pokrývkou. Článek C, modelová studie, je záložní návrh navazující na Článek B."
  },
  {
   "en": "What flows between the papers",
@@ -300,20 +292,18 @@
   "cs": "Kde má albedo na odtok největší vliv, z čehož plyne, kde a kdy měřit v dalších letech (česká pohoří nebo lokality CryoSCOPE ve Finsku a v Himálaji)."
  },
  {
-  "en": "Field campaign 2027: routine plus events",
-  "cs": "Terénní kampaň 2027: rutina plus události"
- },
- {
   "en": "Manual sampling throughout, so the plan does not depend on a lysimeter. Plots in the lower Dischma valley make rain-on-snow in January–April more likely than at Weissfluhjoch; Weissfluhjoch serves as the high reference station.",
   "cs": "Po celou dobu ruční odběr vzorků, takže plán nezávisí na lyzimetru. Na plochách v dolní části údolí Dischma je déšť na sníh v lednu–dubnu pravděpodobnější než na stanici Weissfluhjoch; Weissfluhjoch slouží jako vysoko položená referenční stanice."
  },
  {
   "en": ">When<",
-  "cs": ">Kdy<"
+  "cs": ">Kdy<",
+  "all": true
  },
  {
   "en": ">What<",
-  "cs": ">Co<"
+  "cs": ">Co<",
+  "all": true
  },
  {
   "en": ">Measurements<",
@@ -404,8 +394,8 @@
   "cs": "přenosný simulátor deště, voda značená δ²H na izolovaných blocích 1 m², čistý vs. ztmavlý sníh, výtok každých 5–15 min, na závěr barvivo"
  },
  {
-  "en": "Sample numbers for each choice are in the Season planner above. Safety: field days follow SLF avalanche rules; flights stay within the EU drone rules that Switzerland applies since 1 January 2023 (open category without FOCA authorisation; beyond-visual-line-of-sight needs the specific category).",
-  "cs": "Počty vzorků pro jednotlivé volby uvádí plánovač sezóny výše. Bezpečnost: terénní dny se řídí lavinovými pravidly SLF; lety dodržují pravidla EU pro drony, která Švýcarsko uplatňuje od 1. ledna 2023 (otevřená kategorie bez povolení FOCA; lety mimo dohled pilota (BVLOS) vyžadují specifickou kategorii)."
+  "en": "Safety: field days follow SLF avalanche rules; flights stay within the EU drone rules that Switzerland applies since 1 January 2023 (open category without FOCA authorisation; beyond-visual-line-of-sight needs the specific category).",
+  "cs": "Bezpečnost: terénní dny se řídí lavinovými pravidly SLF; lety dodržují pravidla EU pro drony, která Švýcarsko uplatňuje od 1. ledna 2023 (otevřená kategorie bez povolení FOCA; lety mimo dohled pilota (BVLOS) vyžadují specifickou kategorii)."
  },
  {
   "en": "Who and what this builds on",
@@ -432,32 +422,12 @@
   "cs": "Profily albeda z dronu nad členitým terénem u Davosu (Mödl et al. 2026, Snow Processes). Výška sněhu z UAV u Davosu (Bühler et al. 2016). Otevřená datová sada Dischma 2016–2023 s meteorologickými vstupy, průtokem a sněhem (Magnusson et al. 2025). Weissfluhjoch 2 536 m se záznamy od roku 1936. Skupina Snow Hydrology (T. Jonas): odtok při dešti na sníh v modelu SNOWPACK."
  },
  {
-  "en": "Questions for today",
-  "cs": "Otázky na dnešek"
- },
- {
   "en": "Which plots can I access and fly (Dischma, Weissfluhjoch), and who holds the permits?",
   "cs": "Na které plochy mám přístup a kde smím létat (Dischma, Weissfluhjoch) a kdo má povolení?"
  },
  {
-  "en": "Is there SLF drone and albedometer equipment, or do we bring our own?",
-  "cs": "Má SLF k dispozici dron a albedometr, nebo přivezeme vlastní vybavení?"
- },
- {
   "en": "Isotope analyses: ČVUT LWIA in Prague or the WSL lab, and at what cost per sample?",
   "cs": "Izotopové analýzy: ČVUT LWIA v Praze, nebo laboratoř WSL, a za jakou cenu za vzorek?"
- },
- {
-  "en": "Impurity analyses: gravimetric dust only, or also black carbon, and where?",
-  "cs": "Analýzy nečistot: jen gravimetricky prach, nebo také černý uhlík, a kde?"
- },
- {
-  "en": "Model for Paper C: Alpine3D, FSM2 or the set-up behind the Dischma dataset?",
-  "cs": "Model pro Článek C: Alpine3D, FSM2, nebo konfigurace, ze které vychází datová sada Dischma?"
- },
- {
-  "en": "Co-supervision, co-authorship and data sharing between ČZU and SLF.",
-  "cs": "Spoluškolitelství, spoluautorství a sdílení dat mezi ČZU a SLF."
  },
  {
   "en": "Facts and ideas to consider",
@@ -1271,8 +1241,8 @@
   "cs": "'Článek C'"
  },
  {
-  "en": "'Field campaign'",
-  "cs": "'Terénní kampaň'"
+  "en": "'Plan 2027'",
+  "cs": "'Plán 2027'"
  },
  {
   "en": "'People and questions'",
@@ -1362,8 +1332,8 @@
   "cs": "Přejít na tři kalkulačky"
  },
  {
-  "en": "Jump to the field-season plan, January–May 2027",
-  "cs": "Přejít na plán terénní sezóny, leden–květen 2027"
+  "en": "Jump to the plan: when, what, how and what is needed",
+  "cs": "Přejít na plán: kdy, co, jak a co je potřeba"
  },
  {
   "en": "Jump to who is involved and what the work builds on",
@@ -1394,8 +1364,8 @@
   "cs": "Interaktivní výukové kalkulačky: posuňte posuvníky a čísla i obrázky se přepočítají."
  },
  {
-  "en": "What is measured, when and where during the 2027 field season at SLF Davos.",
-  "cs": "Co, kdy a kde se měří během terénní sezóny 2027 na SLF v Davosu."
+  "en": "When, what, how and what is needed for each paper, and the 2027 field season at SLF Davos.",
+  "cs": "Kdy, co, jak a co je potřeba u každého článku a terénní sezóna 2027 na SLF v Davosu."
  },
  {
   "en": "The supervisors and hosts, and the data and earlier work this PhD builds on.",
@@ -1531,8 +1501,8 @@
   "cs": ">Nejisté</a>"
  },
  {
-  "en": "uncertain:'Uncertain',tp0:'Tool: albedo → runoff',tp1:'Tool: how many samples?',tp2:'Tool: season planner'",
-  "cs": "uncertain:'Nejisté',tp0:'Nástroj: albedo → odtok',tp1:'Nástroj: kolik vzorků?',tp2:'Nástroj: plánovač sezóny'"
+  "en": "uncertain:'Uncertain',tp0:'Tool: albedo → runoff',tp1:'Tool: how many samples?',tp2:'Tool: season planner',questions:'Questions for Harsh'",
+  "cs": "uncertain:'Nejisté',tp0:'Nástroj: albedo → odtok',tp1:'Nástroj: kolik vzorků?',tp2:'Nástroj: plánovač sezóny',questions:'Otázky pro Harshe'"
  },
  {
   "en": "Uncertain: not yet 100 % verified",
@@ -1641,5 +1611,143 @@
  {
   "en": "Open questions to settle at the meeting",
   "cs": "Otevřené otázky k vyřešení na schůzce"
+ },
+ {
+  "en": "<a href=\"#campaign\">Plan</a>",
+  "cs": "<a href=\"#campaign\">Plán</a>"
+ },
+ {
+  "en": "<a href=\"#questions\">Questions</a>",
+  "cs": "<a href=\"#questions\">Otázky</a>"
+ },
+ {
+  "en": "Who presents: the PhD student (ČZU Prague)",
+  "cs": "Kdo prezentuje: doktorandka (ČZU Praha)"
+ },
+ {
+  "en": "This PhD follows where rain goes in the snowpack with stable water isotopes, and asks how the state of the snow before the rain (in spring set largely by albedo) decides whether the rain is held back or runs off. If a drone is available at SLF, albedo is also mapped at metre scale through the season near Davos.",
+  "cs": "Tento doktorský projekt pomocí stabilních izotopů vody sleduje, kam ve sněhové pokrývce odchází déšť, a zkoumá, jak stav sněhu před deštěm (na jaře daný hlavně albedem) rozhodne, zda se déšť zadrží, nebo odteče. Pokud bude na SLF k dispozici dron, zmapuje se navíc albedo v metrovém měřítku po celou sezónu u Davosu."
+ },
+ {
+  "en": "Plan at a glance: when, what, how and what is needed",
+  "cs": "Plán v kostce: kdy, co, jak a co je potřeba"
+ },
+ {
+  "en": "One field season at SLF Davos, January–May 2027. Presenting the papers today should show what is feasible.",
+  "cs": "Jedna terénní sezóna na SLF v Davosu, leden–květen 2027. Představení článků dnes ukáže, co je proveditelné."
+ },
+ {
+  "en": "Paper A in brief. Depends on a drone and a pilot at SLF.",
+  "cs": "Článek A v kostce. Závisí na dronu a pilotovi na SLF."
+ },
+ {
+  "en": "<b>A</b>Measure<small>proposal</small>",
+  "cs": "<b>A</b>Měření<small>návrh</small>"
+ },
+ {
+  "en": "Weekly flight on a clear day, plus flights after snowfall or dust.",
+  "cs": "Jednou týdně let za jasného dne, navíc lety po sněžení nebo spadu prachu."
+ },
+ {
+  "en": "Albedo maps of two plots through the whole season.",
+  "cs": "Mapy albeda dvou ploch po celou sezónu."
+ },
+ {
+  "en": "Drone with an albedometer; surface samples at 10–15 GNSS points; weekly snow pit.",
+  "cs": "Dron s albedometrem; povrchové vzorky v 10–15 bodech GNSS; jednou týdně sněhový profil."
+ },
+ {
+  "en": "Drone and pilot, access to the plots, ground albedometer.",
+  "cs": "Dron a pilot, přístup na plochy, albedometr na zemi."
+ },
+ {
+  "en": "Paper B in brief: the core of the plan, built on isotopes.",
+  "cs": "Článek B v kostce: jádro plánu, postavené na izotopech."
+ },
+ {
+  "en": "<b>B</b>Process<small>core</small>",
+  "cs": "<b>B</b>Procesy<small>jádro</small>"
+ },
+ {
+  "en": "6–10 sprinkling days across the season, plus every rain-on-snow event (forecast ≥ 10 mm).",
+  "cs": "6–10 zadešťovacích dní během sezóny a navíc každá událost deště na sníh (předpověď ≥ 10 mm)."
+ },
+ {
+  "en": "How much rain the snow holds or releases, on clean and darkened snow.",
+  "cs": "Kolik deště sníh zadrží a kolik pustí, na čistém i ztmaveném sněhu."
+ },
+ {
+  "en": "Rain simulator with δ²H-labelled water on 1 m² blocks; rain, outflow and stream samples for isotopes.",
+  "cs": "Simulátor deště s vodou značenou δ²H na blocích 1 m²; vzorky deště, výtoku a toku na izotopy."
+ },
+ {
+  "en": "Rain simulator (ČZU), isotope lab, a place for the experiments.",
+  "cs": "Simulátor deště (ČZU), izotopová laboratoř, místo pro pokusy."
+ },
+ {
+  "en": "Paper C in brief: a backup proposal that needs the data of Paper B.",
+  "cs": "Článek C v kostce: záložní návrh, který potřebuje data z Článku B."
+ },
+ {
+  "en": "<b>C</b>Model<small>backup</small>",
+  "cs": "<b>C</b>Model<small>záloha</small>"
+ },
+ {
+  "en": "After A and B, 2028–2029.",
+  "cs": "Po článcích A a B, 2028–2029."
+ },
+ {
+  "en": "Does measured albedo improve runoff simulations of the Dischma?",
+  "cs": "Zlepší se simulace odtoku v povodí Dischma díky měřenému albedu?"
+ },
+ {
+  "en": "Albedo into a distributed snow model, checked against discharge and isotopes.",
+  "cs": "Albedo vložené do distribuovaného modelu sněhu, ověřené průtokem a izotopy."
+ },
+ {
+  "en": "Data from Paper B and a running model at SLF.",
+  "cs": "Data z Článku B a funkční model na SLF."
+ },
+ {
+  "en": "<h3>Field season: routine plus events</h3>",
+  "cs": "<h3>Terénní sezóna: rutina plus události</h3>"
+ },
+ {
+  "en": "<dt>How</dt>",
+  "cs": "<dt>Jak</dt>",
+  "all": true
+ },
+ {
+  "en": "<dt>Needed</dt>",
+  "cs": "<dt>Potřeba</dt>",
+  "all": true
+ },
+ {
+  "en": "Questions for Harsh</h2>",
+  "cs": "Otázky pro Harshe</h2>"
+ },
+ {
+  "en": "To know what is available and feasible in 2027.",
+  "cs": "Abychom věděli, co je v roce 2027 k dispozici a co je proveditelné."
+ },
+ {
+  "en": "Drone: is there an SLF drone with an albedometer that I could use, and a pilot? Or should I prepare in the Czech Republic, for example with an EU drone pilot certificate?",
+  "cs": "Dron: má SLF dron s albedometrem, který bych mohla používat, a pilota? Nebo se mám připravit v Česku, například udělat si průkaz pilota dronu podle pravidel EU?"
+ },
+ {
+  "en": "Saharan dust: does SLF sample dust events, and would it be of interest how dust changes what rain does in the snowpack? The darkening of snow by dust is well studied; the combination with rain, to our knowledge, much less.",
+  "cs": "Saharský prach: odebírá SLF vzorky při prachových událostech a zajímalo by je, jak prach mění to, co déšť ve sněhové pokrývce udělá? Ztmavení sněhu prachem je dobře prozkoumané, kombinace s deštěm podle našich znalostí mnohem méně."
+ },
+ {
+  "en": "questions:'Jump to the questions for Harsh'",
+  "cs": "questions:'Přejít na otázky pro Harshe'"
+ },
+ {
+  "en": "questions:'What to ask Harsh, so that we know what is available and feasible.'",
+  "cs": "questions:'Na co se zeptat Harshe, abychom věděli, co je k dispozici a co je proveditelné.'"
+ },
+ {
+  "en": "What is needed: equipment, people, data and permissions the paper relies on",
+  "cs": "Co je potřeba: vybavení, lidé, data a povolení, na kterých článek stojí"
  }
 ]

@@ -60,7 +60,9 @@ $('#refList').innerHTML=REF.map(r=>`<li id="r-${r[0]}">${esc(r[2])}${r[3]?` <a h
 
 /* ---------- papers ---------- */
 const ART=[
-{id:'paperA',tag:'Paper A · Measure · Davos, January–May 2027',
+{id:'paperA',
+ need:['<b>Drone</b> with an upward and downward pyranometer pair (albedometer), ideally also a multispectral camera.','<b>Pilot:</b> an SLF pilot, or an EU drone pilot certificate that I obtain in the Czech Republic before the season.','<b>Access and permits</b> for two plots in the lower Dischma valley.','<b>Ground equipment:</b> a fixed albedometer per plot, GNSS, snow-pit kit and sample bottles.'],tag:'Paper A · Measure · proposal, needs a drone · Davos, January–May 2027',
+ note:'Proposal: this paper assumes that a drone with an albedometer, and a pilot, are available at SLF. That is one of the questions for Harsh.',
  t:'Metre-scale UAV albedo of seasonal Alpine snow from mid-winter to melt-out: variability, drivers and the imprint of light-absorbing impurities',
  q:'How much does snow albedo vary across one slope over one season, and what makes it vary?',
  chips:['target: The Cryosphere or Remote Sensing of Environment','data: 2027 season','draft: autumn 2027'],
@@ -76,7 +78,8 @@ const ART=[
  out:'Fig. 1 albedo maps through the season. Fig. 2 length scale of albedo against date. Fig. 3 variance explained by each driver. An open dataset of albedo, snow depth and surface samples.',
  risk:'Lost flight days (wind, cloud): event flights take priority and the cadence is relaxed. Low January sun (about 22° at noon): flights only above about 20° solar elevation, shaded valley floor and north slopes flagged. Tilt errors on steep slopes: IMU tilt correction and slopes below about 30°. If an albedometer drone is not available, multispectral maps calibrated with ground albedometer transects.',
  fig:'A',cap:'Schematic. (a) Drone with pyranometer pair over a slope; the albedo raster darkens at the forest edge and on a dusty, sun-exposed patch. (b) An illustrative season, not data. Snowfall resets albedo, dust and rain lower it, spatial spread widens in spring.'},
-{id:'paperB',tag:'Paper B · Process · natural events and labelled sprinkling experiments',
+{id:'paperB',
+ need:['<b>Rain simulator</b> (portable, ČZU) and deuterium-labelled water.','<b>Isotope analyses</b> of rain, outflow and stream samples (δ¹⁸O, δ²H): ČVUT LWIA in Prague or the WSL lab.','<b>Place and permission</b> for sprinkling experiments on undisturbed snow near Davos.','<b>Sampling material:</b> sealed bottles for water samples and local mineral dust for the darkened blocks.'],tag:'Paper B · Process · natural events and labelled sprinkling experiments',
  t:'Rain on darkened snow: how antecedent albedo and impurities control the retention, release and isotopic signature of rain in an Alpine snowpack',
  q:'Does a darker snow surface in the days before a storm change what the snowpack does with the rain, and does the rain clean the surface?',
  chips:['target: Hydrology and Earth System Sciences or Water Resources Research','data: 2027 (+ 2028 Czech site)','draft: 2028'],
@@ -91,7 +94,9 @@ const ART=[
  out:'Fig. 1 event-water share against antecedent absorbed energy. Fig. 2 impurity profiles before and after rain. Fig. 3 albedo change per event. A tested relationship that Paper C can put into a model.',
  risk:'Rain-on-snow with large snowpack runoff is commoner in autumn and late spring, and winter snowpacks usually keep part of the rain [[wurT]]: lower plots, and the experiments guarantee data whatever the weather. A lysimeter may not be available: isolated blocks with collection pans and stream sampling replace it.',
  fig:'B',cap:'Schematic. (a) Two isolated snow blocks under the rain simulator receive the same deuterium-labelled rain. Shown is one of two competing hypotheses (H1a): the darkened, wetter block releases more rain, sooner. Under H1b the cold block could pass rain faster along preferential paths. (b) Illustrative breakthrough curves, not data.'},
-{id:'paperC',tag:'Paper C · Model · Dischma catchment',
+{id:'paperC',
+ need:['<b>Data and results of Paper B</b>, and the albedo of Paper A if it runs.','<b>A running catchment model</b> at SLF (e.g. Alpine3D or FSM2) and help to set it up.','<b>Open Dischma data 2016–2023</b> (forcing, discharge, snow) [[mag25]].'],tag:'Paper C · Backup proposal · Model · Dischma catchment',
+ note:'Backup proposal: it builds on the data and results of Paper B and needs a running catchment model, so it is the least certain part of the plan.',
  t:'Does high-resolution albedo improve rain-on-snow runoff simulations? UAV-informed albedo in a distributed snow-hydrological model, validated with isotopes',
  q:'If a model knows the real albedo, does it predict rain-on-snow runoff better, and for the right reasons?',
  chips:['target: Hydrology and Earth System Sciences, Water Resources Research or Geoscientific Model Development','data: Dischma 2016–2023 + 2027','draft: 2028–2029'],
@@ -109,7 +114,7 @@ const ART=[
 
 $('#paperList').innerHTML=ART.map(a=>`<article class="paper" id="${a.id}" data-c="${a.id}">
  <div class="sh"><div><div class="ptag">${a.tag}</div><h3 style="margin-top:6px">${esc(a.t)}</h3></div></div>
- <p class="pq">${esc(a.q)}</p><div class="chips">${a.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div>
+ <p class="pq">${esc(a.q)}</p><div class="chips">${a.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div>${a.note?`<p class="pnote">${cite(a.note)}</p>`:''}
  <div class="pgrid"><div>
   <div class="blk"><h4>Why it matters and what is missing</h4><p>${cite(a.why)}</p></div>
   <div class="blk"><h4>Questions and hypotheses</h4><ul>${a.rq.map(x=>`<li>${cite(x)}</li>`).join('')}</ul></div>
@@ -119,6 +124,7 @@ $('#paperList').innerHTML=ART.map(a=>`<article class="paper" id="${a.id}" data-c
   <div class="blk"><h4>Analysis</h4><p>${cite(a.analysis)}</p></div>
   <div class="blk"><h4>Expected outputs</h4><p>${cite(a.out)}</p></div>
   <div class="blk"><h4>Risks and fallback</h4><p>${cite(a.risk)}</p></div>
+  ${a.need?`<div class="blk need"><h4>What is needed</h4><ul>${a.need.map(x=>`<li>${cite(x)}</li>`).join('')}</ul></div>`:''}
  </div></div></article>`).join('');
 
 /* ---------- figures (schematic and illustrative; colours only from the CSS variables in index.html) ---------- */

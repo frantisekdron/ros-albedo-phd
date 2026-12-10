@@ -1,7 +1,7 @@
 [
  {
-  "en": "Paper A · Measure · Davos, January–May 2027",
-  "cs": "Článek A · Měření · Davos, leden–květen 2027"
+  "en": "Paper A · Measure · proposal, needs a drone · Davos, January–May 2027",
+  "cs": "Článek A · Měření · návrh, potřebuje dron · Davos, leden–květen 2027"
  },
  {
   "en": "Metre-scale UAV albedo of seasonal Alpine snow from mid-winter to melt-out: variability, drivers and the imprint of light-absorbing impurities",
@@ -140,12 +140,12 @@
   "cs": "Schéma. (a) Dva izolované sněhové bloky pod simulátorem deště dostávají stejný déšť značený deuteriem. Znázorněna je jedna ze dvou konkurenčních hypotéz (H1a): ztmavlý, vlhčí blok uvolní více deště a dříve. Podle H1b by studený blok mohl propouštět déšť rychleji preferenčními cestami. (b) Ilustrační průnikové křivky, nejde o data."
  },
  {
-  "en": "Paper C · Model · Dischma catchment",
-  "cs": "Článek C · Model · povodí Dischma"
+  "en": "Paper C · Backup proposal · Model · Dischma catchment",
+  "cs": "Článek C · Záložní návrh · Model · povodí Dischma"
  },
  {
   "en": "Does high-resolution albedo improve rain-on-snow runoff simulations? UAV-informed albedo in a distributed snow-hydrological model, validated with isotopes",
-  "cs": "Zlepší albedo ve vysokém rozlišení simulace odtoku při dešti na sníh? Albedo z měření UAV v distribuovaném sněhově-hydrologickém modelu ověřeném pomocí izotopů"
+  "cs": "Zlepší se simulace odtoku při dešti na sníh díky albedu ve vysokém rozlišení? Albedo z měření UAV v distribuovaném sněhově-hydrologickém modelu ověřeném pomocí izotopů"
  },
  {
   "en": "If a model knows the real albedo, does it predict rain-on-snow runoff better, and for the right reasons?",
@@ -697,5 +697,61 @@
  {
   "en": "Dashed line: the isotope estimate, the benchmark for the model runs.",
   "cs": "Čárkovaná čára: odhad z izotopů, měřítko pro modelové běhy."
+ },
+ {
+  "en": "Proposal: this paper assumes that a drone with an albedometer, and a pilot, are available at SLF. That is one of the questions for Harsh.",
+  "cs": "Návrh: článek počítá s tím, že na SLF bude k dispozici dron s albedometrem a pilot. To je jedna z otázek pro Harshe."
+ },
+ {
+  "en": "Backup proposal: it builds on the data and results of Paper B and needs a running catchment model, so it is the least certain part of the plan.",
+  "cs": "Záložní návrh: staví na datech a výsledcích Článku B a potřebuje funkční model povodí, proto je to nejistější část plánu."
+ },
+ {
+  "en": "<b>Drone</b> with an upward and downward pyranometer pair (albedometer), ideally also a multispectral camera.",
+  "cs": "<b>Dron</b> s dvojicí pyranometrů nahoru a dolů (albedometr), ideálně i s multispektrální kamerou."
+ },
+ {
+  "en": "<b>Pilot:</b> an SLF pilot, or an EU drone pilot certificate that I obtain in the Czech Republic before the season.",
+  "cs": "<b>Pilot:</b> pilot ze SLF, nebo vlastní průkaz pilota dronu podle pravidel EU, který si udělám v Česku před sezónou."
+ },
+ {
+  "en": "<b>Access and permits</b> for two plots in the lower Dischma valley.",
+  "cs": "<b>Přístup a povolení</b> pro dvě plochy v dolní části údolí Dischma."
+ },
+ {
+  "en": "<b>Ground equipment:</b> a fixed albedometer per plot, GNSS, snow-pit kit and sample bottles.",
+  "cs": "<b>Vybavení na zemi:</b> pevný albedometr na každé ploše, GNSS, výbava pro sněhový profil a lahvičky na vzorky."
+ },
+ {
+  "en": "<b>Rain simulator</b> (portable, ČZU) and deuterium-labelled water.",
+  "cs": "<b>Simulátor deště</b> (přenosný, ČZU) a voda značená deuteriem."
+ },
+ {
+  "en": "<b>Isotope analyses</b> of rain, outflow and stream samples (δ¹⁸O, δ²H): ČVUT LWIA in Prague or the WSL lab.",
+  "cs": "<b>Izotopové analýzy</b> vzorků deště, výtoku a toku (δ¹⁸O, δ²H): ČVUT LWIA v Praze nebo laboratoř WSL."
+ },
+ {
+  "en": "<b>Place and permission</b> for sprinkling experiments on undisturbed snow near Davos.",
+  "cs": "<b>Místo a souhlas</b> pro zadešťovací pokusy na neporušeném sněhu u Davosu."
+ },
+ {
+  "en": "<b>Sampling material:</b> sealed bottles for water samples and local mineral dust for the darkened blocks.",
+  "cs": "<b>Materiál na odběry:</b> těsné lahvičky na vzorky vody a místní minerální prach pro ztmavené bloky."
+ },
+ {
+  "en": "<b>Data and results of Paper B</b>, and the albedo of Paper A if it runs.",
+  "cs": "<b>Data a výsledky Článku B</b> a albedo z Článku A, pokud proběhne."
+ },
+ {
+  "en": "<b>A running catchment model</b> at SLF (e.g. Alpine3D or FSM2) and help to set it up.",
+  "cs": "<b>Funkční model povodí</b> na SLF (např. Alpine3D nebo FSM2) a pomoc s jeho nastavením."
+ },
+ {
+  "en": "<b>Open Dischma data 2016–2023</b> (forcing, discharge, snow) [[mag25]].",
+  "cs": "<b>Otevřená data Dischma 2016–2023</b> (meteorologické vstupy, průtok, sníh) [[mag25]]."
+ },
+ {
+  "en": "<h4>What is needed</h4>",
+  "cs": "<h4>Co je potřeba</h4>"
  }
 ]

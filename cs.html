@@ -2,6 +2,7 @@
 <html lang="cs">
 <head>
 <meta charset="utf-8">
+<script>if(!/[?&]full\b/.test(location.search))document.documentElement.classList.add('short')</script>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
 <title>Albedo a déšť na sníh</title>
@@ -73,6 +74,23 @@ section{scroll-margin-top:56px}
 .cbox form{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:8px}
 .cbox input,.cbox textarea{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
 .cbox textarea{min-height:44px;resize:vertical}
+html.short #tools,html.short #people,html.short #ideas,html.short #uncertain,html.short .ubadge,html.short nav a[href="#tools"],html.short nav a[href="#people"],html.short nav a[href="#ideas"],html.short nav a[href="#uncertain"]{display:none!important}
+.who{font-size:17px;font-weight:600;margin:0 0 2px;color:var(--water)}
+.pnote{border-left:4px solid var(--dust);background:var(--dlt);padding:9px 13px;border-radius:0 8px 8px 0;margin:12px 0 0;font-size:15px}
+.plan3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin:16px 0 8px}
+.pc{border:1px solid var(--line);border-top:4px solid var(--water);border-radius:var(--r);padding:12px 15px 14px;background:var(--bg)}
+.pc.pb{border-top-color:var(--leaf)}.pc.bk{border-top-color:var(--mut);border-style:dashed;border-top-style:solid}
+.pc .pt{display:flex;align-items:baseline;gap:8px;font-weight:700;font-size:16px;margin:0 0 9px}
+.pc .pt b{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--water);color:#fff;font-size:13px}
+.pc.pb .pt b{background:var(--leaf)}.pc.bk .pt b{background:var(--mut)}
+.pc .pt small{margin-left:auto;font-size:12px;font-weight:600;padding:1px 9px;border-radius:999px;background:var(--dlt);color:var(--dust)}
+.pc.pb .pt small{background:color-mix(in srgb,var(--leaf) 16%,var(--bg));color:var(--leaf)}.pc.bk .pt small{background:var(--panel);color:var(--mut)}
+.pc dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:7px 12px;font-size:14.5px;line-height:1.45}
+.pc dt{font-weight:600;color:var(--mut)}.pc dd{margin:0}
+.pc dt:last-of-type,.pc dd:last-of-type{padding-top:7px;border-top:1px dashed var(--line)}.pc dd:last-of-type{font-weight:500}
+#campaign h3{margin:26px 0 8px}
+@media(max-width:860px){.plan3{grid-template-columns:1fr}}
+
 .next{display:flex;gap:10px;align-items:baseline;margin:20px 0 0;padding:10px 14px;border:1px dashed var(--line);border-radius:var(--r);font-size:14.5px;color:var(--mut)}.next b{color:var(--ink)}
 .unc{display:grid;gap:14px;margin-top:14px}
 .ui{border:1px solid var(--line);border-left:4px solid var(--dust);border-radius:var(--r);padding:14px 16px;background:var(--bg)}
@@ -121,19 +139,20 @@ footer{font-size:14px;color:var(--mut)}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b data-tip="Pracovní verze plánu doktorského výzkumu. Ke všemu na této stránce lze napsat komentář.">Plán PhD · albedo sněhu a déšť na sníh</b><a href="#overview">Přehled</a><a href="#papers">Články</a><a href="#tools">Nástroje</a><a href="#campaign" class="o">Kampaň</a><a href="#people" class="o">Lidé</a><a href="#ideas">Náměty</a><a href="#refs" class="o">Literatura</a><a href="#uncertain" class="o">Nejisté</a><span class="lang" role="group" aria-label="Jazyk"><a href="index.html" hreflang="en" lang="en" data-tip="English version of this page">EN</a><b aria-current="true">CS</b></span></div></nav>
+<nav><div class="wrap"><b data-tip="Pracovní verze plánu doktorského výzkumu. Ke všemu na této stránce lze napsat komentář.">Plán PhD · albedo sněhu a déšť na sníh</b><a href="#overview">Přehled</a><a href="#papers">Články</a><a href="#campaign">Plán</a><a href="#questions">Otázky</a><a href="#refs" class="o">Literatura</a><a href="#tools" class="o">Nástroje</a><a href="#people" class="o">Lidé</a><a href="#ideas" class="o">Náměty</a><a href="#uncertain" class="o">Nejisté</a><span class="lang" role="group" aria-label="Jazyk"><a href="index.html" hreflang="en" lang="en" data-tip="English version of this page">EN</a><b aria-current="true">CS</b></span></div></nav>
 
 <header class="band" id="overview" data-c="overview"><div class="wrap">
  <div class="status"><b>Návrh k diskusi</b> · schůzka s Romanem Jurasem a Harshem Beriou, 10. prosince 2026 · ke každé části lze připojit komentář čárkovaným tlačítkem</div>
  <div class="hero">
   <div>
+   <p class="who" data-tip="Kdo prezentuje: doktorandka (ČZU Praha)">Mgr. Barbora Fürychová, MSc.</p>
    <div class="sh"><h1>Od pixelů albeda k odtoku při dešti na sníh</h1></div>
    <p class="lead">Když padá déšť na sníh, sněhová pokrývka ho buď pohltí, nebo ho uvolní spolu s vodou z tání, někdy až jako povodeň. Co z toho nastane, závisí na tom, jak studená a jak vlhká je pokrývka v okamžiku, kdy začne pršet. Tento stav se utváří během dnů a týdnů předtím: na jaře hlavně slunečním zářením, které povrch pohltí a o jehož množství rozhoduje albedo; uprostřed zimy spíše dlouhovlnnou a turbulentní výměnou. Albedo se na svahu mění se stářím sněhu, terénem a zastíněním lesem a ovlivňují ho nečistoty, jako je saharský prach; modely ho přesto většinou jen odhadují.</p>
-   <p>Tento doktorský projekt mapuje albedo drony v metrovém měřítku po celou jednu sezónu u Davosu, pomocí stabilních izotopů vody sleduje, kam déšť odchází, a testuje, zda lepší albedo vede k lepším simulacím odtoku při dešti na sníh.</p>
+   <p>Tento doktorský projekt pomocí stabilních izotopů vody sleduje, kam ve sněhové pokrývce odchází déšť, a zkoumá, jak stav sněhu před deštěm (na jaře daný hlavně albedem) rozhodne, zda se déšť zadrží, nebo odteče. Pokud bude na SLF k dispozici dron, zmapuje se navíc albedo v metrovém měřítku po celou sezónu u Davosu.</p>
    <p class="off">Oficiální téma (anglicky ve studijním plánu): Integrating high-resolution UAV albedo products into distributed hydrological models for improved simulation of rain-on-snow runoff (ČZU v Praze, Fakulta životního prostředí)</p>
    <div class="keys">
     <div data-tip="Čtyři až pět měsíců terénní práce u hostitelského ústavu WSL Institute for Snow and Avalanche Research SLF."><strong>leden–květen 2027</strong>terénní sezóna, SLF Davos</div>
-    <div data-tip="Článek o měření, článek o procesech a modelový článek. Každý dodává vstupy dalšímu."><strong>3 články</strong>jako první autor, provázané</div>
+    <div data-tip="Dva hlavní články: albedo měřené dronem (potřebuje dron) a déšť sledovaný pomocí izotopů. Modelový článek je záložní návrh."><strong>2 + 1 články</strong>dva hlavní, jeden záložní</div>
     <div data-tip="Školitel na ČZU a navrhovaný hostitelský vědec v SLF. Role je třeba dnes dohodnout."><strong>Juras · Beria</strong>ČZU · SLF</div>
     <div data-tip="Plánováno v individuálním studijním plánu."><strong>2029</strong>plánovaná obhajoba</div>
    </div>
@@ -142,12 +161,12 @@ footer{font-size:14px;color:var(--mut)}
  </div>
 </div></header>
 <section class="band" id="papers" style="padding-top:8px"><div class="wrap">
- <div class="sh"><h2>Tři články, jeden řetězec</h2></div>
- <p class="sub">Článek A měří povrch, Článek B sleduje déšť, který jím prochází, Článek C se ptá, zda model spočítá odtok správně, když zná obojí. Každá níže uvedená mezera byla ověřena vyhledáváním (nesystematickým) 10. prosince 2026; negativní výsledek hledání je takto označen.</p>
+ <div class="sh"><h2>Dva články a jeden záložní</h2></div>
+ <p class="sub">Článek A měří povrch sněhu (návrh, který potřebuje dron), Článek B sleduje pomocí izotopů déšť, který prochází sněhovou pokrývkou. Článek C, modelová studie, je záložní návrh navazující na Článek B.</p>
  <div class="papers3" role="tablist">
-  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperA" data-tip="Článek A měří albedo drony každý týden a po událostech a vysvětluje, čím je dána jeho proměnlivost."><i>Článek A · Měření</i><span>Albedo z UAV po celou sezónu a co ho řídí</span></button>
+  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperA" data-tip="Návrh, potřebuje dron na SLF. Článek A měří albedo drony každý týden a po událostech a vysvětluje, čím je dána jeho proměnlivost."><i>Článek A · Měření</i><span>Albedo z UAV po celou sezónu a co ho řídí</span></button>
   <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperB" data-tip="Článek B sleduje déšť v čistém a ztmavlém sněhu pomocí zadešťovacích experimentů s izotopově značenou vodou a přirozených událostí."><i>Článek B · Procesy</i><span>Co dělá déšť se ztmavlým sněhem – a naopak</span></button>
-  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperC" data-tip="Článek C vloží změřené albedo do distribuovaného sněhově-hydrologického modelu povodí Dischma a ověří ho proti průtoku a izotopům."><i>Článek C · Model</i><span>Zlepší skutečné albedo simulace odtoku?</span></button>
+  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperC" data-tip="Záložní návrh, navazuje na Článek B. Článek C vloží změřené albedo do distribuovaného sněhově-hydrologického modelu povodí Dischma a ověří ho proti průtoku a izotopům."><i>Článek C · Záloha</i><span>Zlepší se simulace odtoku díky skutečnému albedu?</span></button>
  </div>
  <div id="paperList"></div>
  <details class="flows"><summary>Co si články předávají</summary>
@@ -217,12 +236,30 @@ footer{font-size:14px;color:var(--mut)}
    </div>
   </div>
  </div>
- <p class="next" data-tip="Plánováno: sdílený webový dashboard, kam tým zapisuje data z terénu, vidí průběžné analýzy a domlouvá se na jednom místě."><b>Další nástroj:</b> online týmový dashboard pro společný sběr a analýzu dat z terénu – jednodušší komunikace a celý projekt na jednom místě.</p>
 </div></section>
 
 
-<section class="band fold" id="campaign" data-c="campaign"><div class="wrap">
- <div class="sh"><h2>Terénní kampaň 2027: rutina plus události</h2></div>
+<section class="band" id="campaign" data-c="campaign" style="background:var(--panel)"><div class="wrap">
+ <div class="sh"><h2>Plán v kostce: kdy, co, jak a co je potřeba</h2></div>
+ <p class="sub">Jedna terénní sezóna na SLF v Davosu, leden–květen 2027. Představení článků dnes ukáže, co je proveditelné.</p>
+ <div class="plan3">
+  <div class="pc" data-tip="Článek A v kostce. Závisí na dronu a pilotovi na SLF."><div class="pt"><b>A</b>Měření<small>návrh</small></div><dl>
+   <dt>Kdy</dt><dd>Jednou týdně let za jasného dne, navíc lety po sněžení nebo spadu prachu.</dd>
+   <dt>Co</dt><dd>Mapy albeda dvou ploch po celou sezónu.</dd>
+   <dt>Jak</dt><dd>Dron s albedometrem; povrchové vzorky v 10–15 bodech GNSS; jednou týdně sněhový profil.</dd>
+   <dt>Potřeba</dt><dd>Dron a pilot, přístup na plochy, albedometr na zemi.</dd></dl></div>
+  <div class="pc pb" data-tip="Článek B v kostce: jádro plánu, postavené na izotopech."><div class="pt"><b>B</b>Procesy<small>jádro</small></div><dl>
+   <dt>Kdy</dt><dd>6–10 zadešťovacích dní během sezóny a navíc každá událost deště na sníh (předpověď ≥ 10 mm).</dd>
+   <dt>Co</dt><dd>Kolik deště sníh zadrží a kolik pustí, na čistém i ztmaveném sněhu.</dd>
+   <dt>Jak</dt><dd>Simulátor deště s vodou značenou δ²H na blocích 1 m²; vzorky deště, výtoku a toku na izotopy.</dd>
+   <dt>Potřeba</dt><dd>Simulátor deště (ČZU), izotopová laboratoř, místo pro pokusy.</dd></dl></div>
+  <div class="pc bk" data-tip="Článek C v kostce: záložní návrh, který potřebuje data z Článku B."><div class="pt"><b>C</b>Model<small>záloha</small></div><dl>
+   <dt>Kdy</dt><dd>Po článcích A a B, 2028–2029.</dd>
+   <dt>Co</dt><dd>Zlepší se simulace odtoku v povodí Dischma díky měřenému albedu?</dd>
+   <dt>Jak</dt><dd>Albedo vložené do distribuovaného modelu sněhu, ověřené průtokem a izotopy.</dd>
+   <dt>Potřeba</dt><dd>Data z Článku B a funkční model na SLF.</dd></dl></div>
+ </div>
+ <h3>Terénní sezóna: rutina plus události</h3>
  <p class="sub">Po celou dobu ruční odběr vzorků, takže plán nezávisí na lyzimetru. Na plochách v dolní části údolí Dischma je déšť na sníh v lednu–dubnu pravděpodobnější než na stanici Weissfluhjoch; Weissfluhjoch slouží jako vysoko položená referenční stanice.</p>
  <div class="scroll"><table class="stack">
   <thead><tr><th>Kdy</th><th>Co</th><th>Měření</th><th>Článek</th></tr></thead>
@@ -233,7 +270,8 @@ footer{font-size:14px;color:var(--mut)}
    <tr><td data-l="Kdy">Předpověď ≥ 10 mm deště, hranice déšť/sníh nad plochou</td><td data-l="Co">Protokol pro déšť na sníh</td><td data-l="Měření">let před událostí a po ní; sonda před událostí a do 24 h po ní; sekvenční vzorky deště; vzorky výtoku a toku (Dischma u Kriegsmatte) na δ¹⁸O, δ²H</td><td data-l="Článek">B, C</td></tr>
    <tr><td data-l="Kdy">6–10 dní v průběhu sezóny</td><td data-l="Co">Zadešťovací experimenty</td><td data-l="Měření">přenosný simulátor deště, voda značená δ²H na izolovaných blocích 1 m², čistý vs. ztmavlý sníh, výtok každých 5–15 min, na závěr barvivo</td><td data-l="Článek">B</td></tr>
   </tbody></table></div>
- <p class="note">Počty vzorků pro jednotlivé volby uvádí plánovač sezóny výše. Bezpečnost: terénní dny se řídí lavinovými pravidly SLF; lety dodržují pravidla EU pro drony, která Švýcarsko uplatňuje od 1. ledna 2023 (otevřená kategorie bez povolení FOCA; lety mimo dohled pilota (BVLOS) vyžadují specifickou kategorii).</p>
+ <p class="note">Bezpečnost: terénní dny se řídí lavinovými pravidly SLF; lety dodržují pravidla EU pro drony, která Švýcarsko uplatňuje od 1. ledna 2023 (otevřená kategorie bez povolení FOCA; lety mimo dohled pilota (BVLOS) vyžadují specifickou kategorii).</p>
+ <p class="next" data-tip="Plánováno: sdílený webový dashboard, kam tým zapisuje data z terénu, vidí průběžné analýzy a domlouvá se na jednom místě."><b>Další nástroj:</b> online týmový dashboard pro společný sběr a analýzu dat z terénu – jednodušší komunikace a celý projekt na jednom místě.</p>
 </div></section>
 
 <section class="band fold" id="people" data-c="people"><div class="wrap">
@@ -243,15 +281,6 @@ footer{font-size:14px;color:var(--mut)}
   <div class="card"><h4>SLF · Harsh Beria</h4><p>Vědecký pracovník, skupina Snow Processes. Stabilní izotopy vody a cesty vody od srážek do toků; autor bayesovského směšovacího nástroje HydroMix a modelování průtoku s izotopy ve strmém alpském povodí; projekce sněhu pro Švýcarsko ve 21. století podle scénářů Climate CH2025.</p></div>
   <div class="card"><h4>SLF · data a předchozí práce</h4><p>Profily albeda z dronu nad členitým terénem u Davosu (Mödl et al. 2026, Snow Processes). Výška sněhu z UAV u Davosu (Bühler et al. 2016). Otevřená datová sada Dischma 2016–2023 s meteorologickými vstupy, průtokem a sněhem (Magnusson et al. 2025). Weissfluhjoch 2 536 m se záznamy od roku 1936. Skupina Snow Hydrology (T. Jonas): odtok při dešti na sníh v modelu SNOWPACK.</p></div>
  </div>
- <h3 style="margin-top:26px">Otázky na dnešek</h3>
- <ol class="asks">
-  <li>Na které plochy mám přístup a kde smím létat (Dischma, Weissfluhjoch) a kdo má povolení?</li>
-  <li>Má SLF k dispozici dron a albedometr, nebo přivezeme vlastní vybavení?</li>
-  <li>Izotopové analýzy: ČVUT LWIA v Praze, nebo laboratoř WSL, a za jakou cenu za vzorek?</li>
-  <li>Analýzy nečistot: jen gravimetricky prach, nebo také černý uhlík, a kde?</li>
-  <li>Model pro Článek C: Alpine3D, FSM2, nebo konfigurace, ze které vychází datová sada Dischma?</li>
-  <li>Spoluškolitelství, spoluautorství a sdílení dat mezi ČZU a SLF.</li>
- </ol>
 </div></section>
 
 <section class="band fold" id="ideas" data-c="ideas"><div class="wrap">
@@ -270,6 +299,17 @@ footer{font-size:14px;color:var(--mut)}
  <div class="sh"><h2>Nejisté: zatím neověřené na 100 %</h2></div>
  <p class="sub">Tvrzení, která jsou pravděpodobná, ale nejsou plně potvrzená. V textu mají malou značku <span class="ubadge" aria-hidden="true">?</span> . U každého můžete tvrzení potvrdit (se zdrojem), navrhnout opravu, nebo ho vyřadit. Vyřazení při příští aktualizaci odstraní tvrzení i vše, co na něm závisí, z celého plánu (články, obrázky, kalkulačky).</p>
  <div class="unc" id="uncList"></div>
+</div></section>
+
+<section class="band" id="questions" data-c="questions"><div class="wrap">
+ <div class="sh"><h2>Otázky pro Harshe</h2></div>
+ <p class="sub">Abychom věděli, co je v roce 2027 k dispozici a co je proveditelné.</p>
+ <ol class="asks">
+  <li>Na které plochy mám přístup a kde smím létat (Dischma, Weissfluhjoch) a kdo má povolení?</li>
+  <li>Dron: má SLF dron s albedometrem, který bych mohla používat, a pilota? Nebo se mám připravit v Česku, například udělat si průkaz pilota dronu podle pravidel EU?</li>
+  <li>Izotopové analýzy: ČVUT LWIA v Praze, nebo laboratoř WSL, a za jakou cenu za vzorek?</li>
+  <li>Saharský prach: odebírá SLF vzorky při prachových událostech a zajímalo by je, jak prach mění to, co déšť ve sněhové pokrývce udělá? Ztmavení sněhu prachem je dobře prozkoumané, kombinace s deštěm podle našich znalostí mnohem méně.</li>
+ </ol>
 </div></section>
 
 <footer class="band" style="background:var(--panel)"><div class="wrap">
@@ -545,7 +585,7 @@ window.ROS={$, $$, esc, nf, rnd:()=>rnd(), seed:v=>sd=v};
 }
 </script>
 <script src="uncertain.js?v=2"></script>
-<script src="papers.cs.js?v=1210c"></script>
+<script src="papers.cs.js?v=1210d"></script>
 <script>
 {
 const {$, $$, esc}=window.ROS;
@@ -581,7 +621,7 @@ function gloss(root){const seen=new WeakMap(),q=[];const SK='svg,button,a,label,
 
 /* ---------- comments ---------- */
 const TV='ros-albedo-f7089552aa20';
-const NAME={overview:'Přehled',tools:'Nástroje',paperA:'Článek A',paperB:'Článek B',paperC:'Článek C',campaign:'Terénní kampaň',people:'Lidé a otázky',ideas:'Fakta a náměty',refs:'Literatura',uncertain:'Nejisté',tp0:'Nástroj: albedo → odtok',tp1:'Nástroj: kolik vzorků?',tp2:'Nástroj: plánovač sezóny'};
+const NAME={overview:'Přehled',tools:'Nástroje',paperA:'Článek A',paperB:'Článek B',paperC:'Článek C',campaign:'Plán 2027',people:'Lidé a otázky',ideas:'Fakta a náměty',refs:'Literatura',uncertain:'Nejisté',tp0:'Nástroj: albedo → odtok',tp1:'Nástroj: kolik vzorků?',tp2:'Nástroj: plánovač sezóny',questions:'Otázky pro Harshe'};
 let CM=[];const kc=c=>c.s+'|'+c.t+'|'+(c.n||'');
 $$('[data-c]').forEach(sec=>{const id=sec.dataset.c,head=sec.querySelector('.sh');if(!head)return;
  const b=document.createElement('button');b.className='cbtn';b.type='button';b.dataset.tip='Napište k této části pracovní komentář. Odešle se autorům a zobrazí se zde.';b.innerHTML='Komentář<span class="n"></span>';head.appendChild(b);
@@ -608,13 +648,13 @@ load();
 
 /* ---------- a tooltip on everything (by structure, so EN and CS behave the same) ---------- */
 {const T=(el,t)=>{if(el&&t&&!el.closest('[data-tip]'))el.dataset.tip=t};
- const NAV={overview:'Přejít na přehled: celý doktorát na jednom obrázku',papers:'Přejít na tři články; článek otevřete kliknutím na dlaždici',tools:'Přejít na tři kalkulačky',campaign:'Přejít na plán terénní sezóny, leden–květen 2027',people:'Přejít na lidi a na to, na čem práce staví',ideas:'Přejít na fakta a náměty k diskusi',refs:'Přejít na seznam citované literatury',uncertain:'Přejít na tvrzení, která ještě nejsou ověřená na 100 %'};
+ const NAV={overview:'Přejít na přehled: celý doktorát na jednom obrázku',papers:'Přejít na tři články; článek otevřete kliknutím na dlaždici',tools:'Přejít na tři kalkulačky',campaign:'Přejít na plán: kdy, co, jak a co je potřeba',people:'Přejít na lidi a na to, na čem práce staví',ideas:'Přejít na fakta a náměty k diskusi',refs:'Přejít na seznam citované literatury',uncertain:'Přejít na tvrzení, která ještě nejsou ověřená na 100 %',questions:'Přejít na otázky pro Harshe'};
  $$('nav .wrap>a[href^="#"]').forEach(a=>T(a,NAV[a.getAttribute('href').slice(1)]));
  T($('h1'),'Pracovní název plánu doktorátu: od albeda změřeného dronem k lepší simulaci odtoku, když prší na sníh');
- const SEC={papers:'Tři plánované články, vždy jako první autor; každý navazuje na předchozí.',tools:'Interaktivní výukové kalkulačky: posuňte posuvníky a čísla i obrázky se přepočítají.',campaign:'Co, kdy a kde se měří během terénní sezóny 2027 na SLF v Davosu.',people:'Školitel a hostitelé a data a předchozí práce, na kterých doktorát staví.',ideas:'Ověřená fakta a otevřené náměty, o kterých stojí za to na schůzce mluvit.',refs:'Všechna citovaná díla s odkazy na originály (DOI).',uncertain:'Tvrzení, která ještě nejsou ověřená na 100 %, s tlačítky pro potvrzení, opravu nebo vyřazení.'};
+ const SEC={papers:'Tři plánované články, vždy jako první autor; každý navazuje na předchozí.',tools:'Interaktivní výukové kalkulačky: posuňte posuvníky a čísla i obrázky se přepočítají.',campaign:'Kdy, co, jak a co je potřeba u každého článku a terénní sezóna 2027 na SLF v Davosu.',people:'Školitel a hostitelé a data a předchozí práce, na kterých doktorát staví.',ideas:'Ověřená fakta a otevřené náměty, o kterých stojí za to na schůzce mluvit.',refs:'Všechna citovaná díla s odkazy na originály (DOI).',uncertain:'Tvrzení, která ještě nejsou ověřená na 100 %, s tlačítky pro potvrzení, opravu nebo vyřazení.',questions:'Na co se zeptat Harshe, abychom věděli, co je k dispozici a co je proveditelné.'};
  Object.entries(SEC).forEach(([id,t])=>{const x=document.getElementById(id);if(x)T(x.querySelector('h2'),t+(x.classList.contains('fold')?' Kliknutím otevřete nebo zavřete.':''))});
  $$('.ftog').forEach(b=>T(b,b.getAttribute('aria-label')));
- const H4=['Úvod: proč je otázka důležitá a jakou mezeru v poznání článek zaplní','Výzkumné otázky (RQ), na které článek odpovídá, a hypotézy (H), které testuje','Uspořádání: kde, jak často a jakými přístroji se sbírají data','Analýza: jak se data zpracují a statisticky otestují','Očekávané výstupy: co článek přinese','Rizika a záložní plán, když něco nevyjde'];
+ const H4=['Úvod: proč je otázka důležitá a jakou mezeru v poznání článek zaplní','Výzkumné otázky (RQ), na které článek odpovídá, a hypotézy (H), které testuje','Uspořádání: kde, jak často a jakými přístroji se sbírají data','Analýza: jak se data zpracují a statisticky otestují','Očekávané výstupy: co článek přinese','Rizika a záložní plán, když něco nevyjde','Co je potřeba: vybavení, lidé, data a povolení, na kterých článek stojí'];
  ['paperA','paperB','paperC'].forEach(id=>{const a=document.getElementById(id);if(!a)return;T(a.querySelector('h3'),'Pracovní název článku. Otevírá a zavírá se dlaždicemi výše.');
   a.querySelectorAll('h4').forEach((h,i)=>T(h,H4[i]));
   a.querySelectorAll('li>b,p>b').forEach(b=>{const x=b.textContent.trim();T(b,/^RQ\d/.test(x)?'Výzkumná otázka: co chce článek zjistit':/^H\d/.test(x)?'Hypotéza: očekávání, které data potvrdí, nebo vyvrátí':'Část uspořádání výzkumu')})});

@@ -60,7 +60,9 @@ $('#refList').innerHTML=REF.map(r=>`<li id="r-${r[0]}">${esc(r[2])}${r[3]?` <a h
 
 /* ---------- papers ---------- */
 const ART=[
-{id:'paperA',tag:'Článek A · Měření · Davos, leden–květen 2027',
+{id:'paperA',
+ need:['<b>Dron</b> s dvojicí pyranometrů nahoru a dolů (albedometr), ideálně i s multispektrální kamerou.','<b>Pilot:</b> pilot ze SLF, nebo vlastní průkaz pilota dronu podle pravidel EU, který si udělám v Česku před sezónou.','<b>Přístup a povolení</b> pro dvě plochy v dolní části údolí Dischma.','<b>Vybavení na zemi:</b> pevný albedometr na každé ploše, GNSS, výbava pro sněhový profil a lahvičky na vzorky.'],tag:'Článek A · Měření · návrh, potřebuje dron · Davos, leden–květen 2027',
+ note:'Návrh: článek počítá s tím, že na SLF bude k dispozici dron s albedometrem a pilot. To je jedna z otázek pro Harshe.',
  t:'Albedo sezonního alpského sněhu z UAV v metrovém měřítku od poloviny zimy do odtání: variabilita, řídicí faktory a otisk nečistot pohlcujících světlo',
  q:'Jak výrazně se albedo sněhu liší v rámci jednoho svahu během jedné sezony a co tyto rozdíly způsobuje?',
  chips:['cílový časopis: The Cryosphere nebo Remote Sensing of Environment','data: sezona 2027','rukopis: podzim 2027'],
@@ -76,7 +78,8 @@ const ART=[
  out:'Obr. 1 mapy albeda v průběhu sezony. Obr. 2 délkové měřítko albeda v závislosti na datu. Obr. 3 rozptyl vysvětlený jednotlivými řídicími faktory. Otevřená datová sada albeda, výšky sněhu a povrchových vzorků.',
  risk:'Ztracené letové dny (vítr, oblačnost): přednost mají lety po událostech a interval pravidelných letů se prodlouží. Nízké lednové Slunce (v poledne asi 22°): lety jen při výšce Slunce nad zhruba 20°, data ze zastíněného dna údolí a ze severních svahů se označí příznakem. Chyby z náklonu na strmých svazích: korekce náklonu z IMU a jen svahy se sklonem pod zhruba 30°. Pokud nebude k dispozici dron s albedometrem, použijí se multispektrální mapy kalibrované pozemními transekty s albedometrem.',
  fig:'A',cap:'Schéma. (a) Dron s dvojicí pyranometrů nad svahem; rastr albeda tmavne na okraji lesa a na prašné, osluněné ploše. (b) Ilustrační sezona, nejde o data. Sněžení albedo obnoví, prach a déšť ho snižují, prostorový rozptyl se na jaře zvětšuje.'},
-{id:'paperB',tag:'Článek B · Procesy · přirozené události a zadešťovací experimenty se značenou vodou',
+{id:'paperB',
+ need:['<b>Simulátor deště</b> (přenosný, ČZU) a voda značená deuteriem.','<b>Izotopové analýzy</b> vzorků deště, výtoku a toku (δ¹⁸O, δ²H): ČVUT LWIA v Praze nebo laboratoř WSL.','<b>Místo a souhlas</b> pro zadešťovací pokusy na neporušeném sněhu u Davosu.','<b>Materiál na odběry:</b> těsné lahvičky na vzorky vody a místní minerální prach pro ztmavené bloky.'],tag:'Článek B · Procesy · přirozené události a zadešťovací experimenty se značenou vodou',
  t:'Déšť na ztmavlý sníh: jak předchozí albedo a nečistoty řídí zadržení, uvolnění a izotopovou signaturu deště v alpské sněhové pokrývce',
  q:'Změní tmavší povrch sněhu ve dnech před srážkovou událostí to, co sněhová pokrývka s deštěm udělá, a očistí déšť povrch?',
  chips:['cílový časopis: Hydrology and Earth System Sciences nebo Water Resources Research','data: 2027 (+ 2028 česká lokalita)','rukopis: 2028'],
@@ -91,8 +94,10 @@ const ART=[
  out:'Obr. 1 podíl vody události v závislosti na předem pohlcené energii. Obr. 2 profily nečistot před deštěm a po něm. Obr. 3 změna albeda na událost. Otestovaný vztah, který může článek C zabudovat do modelu.',
  risk:'Události deště na sníh s velkým odtokem ze sněhové pokrývky jsou častější na podzim a koncem jara a zimní sněhová pokrývka obvykle část deště zadrží [[wurT]]: řešením jsou níže položené plochy a experimenty, které zajistí data za každého počasí. Lyzimetr nemusí být k dispozici: nahradí ho izolované bloky se sběrnými vanami a vzorkování toku.',
  fig:'B',cap:'Schéma. (a) Dva izolované sněhové bloky pod simulátorem deště dostávají stejný déšť značený deuteriem. Znázorněna je jedna ze dvou konkurenčních hypotéz (H1a): ztmavlý, vlhčí blok uvolní více deště a dříve. Podle H1b by studený blok mohl propouštět déšť rychleji preferenčními cestami. (b) Ilustrační průnikové křivky, nejde o data.'},
-{id:'paperC',tag:'Článek C · Model · povodí Dischma',
- t:'Zlepší albedo ve vysokém rozlišení simulace odtoku při dešti na sníh? Albedo z měření UAV v distribuovaném sněhově-hydrologickém modelu ověřeném pomocí izotopů',
+{id:'paperC',
+ need:['<b>Data a výsledky Článku B</b> a albedo z Článku A, pokud proběhne.','<b>Funkční model povodí</b> na SLF (např. Alpine3D nebo FSM2) a pomoc s jeho nastavením.','<b>Otevřená data Dischma 2016–2023</b> (meteorologické vstupy, průtok, sníh) [[mag25]].'],tag:'Článek C · Záložní návrh · Model · povodí Dischma',
+ note:'Záložní návrh: staví na datech a výsledcích Článku B a potřebuje funkční model povodí, proto je to nejistější část plánu.',
+ t:'Zlepší se simulace odtoku při dešti na sníh díky albedu ve vysokém rozlišení? Albedo z měření UAV v distribuovaném sněhově-hydrologickém modelu ověřeném pomocí izotopů',
  q:'Pokud model zná skutečné albedo, předpovídá odtok při dešti na sníh lépe, a to ze správných důvodů?',
  chips:['cílový časopis: Hydrology and Earth System Sciences, Water Resources Research nebo Geoscientific Model Development','data: Dischma 2016–2023 + 2027','rukopis: 2028–2029'],
  why:'Distribuované modely odhadují albedo ze stáří sněhu a teploty, nebo ho přebírají z družicových dat hrubého rozlišení. Chyby albeda se kumulují do chyb chladového obsahu a obsahu kapalné vody v okamžiku, kdy začne pršet, tedy stavu, který spolu s výškou sněhu výrazně ovlivňuje odtok při dešti na sníh [[wur16]]. V SLF snížila dvoukroková asimilace (výška sněhu ze stanic, poté pokrytí sněhem ze Sentinel-2, které ladí parametry poklesu albeda a přerozdělení sněhu) chybu pokrytí sněhem během tání v pozorovaných místech zhruba o polovinu [[obe26]], pokrytí sněhem je však pro albedo jen hrubým zástupným ukazatelem. Odtok při dešti na sníh v 58 švýcarských povodích byl simulován bez nečistot [[wur18]] a modely zahrnující nečistoty [[tuz17]] [[zor25]] nebyly, pokud víme, na déšť na sníh testovány. Samotný průtok neukáže, zda model funguje správně ze správných důvodů; pomáhají podíly vody události odvozené z izotopů [[ber26]].',
@@ -109,7 +114,7 @@ const ART=[
 
 $('#paperList').innerHTML=ART.map(a=>`<article class="paper" id="${a.id}" data-c="${a.id}">
  <div class="sh"><div><div class="ptag">${a.tag}</div><h3 style="margin-top:6px">${esc(a.t)}</h3></div></div>
- <p class="pq">${esc(a.q)}</p><div class="chips">${a.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div>
+ <p class="pq">${esc(a.q)}</p><div class="chips">${a.chips.map(c=>`<span>${esc(c)}</span>`).join('')}</div>${a.note?`<p class="pnote">${cite(a.note)}</p>`:''}
  <div class="pgrid"><div>
   <div class="blk"><h4>Proč je to důležité a co chybí</h4><p>${cite(a.why)}</p></div>
   <div class="blk"><h4>Otázky a hypotézy</h4><ul>${a.rq.map(x=>`<li>${cite(x)}</li>`).join('')}</ul></div>
@@ -119,6 +124,7 @@ $('#paperList').innerHTML=ART.map(a=>`<article class="paper" id="${a.id}" data-c
   <div class="blk"><h4>Analýza</h4><p>${cite(a.analysis)}</p></div>
   <div class="blk"><h4>Očekávané výstupy</h4><p>${cite(a.out)}</p></div>
   <div class="blk"><h4>Rizika a záložní řešení</h4><p>${cite(a.risk)}</p></div>
+  ${a.need?`<div class="blk need"><h4>Co je potřeba</h4><ul>${a.need.map(x=>`<li>${cite(x)}</li>`).join('')}</ul></div>`:''}
  </div></div></article>`).join('');
 
 /* ---------- figures (schematic and illustrative; colours only from the CSS variables in index.html) ---------- */
