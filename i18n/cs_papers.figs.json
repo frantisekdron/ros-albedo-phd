@@ -1,0 +1,170 @@
+[
+ {
+  "en": "'surface samples'",
+  "cs": "'povrchové vzorky'"
+ },
+ {
+  "en": "'spatial spread'",
+  "cs": "'prostorový rozptyl'"
+ },
+ {
+  "en": "'plot median'",
+  "cs": "'medián plochy'"
+ },
+ {
+  "en": "'outflow samples'",
+  "cs": "'vzorky výtoku'"
+ },
+ {
+  "en": "'time since rain start (min)'",
+  "cs": "'čas od začátku deště (min)'"
+ },
+ {
+  "en": "'discharge (m³ s⁻¹)'",
+  "cs": "'průtok (m³ s⁻¹)'"
+ },
+ {
+  "en": "'time (h)'",
+  "cs": "'čas (h)'"
+ },
+ {
+  "en": "'observed'",
+  "cs": "'pozorovaný'"
+ },
+ {
+  "en": "'event-water share'",
+  "cs": "'podíl vody události'"
+ },
+ {
+  "en": "'N'",
+  "cs": "'S'"
+ },
+ {
+  "en": "Illustrative curves and values, not data.",
+  "cs": "Ilustrační křivky a hodnoty, ne data."
+ },
+ {
+  "en": "Schematic Alpine slope in the lower Dischma valley, not to scale.",
+  "cs": "Schematický alpský svah v dolní části údolí Dischma, není v měřítku."
+ },
+ {
+  "en": "Sun: albedo is the share of incoming sunlight that snow reflects; the rest is absorbed and warms the snowpack.",
+  "cs": "Slunce: albedo je podíl dopadajícího slunečního záření, který sníh odrazí; zbytek se pohltí a ohřívá sněhovou pokrývku."
+ },
+ {
+  "en": "Footprint of the downward pyranometer: 90 % of its signal comes from within about three flight heights, so it measures albedo over tens of metres.",
+  "cs": "Stopa pyranometru orientovaného dolů: 90 % jeho signálu pochází z okruhu zhruba tří výšek letu, měří tedy albedo na ploše desítek metrů."
+ },
+ {
+  "en": "Panel a: drone survey of one slope (schematic, not to scale).",
+  "cs": "Panel a: měření jednoho svahu dronem (schéma, není v měřítku)."
+ },
+ {
+  "en": "Albedo: the share of incoming sunlight that snow reflects. Fresh snow is high; old, wet or dusty snow is lower.",
+  "cs": "Albedo: podíl dopadajícího slunečního záření, který sníh odrazí. Čerstvý sníh má albedo vysoké, starý, mokrý nebo zaprášený sníh nižší."
+ },
+ {
+  "en": "Colour scale of the albedo map in panel a.",
+  "cs": "Barevná škála mapy albeda v panelu a."
+ },
+ {
+  "en": "Months of the 2027 field season, January to melt-out in May.",
+  "cs": "Měsíce terénní sezóny 2027, od ledna do roztátí sněhu v květnu."
+ },
+ {
+  "en": "Snowfall: fresh snow resets the albedo to a high value (illustrative).",
+  "cs": "Sněžení: čerstvý sníh vrátí albedo na vysokou hodnotu (ilustrační)."
+ },
+ {
+  "en": "Dust deposition, e.g. Saharan dust: albedo drops abruptly (illustrative).",
+  "cs": "Spad prachu, např. saharského: albedo náhle klesne (ilustrační)."
+ },
+ {
+  "en": "Rain on snow: liquid water and grain rounding lower the albedo (illustrative).",
+  "cs": "Déšť na sníh: kapalná voda a zakulacování zrn snižují albedo (ilustrační)."
+ },
+ {
+  "en": "Ground surface; outflow drains from the pans to the sampling bottles below.",
+  "cs": "Povrch terénu; výtok odtéká ze sběrných van do vzorkovacích lahví pod nimi."
+ },
+ {
+  "en": "Preferential flow paths: rain moves down in fingers; dye at the end of each experiment maps them.",
+  "cs": "Preferenční cesty proudění: déšť prosakuje dolů v prstech; barvivo na konci každého experimentu je zviditelní."
+ },
+ {
+  "en": "Refreezing front (H1a): rain freezes in the cold snow and is stored.",
+  "cs": "Fronta znovuzamrzání (H1a): déšť ve studeném sněhu zamrzne a zůstane v něm."
+ },
+ {
+  "en": "Dust spread on the surface days before the experiment darkens the block (controlled darkening).",
+  "cs": "Prach rozprostřený na povrch několik dní před experimentem blok ztmaví (řízené ztmavení)."
+ },
+ {
+  "en": "Side walls isolate each 1 m² block, so all of its outflow is collected.",
+  "cs": "Boční stěny izolují každý blok o ploše 1 m², takže se zachytí veškerý jeho výtok."
+ },
+ {
+  "en": "Darkened block (solid brown line in panel b).",
+  "cs": "Ztmavlý blok (plná hnědá čára v panelu b)."
+ },
+ {
+  "en": "Clean block (dashed grey line in panel b).",
+  "cs": "Čistý blok (čárkovaná šedá čára v panelu b)."
+ },
+ {
+  "en": "Bottle colour: share of labelled rain in each sample (red = rain, blue = water already in the snow); left to right = later samples.",
+  "cs": "Barva lahve: podíl značeného deště ve vzorku (červená = déšť, modrá = voda, která už byla ve sněhu); zleva doprava pozdější vzorky."
+ },
+ {
+  "en": "Panel a: sprinkling experiment on two isolated snow blocks (schematic).",
+  "cs": "Panel a: experiment s umělým deštěm na dvou izolovaných sněhových blocích (schéma)."
+ },
+ {
+  "en": "Share of labelled rain in the outflow, from two-component mixing of δ²H.",
+  "cs": "Podíl značeného deště ve výtoku, ze dvousložkového směšovacího modelu δ²H."
+ },
+ {
+  "en": "Minutes since the sprinkling started.",
+  "cs": "Minuty od začátku umělého deště."
+ },
+ {
+  "en": "Shown is hypothesis H1a; under H1b the clean, cold block could pass rain faster along preferential paths.",
+  "cs": "Zobrazena je hypotéza H1a; podle H1b by čistý, studený blok mohl propouštět déšť rychleji preferenčními cestami."
+ },
+ {
+  "en": "Catchment divide: all rain and melt inside it drains to the gauge.",
+  "cs": "Rozvodnice povodí: všechen déšť a tající voda uvnitř odtékají k vodoměrné stanici."
+ },
+ {
+  "en": "Two UAV plots of 0.3–1 km² in the lower valley: one open slope, one forest edge.",
+  "cs": "Dvě plochy UAV o rozloze 0,3–1 km² v dolní části údolí: jeden otevřený svah, jeden okraj lesa."
+ },
+ {
+  "en": "Dischma, the study catchment near Davos: 42.9 km², outlet at 1 671 m.",
+  "cs": "Dischma, studované povodí u Davosu: 42,9 km², uzávěrový profil v 1 671 m n. m."
+ },
+ {
+  "en": "North arrow: the Dischma valley drains north-west to Davos.",
+  "cs": "Severka: údolí Dischma se odvodňuje k severozápadu do Davosu."
+ },
+ {
+  "en": "Map of the Dischma catchment (schematic).",
+  "cs": "Mapa povodí Dischma (schéma)."
+ },
+ {
+  "en": "Discharge at the gauge Kriegsmatte (hourly).",
+  "cs": "Průtok ve vodoměrné stanici Kriegsmatte (hodinové hodnoty)."
+ },
+ {
+  "en": "Hours from the start of the illustrative event.",
+  "cs": "Hodiny od začátku ilustrační události."
+ },
+ {
+  "en": "Share of event water (rain) in streamflow during the event: measured with isotopes, simulated by S0 and S2.",
+  "cs": "Podíl vody události (deště) v průtoku během události: změřený pomocí izotopů, simulovaný ve scénářích S0 a S2."
+ },
+ {
+  "en": "Dashed line: the isotope estimate, the benchmark for the model runs.",
+  "cs": "Čárkovaná čára: odhad z izotopů, měřítko pro modelové běhy."
+ }
+]

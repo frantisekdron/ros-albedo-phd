@@ -661,8 +661,8 @@
   "cs": "'Podíl preferenčního proudění'"
  },
  {
-  "en": "Share of liquid input that bypasses the snow matrix in flow fingers. Juras et al. (2017) observed preferential flow even in non-ripe snow.",
-  "cs": "Podíl kapalného vstupu, který v prstech proudění obchází sněhovou matrici. Juras et al. (2017) pozorovali preferenční proudění i v nezralém sněhu."
+  "en": "Share of liquid input that bypasses the snow matrix in flow fingers. Juras et al. (2017) found signs of fast preferential flow in non-ripe snow.",
+  "cs": "Podíl kapalného vstupu, který v prstech proudění obchází sněhovou matrici. Juras et al. (2017) zjistili známky rychlého preferenčního proudění v nezralém sněhu."
  },
  {
   "en": "'January, clean'",
@@ -854,8 +854,8 @@
   "cs": "'δ²H zadešťované vody (deuterium)'"
  },
  {
-  "en": "Deuterium-enriched water gives a huge contrast to snow (Juras et al. 2016, 2017).",
-  "cs": "Voda obohacená deuteriem dává oproti sněhu obrovský kontrast (Juras et al. 2016, 2017)."
+  "en": "Deuterium-enriched water gives a strong contrast to snow: Juras et al. (2017) enriched tap water to at least 60 ‰ above the snowpack (sprinkling water −23 to +23 ‰).",
+  "cs": "Voda obohacená deuteriem dává oproti sněhu silný kontrast: Juras et al. (2017) obohatili vodu z vodovodu nejméně o 60 ‰ nad hodnotu sněhu (zadešťovací voda −23 až +23 ‰)."
  },
  {
   "en": "'δ²H of pre-event water'",
@@ -942,8 +942,8 @@
   "cs": "(při ${I.nr} vzorcích deště)."
  },
  {
-  "en": "Even 30 snow samples do not reach ±${nf(I.tg)} pp. You need a stronger contrast (labelled water) or more rain samples.",
-  "cs": "Ani 30 sněhových vzorků nedosáhne ±${nf(I.tg)} pp. Je potřeba silnější kontrast (značená voda) nebo více vzorků deště."
+  "en": "Even 30 snow samples do not reach ±${nf(I.tg)} pp. You need a stronger contrast (${mode==='o'?'labelled water':'more deuterium in the sprinkled water'}) or more rain samples.",
+  "cs": "Ani 30 sněhových vzorků nedosáhne ±${nf(I.tg)} pp. Je potřeba silnější kontrast (${mode==='o'?'značená voda':'víc deuteria v zadešťovací vodě'}) nebo více vzorků deště."
  },
  {
   "en": "'Season length'",
@@ -1163,8 +1163,8 @@
   "cs": "'černý uhlík':'Saze ze spalování; velmi silně pohlcují světlo i ve velmi nízkých koncentracích.'"
  },
  {
-  "en": "'Saharan dust':'Mineral dust carried from North Africa to the Alps, mostly in winter and spring, darkening the snow.'",
-  "cs": "'saharský prach':'Minerální prach přinášený ze severní Afriky do Alp, převážně v zimě a na jaře, který ztmavuje sníh.'"
+  "en": "'Saharan dust':'Mineral dust carried from North Africa to the Alps, most often in spring and also in autumn; it darkens the snow.'",
+  "cs": "'saharský prach':'Minerální prach přinášený ze severní Afriky do Alp, nejčastěji na jaře a také na podzim; ztmavuje sníh.'"
  },
  {
   "en": "'isotopes':'Stable water isotopes (δ¹⁸O, δ²H): natural fingerprints that differ between rain and snow.'",
@@ -1531,8 +1531,8 @@
   "cs": ">Nejisté</a>"
  },
  {
-  "en": "uncertain:'Uncertain'",
-  "cs": "uncertain:'Nejisté'"
+  "en": "uncertain:'Uncertain',tp0:'Tool: albedo → runoff',tp1:'Tool: how many samples?',tp2:'Tool: season planner'",
+  "cs": "uncertain:'Nejisté',tp0:'Nástroj: albedo → odtok',tp1:'Nástroj: kolik vzorků?',tp2:'Nástroj: plánovač sezóny'"
  },
  {
   "en": "Uncertain: not yet 100 % verified",
