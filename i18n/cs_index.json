@@ -84,8 +84,8 @@
   "cs": "oba jako první autor"
  },
  {
-  "en": "Supervisor at ČZU and proposed host scientist at SLF. Roles to be agreed today.",
-  "cs": "Školitel na ČZU a navrhovaný hostitelský vědec v SLF. Role je třeba dnes dohodnout."
+  "en": "Supervisor at ČZU and proposed host scientist at SLF.",
+  "cs": "Školitel na ČZU a navrhovaný hostitelský vědec v SLF."
  },
  {
   "en": "Planned in the individual study plan.",
@@ -1593,8 +1593,8 @@
   "cs": "Plán v kostce: kdy, co, jak a co je potřeba"
  },
  {
-  "en": "One field season at SLF Davos, January–May 2027. Presenting the papers today should show what is feasible.",
-  "cs": "Jedna terénní sezóna na SLF v Davosu, leden–květen 2027. Představení článků dnes ukáže, co je proveditelné."
+  "en": "One field season at SLF Davos, January–May 2027. What is feasible depends on the answers to the questions below.",
+  "cs": "Jedna terénní sezóna na SLF v Davosu, leden–květen 2027. Co je proveditelné, záleží na odpovědích na otázky níže."
  },
  {
   "en": "Paper A in brief. Depends on a drone and a pilot at SLF.",
@@ -1675,12 +1675,12 @@
   "cs": "Saharský prach: odebírá SLF vzorky při prachových událostech a zajímalo by je, jak prach mění to, co déšť ve sněhové pokrývce udělá? Ztmavení sněhu prachem je dobře prozkoumané, kombinace s deštěm podle našich znalostí mnohem méně."
  },
  {
-  "en": "questions:'Jump to the questions for Dr. Harsh Beria'",
-  "cs": "questions:'Přejít na otázky pro Dr. Harshe Beriu'"
+  "en": "questions:'Jump to the key questions and the questions for Dr. Harsh Beria'",
+  "cs": "questions:'Přejít na zásadní otázky a na otázky pro Dr. Harshe Beriu'"
  },
  {
-  "en": "questions:'What to ask Dr. Harsh Beria (SLF), so that we know what is available and feasible.'",
-  "cs": "questions:'Na co se zeptat Dr. Harshe Berii (SLF), abychom věděli, co je k dispozici a co je proveditelné.'"
+  "en": "questions:'What has to be settled before the field season starts.'",
+  "cs": "questions:'Co je potřeba vyřešit, než začne terénní sezóna.'"
  },
  {
   "en": "What is needed: equipment, people, data and permissions the paper relies on",
@@ -1753,5 +1753,71 @@
  {
   "en": "<b>Questions</b><small>what to find out</small>",
   "cs": "<b>Otázky</b><small>co je třeba zjistit</small>"
+ },
+ {
+  "en": "<b>What has changed in the plan since the meeting on 10 December?</b><span>Above all the drone and access to the plots.</span>",
+  "cs": "<b>Co se v plánu změnilo po schůzce 10.&nbsp;prosince?</b><span>Hlavně dron a přístup na plochy.</span>"
+ },
+ {
+  "en": "<b>How will two papers cover the modelling part of the official topic?</b><span>The topic names distributed hydrological models, and the plan does not use one yet.</span>",
+  "cs": "<b>Jak dva články pokryjí modelovou část oficiálního tématu?</b><span>Téma jmenuje distribuované hydrologické modely a plán zatím žádný nepoužívá.</span>"
+ },
+ {
+  "en": "<b>Is the stay in Davos confirmed, and for which dates?</b><span>The plan counts on January to May 2027.</span>",
+  "cs": "<b>Je pobyt v Davosu potvrzený a od kdy do&nbsp;kdy?</b><span>Plán počítá s lednem až květnem 2027.</span>"
+ },
+ {
+  "en": "<b>Who brings the rain simulator from Prague to Davos, and who runs it?</b><span>Paper B needs it for 6–10 days.</span>",
+  "cs": "<b>Kdo dopraví simulátor deště z Prahy do Davosu a kdo ho bude obsluhovat?</b><span>Článek B ho potřebuje na 6–10 dní.</span>"
+ },
+ {
+  "en": "Record a voice answer or write one. You choose who gets it.",
+  "cs": "Namluvte odpověď, nebo ji napište. Komu ji pošlete, vyberete sami.",
+  "all": true
+ },
+ {
+  "en": "</svg>Answer</button>",
+  "cs": "</svg>Odpovědět</button>",
+  "all": true
+ },
+ {
+  "en": "Key questions before the season starts",
+  "cs": "Zásadní otázky, než začne sezóna"
+ },
+ {
+  "en": "Press Answer and record it, or write. You choose who gets it.",
+  "cs": "Klepněte na Odpovědět a namluvte to, nebo napište. Komu to pošlete, vyberete sami."
+ },
+ {
+  "en": "Send a voice note or a message about this page. You choose who gets it.",
+  "cs": "Pošlete hlasový nebo psaný vzkaz k této stránce. Komu půjde, vyberete sami."
+ },
+ {
+  "en": "</svg>Feedback</button>",
+  "cs": "</svg>Poslat vzkaz</button>"
+ },
+ {
+  "en": "id=\"vx\" aria-label=\"Close\"",
+  "cs": "id=\"vx\" aria-label=\"Zavřít\""
+ },
+ {
+  "en": "</i><b>Record</b></button>",
+  "cs": "</i><b>Namluvit</b></button>"
+ },
+ {
+  "en": "id=\"vsend\">Send</button>",
+  "cs": "id=\"vsend\">Poslat</button>"
+ },
+ {
+  "en": ">Record again</button>",
+  "cs": ">Namluvit znovu</button>"
+ },
+ {
+  "en": "Or write it: <a id=\"vwa\"",
+  "cs": "Nebo to napište: <a id=\"vwa\""
+ },
+ {
+  "en": "const VT={rec:'Record',stop:'Press when you are done',keep:'The recording stays on this device until you send it.',run:'Recording ',nomic:'The page could not reach the microphone. Allow it in the browser, or write instead.',send:'Send',get:'Download the recording',pick:'Press Send, then choose the app and the person.',noshare:'This browser cannot pass the recording on. Download it and send it yourself.',gone:'Handed over. If it does not arrive, send it again.',fail:'Sharing did not open. Try again, or write instead.',fb:'Feedback on this page',fbp:'A correction, a question or an idea.',pre:'PhD plan'};",
+  "cs": "const VT={rec:'Namluvit',stop:'Klepněte, až domluvíte',keep:'Nahrávka zůstane v zařízení, dokud ji neodešlete.',run:'Nahrávám ',nomic:'Stránka se nedostala k mikrofonu. Povolte ho v prohlížeči, nebo to napište.',send:'Poslat',get:'Stáhnout nahrávku',pick:'Klepněte na Poslat a vyberte aplikaci a komu to půjde.',noshare:'Tady ji prohlížeč neumí předat. Stáhněte ji a pošlete sami.',gone:'Předáno. Kdyby to nedorazilo, pošlete to znovu.',fail:'Sdílení se neotevřelo. Zkuste to znovu, nebo to napište.',fb:'Vzkaz k této stránce',fbp:'Oprava, otázka nebo nápad.',pre:'Doktorát'};"
  }
 ]
