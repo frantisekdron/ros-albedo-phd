@@ -1717,5 +1717,41 @@
  {
   "en": "The idea of the whole PhD: sunlight and impurities set the snow surface (A), rain then moves through the pack (B) and leaves it as runoff, which isotopes trace.",
   "cs": "Myšlenka celého doktorátu: slunce a nečistoty určí povrch sněhu (A), déšť pak projde sněhovou pokrývkou (B) a odteče z ní; izotopy ukážou, kudy."
+ },
+ {
+  "en": "aria-label=\"Where to go next\"",
+  "cs": "aria-label=\"Kam dál\""
+ },
+ {
+  "en": "Three calculators: rain on snow, number of isotope samples, field season",
+  "cs": "Tři kalkulačky: déšť na sníh, počet izotopových vzorků, terénní sezóna"
+ },
+ {
+  "en": "<b>Calculators</b><small>rain, samples, season</small>",
+  "cs": "<b>Kalkulačky</b><small>déšť, vzorky, sezóna</small>"
+ },
+ {
+  "en": "The two papers and what each of them measures",
+  "cs": "Dva články a co který z nich měří"
+ },
+ {
+  "en": "<b>Papers</b><small>what will be measured</small>",
+  "cs": "<b>Články</b><small>co se bude měřit</small>"
+ },
+ {
+  "en": "When, what and how, and what is needed for it",
+  "cs": "Kdy, co a jak, a co je k tomu potřeba"
+ },
+ {
+  "en": "<b>Plan</b><small>when, what and how</small>",
+  "cs": "<b>Plán</b><small>kdy, co a jak</small>"
+ },
+ {
+  "en": "What to ask before the field season starts",
+  "cs": "Na co se zeptat, než začne terénní sezóna"
+ },
+ {
+  "en": "<b>Questions</b><small>what to find out</small>",
+  "cs": "<b>Otázky</b><small>co je třeba zjistit</small>"
  }
 ]

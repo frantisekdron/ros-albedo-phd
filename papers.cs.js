@@ -56,7 +56,7 @@ const REF=[
 ['cryo','CryoSCOPE','CryoSCOPE, Horizon Europe grant 101184736 (2025–2029), coordinated by FMI; partners include ČZU and ETH Zurich. cordis.europa.eu/project/id/101184736','']];
 const RI={};REF.forEach((r,i)=>RI[r[0]]=i+1);
 const cite=s=>s.replace(/\[\[([A-Za-z0-9]+)\]\]/g,(m,k)=>RI[k]?`<a href="#r-${k}" data-tip="${esc(REF[RI[k]-1][2])}">${REF[RI[k]-1][1]}</a>`:m);
-$('#refList').innerHTML=REF.map(r=>`<li id="r-${r[0]}">${esc(r[2])}${r[3]?` <a href="https://doi.org/${r[3]}">doi:${r[3]}</a>`:''}</li>`).join('');
+$('#refList').innerHTML=REF.map(r=>`<li id="r-${r[0]}">${esc(r[2])}${r[3]?` <a href="https://doi.org/${r[3]}" target="_blank" rel="noopener">doi:${r[3]}</a>`:''}</li>`).join('');
 
 /* ---------- papers ---------- */
 const ART=[

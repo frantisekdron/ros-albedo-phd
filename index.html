@@ -76,7 +76,8 @@ section{scroll-margin-top:56px}
 .cbox form{display:grid;grid-template-columns:minmax(0,180px) minmax(0,1fr) auto;gap:8px}
 .cbox input,.cbox textarea{font:inherit;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);color:var(--ink)}
 .cbox textarea{min-height:44px;resize:vertical}
-html.short #tools,html.short #people,html.short #ideas,html.short #uncertain,html.short .ubadge,html.short nav a[href="#tools"],html.short nav a[href="#people"],html.short nav a[href="#ideas"],html.short nav a[href="#uncertain"]{display:none!important}
+.jump{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:18px 0 12px}.jump a{display:block;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:var(--r);padding:11px 13px;background:var(--panel)}.jump a:hover{border-color:var(--water)}.jump a:focus-visible{outline:2px solid var(--water);outline-offset:2px}.jump b{display:block;font-family:Literata,serif;font-size:17px;line-height:1.3;color:var(--water)}.jump small{display:block;color:var(--mut);font-size:13px;line-height:1.35}@media(max-width:760px){.jump{grid-template-columns:repeat(2,minmax(0,1fr))}}
+html.short #people,html.short #ideas,html.short #uncertain,html.short .ubadge,html.short nav a[href="#people"],html.short nav a[href="#ideas"],html.short nav a[href="#uncertain"]{display:none!important}html.short #tools .ubadge{display:inline-grid!important}
 .who{font-size:17px;font-weight:600;margin:0 0 2px;color:var(--water)}
 .pnote{border-left:4px solid var(--dust);background:var(--dlt);padding:9px 13px;border-radius:0 8px 8px 0;margin:12px 0 0;font-size:15px}
 .plan3{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:16px 0 8px}
@@ -134,15 +135,15 @@ ol.refs{font-size:14px;padding-left:24px}ol.refs li{margin:4px 0}
 @keyframes fall{to{stroke-dashoffset:-24}}
 @media (prefers-reduced-motion:reduce){.drop{animation:none}html{scroll-behavior:auto}}
 footer{font-size:14px;color:var(--mut)}
-@media(max-width:900px){.hero,.pgrid,.tgrid{grid-template-columns:minmax(0,1fr)}.links{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:900px){.hero{gap:0}.hero>div{display:contents}.hero .who,.hero .sh,.hero .jump{order:-2}.hero .chain{order:-1;margin:4px 0 8px!important}.hero,.pgrid,.tgrid{grid-template-columns:minmax(0,1fr)}.links{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:760px){.keys{grid-template-columns:repeat(2,minmax(0,1fr))}.tools,.papers3{grid-template-columns:minmax(0,1fr)}.ideas,.asks{grid-template-columns:minmax(0,1fr)}.cbox form{grid-template-columns:minmax(0,1fr)}nav .wrap a.o{display:none}}
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0}.stack td::before{content:attr(data-l);font-weight:600;color:var(--mut)}}
 html.nocom .cinv,html.nocom .cbtn,html.nocom .cbox,html.nocom .uact,html.nocom .uform,html.nocom .ulog{display:none!important}
-@media print{nav,.cbtn,.cbox,.cinv,.tools,.tpanel,.ftog{display:none}.fbody,#paperList article{display:block!important}}
+@media print{nav,.jump,.cbtn,.cbox,.cinv,.tools,.tpanel,.ftog{display:none}.fbody,#paperList article{display:block!important}}
 </style>
 </head>
 <body>
-<nav><div class="wrap"><b data-tip="Working draft of the PhD research plan.">PhD plan · snow albedo &amp; rain-on-snow</b><a href="#overview">Overview</a><a href="#papers">Papers</a><a href="#campaign">Plan</a><a href="#questions">Questions</a><a href="#refs" class="o">References</a><a href="#tools" class="o">Tools</a><a href="#people" class="o">People</a><a href="#ideas" class="o">Ideas</a><a href="#uncertain" class="o">Uncertain</a><span class="lang" role="group" aria-label="Language"><b aria-current="true">EN</b><a href="cs.html" hreflang="cs" lang="cs" data-tip="Česká verze stránky">CS</a></span></div></nav>
+<nav><div class="wrap"><b data-tip="Working draft of the PhD research plan.">PhD plan · snow albedo &amp; rain-on-snow</b><a href="#overview">Overview</a><a href="#tools">Tools</a><a href="#papers">Papers</a><a href="#campaign">Plan</a><a href="#questions">Questions</a><a href="#refs" class="o">References</a><a href="#people" class="o">People</a><a href="#ideas" class="o">Ideas</a><a href="#uncertain" class="o">Uncertain</a><span class="lang" role="group" aria-label="Language"><b aria-current="true">EN</b><a href="cs.html" hreflang="cs" lang="cs" data-tip="Česká verze stránky">CS</a></span></div></nav>
 
 <header class="band" id="overview" data-c="overview"><div class="wrap">
  <div class="status"><b>Draft for discussion</b> · meeting with Roman Juras and Harsh Beria, 10 December 2026</div>
@@ -151,6 +152,12 @@ html.nocom .cinv,html.nocom .cbtn,html.nocom .cbox,html.nocom .uact,html.nocom .
   <div>
    <p class="who" data-tip="Who presents: the PhD student (ČZU Prague)">Mgr. Barbora Fürychová, MSc.</p>
    <div class="sh"><h1>Rain on snow: where the water goes, and why</h1></div>
+   <div class="jump" role="group" aria-label="Where to go next">
+    <a href="#tools" data-tip="Three calculators: rain on snow, number of isotope samples, field season"><b>Calculators</b><small>rain, samples, season</small></a>
+    <a href="#papers" data-tip="The two papers and what each of them measures"><b>Papers</b><small>what will be measured</small></a>
+    <a href="#campaign" data-tip="When, what and how, and what is needed for it"><b>Plan</b><small>when, what and how</small></a>
+    <a href="#questions" data-tip="What to ask before the field season starts"><b>Questions</b><small>what to find out</small></a>
+   </div>
    <p class="lead">When rain falls on snow, the snowpack either soaks it up or releases it together with meltwater, sometimes as a flood. Which of the two happens depends on how cold and how wet the snowpack is when the rain starts. That state is built over the days and weeks before: in spring largely by the sunlight the surface absorbs, which is set by albedo; in mid-winter more by longwave and turbulent exchange. Albedo changes across a slope with snow age, terrain, forest shade and impurities such as Saharan dust, yet models mostly estimate it.</p>
    <p>This PhD follows where rain goes in the snowpack with stable water isotopes, and asks how the state of the snow before the rain (in spring set largely by albedo) decides whether the rain is held back or runs off. If a drone is available at SLF, albedo is also mapped at metre scale through the season near Davos.</p>
    <p class="off">Official topic: Integrating high-resolution UAV albedo products into distributed hydrological models for improved simulation of rain-on-snow runoff (ČZU Prague, Faculty of Environmental Sciences)</p>
@@ -164,21 +171,6 @@ html.nocom .cinv,html.nocom .cbtn,html.nocom .cbox,html.nocom .uact,html.nocom .
   <figure class="chain" style="margin:0" aria-label="Causal chain from sunlight and albedo to rain-on-snow runoff"><svg id="chainSvg"></svg></figure>
  </div>
 </div></header>
-<section class="band" id="papers" style="padding-top:8px"><div class="wrap">
- <div class="sh"><h2>Two papers</h2></div>
- <p class="sub">Paper A measures the snow surface (a proposal that needs a drone), Paper B follows the rain through the snowpack with isotopes.</p>
- <div class="papers3" role="tablist">
-  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperA" data-tip="Proposal, needs a drone at SLF. Paper A measures albedo with drones every week and after events, and explains what makes it vary."><i>Paper A · Measure</i><span>Season-long UAV albedo and what drives it</span></button>
-  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperB" data-tip="Paper B follows rain through clean and darkened snow, using isotope-labelled sprinkling experiments and natural events."><i>Paper B · Process</i><span>What rain does to darkened snow, and the reverse</span></button>
- </div>
- <div id="paperList"></div>
- <details class="flows"><summary>What flows between the papers</summary>
- <div class="links" style="margin-top:10px">
-  <div class="card" data-tip="Outputs of Paper A that Paper B uses."><h4>A → B</h4><p>Albedo maps on flight days, albedo change after each event, and a statistical driver model (age, impurities, liquid water, terrain, canopy) used to extend albedo beyond the flown plots.</p></div>
-  <div class="card" data-tip="How the results feed into the later field seasons."><h4>A, B → next seasons</h4><p>What matters most for rain-on-snow runoff, which tells where and when to measure in later years (Czech mountains, or CryoSCOPE sites in Finland and the Himalaya).</p></div>
- </div></details>
-</div></section>
-
 <section class="band" id="tools" data-c="tools" style="background:var(--panel)"><div class="wrap">
  <div class="sh"><h2>Tools we will use</h2></div>
  <p class="sub">Three working calculators behind the plan. Open one, move the sliders, and every number and drawing updates. They are teaching models with stated assumptions, not forecasts.</p>
@@ -240,7 +232,20 @@ html.nocom .cinv,html.nocom .cbtn,html.nocom .cbox,html.nocom .uact,html.nocom .
  </div>
 </div></section>
 
-
+<section class="band" id="papers"><div class="wrap">
+ <div class="sh"><h2>Two papers</h2></div>
+ <p class="sub">Paper A measures the snow surface (a proposal that needs a drone), Paper B follows the rain through the snowpack with isotopes.</p>
+ <div class="papers3" role="tablist">
+  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperA" data-tip="Proposal, needs a drone at SLF. Paper A measures albedo with drones every week and after events, and explains what makes it vary."><i>Paper A · Measure</i><span>Season-long UAV albedo and what drives it</span></button>
+  <button class="pchip" type="button" role="tab" aria-expanded="false" data-p="paperB" data-tip="Paper B follows rain through clean and darkened snow, using isotope-labelled sprinkling experiments and natural events."><i>Paper B · Process</i><span>What rain does to darkened snow, and the reverse</span></button>
+ </div>
+ <div id="paperList"></div>
+ <details class="flows"><summary>What flows between the papers</summary>
+ <div class="links" style="margin-top:10px">
+  <div class="card" data-tip="Outputs of Paper A that Paper B uses."><h4>A → B</h4><p>Albedo maps on flight days, albedo change after each event, and a statistical driver model (age, impurities, liquid water, terrain, canopy) used to extend albedo beyond the flown plots.</p></div>
+  <div class="card" data-tip="How the results feed into the later field seasons."><h4>A, B → next seasons</h4><p>What matters most for rain-on-snow runoff, which tells where and when to measure in later years (Czech mountains, or CryoSCOPE sites in Finland and the Himalaya).</p></div>
+ </div></details>
+</div></section>
 <section class="band" id="campaign" data-c="campaign" style="background:var(--panel)"><div class="wrap">
  <div class="sh"><h2>Plan at a glance: when, what, how and what is needed</h2></div>
  <p class="sub">One field season at SLF Davos, January–May 2027. Presenting the papers today should show what is feasible.</p>
@@ -384,7 +389,7 @@ function chain(){
  o+=`<text x="${f1(narrow?sx-13:sx+22)}" y="${f1(narrow?sy+33:sy+4)}" class="ax">days before</text>${(()=>{const cr=cx+Math.min(62,cw*.34)+8;return cr+104<W?`<text x="${f1(cr)}" y="${f1(cy+10)}" class="ax">then the storm</text>`:`<text x="${f1(cx+6)}" y="${f1(cy-28)}" class="ax" text-anchor="middle">then the storm</text>`})()}`;
  s.innerHTML=o;
  // pill behind each label (measured after render)
- s.querySelectorAll('.clab text').forEach(t=>{try{const b=t.getBBox(),r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('x',f1(b.x-6));r.setAttribute('y',f1(b.y-3));r.setAttribute('width',f1(b.width+12));r.setAttribute('height',f1(b.height+6));r.setAttribute('rx','9');r.setAttribute('fill','var(--bg)');r.setAttribute('opacity','.88');r.setAttribute('stroke','var(--line)');t.before(r)}catch(e){}});
+ s.querySelectorAll('.clab text').forEach(t=>{try{const b=t.getBBox(),over=b.x+b.width+7-W;if(over>0)t.parentNode.setAttribute('transform','translate('+f1(-over)+' 0)');const r=document.createElementNS('http://www.w3.org/2000/svg','rect');r.setAttribute('x',f1(b.x-6));r.setAttribute('y',f1(b.y-3));r.setAttribute('width',f1(b.width+12));r.setAttribute('height',f1(b.height+6));r.setAttribute('rx','9');r.setAttribute('fill','var(--bg)');r.setAttribute('opacity','.88');r.setAttribute('stroke','var(--line)');t.before(r)}catch(e){}});
 }
 const roCh=new ResizeObserver(chain);roCh.observe($('#chainSvg'));
 
@@ -603,7 +608,7 @@ addEventListener('hashchange',openHash);document.addEventListener('click',e=>{if
 
 /* ---------- nav: highlight the section in view ---------- */
 {const L=[...document.querySelectorAll('nav .wrap>a[href^="#"]')],S=L.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
- const upd=()=>{const y=innerHeight*.3;let cur=null;S.forEach(x=>{if(x.getBoundingClientRect().top<=y)cur=x});L.forEach(a=>a.classList.toggle('on',!!cur&&a.getAttribute('href')==='#'+cur.id))};
+ const upd=()=>{const y=innerHeight*.3;let cur=null,best=-1/0;S.forEach(x=>{if(!x.offsetHeight)return;const q=x.getBoundingClientRect().top;if(q<=y&&q>best){best=q;cur=x}});L.forEach(a=>a.classList.toggle('on',!!cur&&a.getAttribute('href')==='#'+cur.id))};
  addEventListener('scroll',upd,{passive:true});addEventListener('resize',upd);upd()}
 /* ---------- glossary ---------- */
 const G={'albedo':'Share of incoming sunlight that a surface reflects (0–1). Fresh snow is high, old or dusty snow lower.','rain-on-snow':'Rain falling on an existing snowpack; it can be stored, refreeze or produce runoff together with meltwater.','cold content':'Energy needed to warm the snowpack to 0 °C, expressed as millimetres of water that could refreeze.','liquid water':'Water held in the snow between grains; once the holding capacity is filled, water drains.','SWE':'Snow water equivalent: the water depth you would get by melting the snowpack.','impurities':'Light-absorbing particles in snow: mineral dust, black carbon, organic matter, algae.','black carbon':'Soot from combustion; absorbs light very strongly even at tiny concentrations.','Saharan dust':'Mineral dust carried from North Africa to the Alps, most often in spring and also in autumn; it darkens the snow.','isotopes':'Stable water isotopes (δ¹⁸O, δ²H): natural fingerprints that differ between rain and snow.','event water':'Water from the current rain event, as opposed to pre-event water already stored in the snow.','end-member':'A water source with a known isotopic signature used in mixing calculations (e.g. rain, snow).','preferential flow':'Fast downward flow in narrow fingers that bypasses most of the snow.','sprinkling experiment':'Artificial rain from a portable simulator on a small snow block, often with labelled water.','photogrammetry':'3D surface reconstruction from overlapping photos (structure from motion); here used for snow depth.','pyranometer':'Sensor for broadband solar radiation; an upward and downward pair gives albedo.','multispectral':'Camera recording several narrow wavelength bands, converted to broadband albedo with a calibration.','SNOWPACK':'One-dimensional physics-based snowpack model developed at SLF.','Alpine3D':'SLF distributed model built on SNOWPACK for mountain catchments.','FSM2':'Flexible Snow Model, a modular energy-balance snow model, used e.g. in Swiss operational snow hydrology.','TARTES':'Radiative transfer model computing snow albedo from grain properties and impurities.','SNICAR':'Snow, Ice and Aerosol Radiative model for snow albedo with impurities.','HydroMix':'Bayesian mixing framework for attributing uncertain hydrological sources (Beria et al. 2020).','Dischma':'Catchment near Davos (42.9 km², outlet 1 671 m) with an open high-resolution dataset 2016–2023.','Weissfluhjoch':'SLF high-altitude test site above Davos at 2 536 m, snow records since 1936.','equifinality':'Different model set-ups giving equally good discharge for different reasons.','ripe':'Isothermal (0 °C) snowpack that holds its full liquid water, so new water drains readily.','Sentinel-2':'European satellite with 10–20 m optical bands, used for snow cover and albedo.','UAV':'Unmanned aerial vehicle, i.e. a drone.','metamorphism':'Change of snow grains over time (rounding, growth), which lowers albedo.'};
@@ -688,7 +693,7 @@ if(!UNC.length){const x=$('#uncertain'),l=$('nav a[href="#uncertain"]');if(x)x.h
    st.className='cstat';st.textContent='Sending…';const ok=await send('unc-'+id,n,USYM[act]+' '+(t||'–'));
    if(ok){ni.value='';ta.value='';f.hidden=true;el.querySelectorAll('.uact button').forEach(x=>x.setAttribute('aria-pressed','false'));st.className='cstat ok';st.textContent='Saved. Thank you, '+n+'. The next person can add their own comment.'}
    else{st.className='cstat err';st.textContent='Could not send (no connection?). Your text is still in the box, please try again.'}})});
- UNC.forEach(u=>(u.at||[]).forEach((a,k)=>{const r=document.getElementById(a.sec),el=r&&r.querySelectorAll(a.tag)[a.i];if(!el)return;const b=document.createElement('a');b.className='ubadge';b.href='#u-'+u.id;b.id='um-'+u.id+'-'+k;b.textContent='?';b.dataset.tip='Not 100 % verified: '+(u[UL]||u.en).claim+' Click to see why, and to verify, correct or remove it.';el.appendChild(b)}));
+ UNC.forEach(u=>(u.at||[]).forEach((a,k)=>{const r=document.getElementById(a.sec),el=r&&r.querySelectorAll(a.tag)[a.i];if(!el)return;const b=document.createElement('a');b.className='ubadge';if(document.documentElement.classList.contains('short')){b.href='?full#u-'+u.id;b.target='_blank';b.rel='noopener'}else b.href='#u-'+u.id;b.id='um-'+u.id+'-'+k;b.textContent='?';b.dataset.tip='Not 100 % verified: '+(u[UL]||u.en).claim+' Click to see why, and to verify, correct or remove it.';el.appendChild(b)}));
 }}
 if(!COMMENTS)renderU();
 function renderU(){UNC.forEach(u=>{const el=document.getElementById('u-'+u.id);if(!el)return;const st=uState(u.id),L=CM.filter(c=>c.s==='unc-'+u.id);el.className='ui s-'+st;const b=el.querySelector('.ust');b.className='ust s-'+st;b.textContent=UST[st];
