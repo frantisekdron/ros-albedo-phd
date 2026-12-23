@@ -656,7 +656,9 @@ function gloss(root){const seen=new WeakMap(),q=[];const SK='svg,button,a,label,
 ['#overview .lead','#paperList','#campaign','#people','#ideas'].forEach(s=>{const el=$(s);if(el)gloss(el)});
 
 /* ---------- comments ---------- */
-const TV='ros-albedo-f7089552aa20';
+/* ntfy.sh refuses messages from web pages since 16 Dec 2026, so comments go to our mailbox in Google (channel doktorat);
+   within a few minutes our Mac adds them to comments.json and forwards them to Telegram */
+const BOX='https://script.google.com/macros/s/AKfycbwx-6KRlPfW48vY2iNDpIjnICmi3XqZI6yuV7VwgwmaAY8zRJ_DgO7Ccs6GdDlCsReN/exec';
 const COMMENTS=false; /* comments switched off on 10 Dec 2026 (Franta); true turns them back on */
 document.documentElement.classList.toggle('nocom',!COMMENTS);
 const NAME={overview:'Overview',tools:'Tools',paperA:'Paper A',paperB:'Paper B',paperC:'Paper C',campaign:'Plan 2027',people:'People and questions',ideas:'Facts and ideas',refs:'References',uncertain:'Uncertain',tp0:'Tool: albedo → runoff',tp1:'Tool: how many samples?',tp2:'Tool: season planner',questions:'Questions for Dr. Harsh Beria'};
@@ -675,12 +677,12 @@ function render(){renderU();$$('[data-c]').forEach(sec=>{const id=sec.dataset.c,
  if(ul)ul.innerHTML=L.length?L.map(c=>`<li><b>${esc(c.n||'Anonymous')}</b> <time>${esc(new Date(c.d).toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'}))}</time><p>${esc(c.t)}</p></li>`).join(''):'<li class="empty">No comments yet. Be the first.</li>'})}
 async function load(){const seen=new Set(),all=[];const add=c=>{if(!c||!c.s||!c.t)return;const k=kc(c);if(seen.has(k))return;seen.add(k);all.push(c)};
  try{(await (await fetch('comments.json',{cache:'no-store'})).json()).forEach(add)}catch(e){}
- try{(await (await fetch(`https://ntfy.sh/${TV}/json?poll=1&since=all`)).text()).split('\n').forEach(l=>{if(!l.trim())return;try{const m=JSON.parse(l);if(m.event!=='message')return;const c=JSON.parse(m.message);c.d=c.d||m.time*1000;add(c)}catch(e){}})}catch(e){}
  try{JSON.parse(localStorage.getItem('rosC')||'[]').forEach(add)}catch(e){}
  CM=all.sort((a,b)=>a.d-b.d);render()}
-async function send(id,n,t){const c={s:id,n,t,d:Date.now()};const url=location.href.split('#')[0]+'#'+(id.startsWith('unc-')?'u-'+id.slice(4):(($(`[data-c="${id}"]`)||{}).id||''));
- let ok=false;try{const r=await fetch('https://ntfy.sh/',{method:'POST',body:JSON.stringify({topic:TV,title:'Doktorát sníh – komentář ('+(NAME[id]||(id.startsWith('unc-')?'nejisté: '+id.slice(4):id))+')',message:JSON.stringify(c),click:url})});ok=r.ok}catch(e){}
- if(!ok)return false;
+const UNSENT={}; /* the same text sent again keeps its id and time, so nothing is saved twice */
+async function send(id,n,t){const k=[id,n,t].join('|'),q=UNSENT[k]||(UNSENT[k]={id:'ros-'+Date.now().toString(36)+Math.random().toString(36).slice(2),c:{s:id,n,t,d:Date.now()}}),c=q.c;const url=location.href.split('#')[0]+'#'+(id.startsWith('unc-')?'u-'+id.slice(4):(($(`[data-c="${id}"]`)||{}).id||''));
+ try{const r=await fetch(BOX,{method:'POST',credentials:'omit',signal:AbortSignal.timeout?.(30000),body:JSON.stringify({kanal:'doktorat',id:q.id,title:'Doktorát sníh – komentář ('+(NAME[id]||(id.startsWith('unc-')?'nejisté: '+id.slice(4):id))+')',message:JSON.stringify(c),click:url})});if((await r.json()).ok!==true)return false}catch(e){return false}
+ delete UNSENT[k];
  try{const loc=JSON.parse(localStorage.getItem('rosC')||'[]');loc.push(c);localStorage.setItem('rosC',JSON.stringify(loc.slice(-200)))}catch(e){}
  CM.push(c);render();return true}
 if(COMMENTS)load();
